@@ -1,0 +1,238 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us | DR CAREX DIAGNOSTICS &amp; POLYCLINIC{% endblock %}
+
+{% block content %}
+        <!-- ========================
+           Page Breadcrumb Hero (Recommended Banner Size: 1920x400)
+        =========================== -->
+    <section class="carex-page-hero" style="background-image: url('assets/images/page-titles/breadcrumb-banner.jpg');">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1>CONTACT US</h1>
+            <div class="carex-breadcrumb-box">
+              <a href="index.html"><i class="fas fa-home mr-1"></i> Home</a>
+              <span class="sep">&gt;</span>
+              <span class="current">Contact Us</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ==========================
+        contact layout 1
+    =========================== -->
+    <section class="contact-layout1 pt-80 pb-80">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-7">
+            <div class="heading-layout2 mb-50">
+              <h2 class="heading-subtitle">Get In Touch With DR CAREX DIAGNOSTICS</h2>
+              <h3 class="heading-title">We are Here to Assist with Your Diagnostic and Healthcare Needs</h3>
+            </div>
+          </div><!-- /.col-lg-7 -->
+        </div><!-- /.row -->
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="text-block mb-30">
+              <p class="text-block-desc">Whether you have questions about routine blood testing, doctor OPD consultations, ultrasound scanning, or scheduling a home collection visit, our reception team is available daily from 7:00 AM to 9:00 PM.</p>
+              <ul class="list-unstyled text-muted" style="line-height: 2;">
+                <li><i class="fa fa-phone color-primary mr-2"></i> <strong>Call:</strong> +91 88849 33339</li>
+                <li><i class="fab fa-whatsapp color-primary mr-2"></i> <strong>WhatsApp:</strong> +91 88849 33339</li>
+                <li><i class="fa fa-envelope color-primary mr-2"></i> <strong>Email:</strong> drcarexdiagnostics@gmail.com</li>
+                <li><i class="fa fa-map-marker-alt color-primary mr-2"></i> <strong>Location:</strong> Chikkabanavara, Bengaluru</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20services%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-primary">
+              <span>Chat on WhatsApp</span> <i class="icon-arrow-right"></i>
+            </a>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-sm-12 col-md-12 col-lg-8">
+            <form class="contact-panel-form" id="contactEnquiryForm" onsubmit="return handleContactEnquiry(event)">
+              <div class="row">
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                  <div class="form-group">
+                    <label for="contact-name">Full Name (required)</label>
+                    <input type="text" class="form-control" placeholder="Name" id="contact-name" name="name" required>
+                  </div>
+                </div><!-- /.col-lg-6 -->
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                  <div class="form-group">
+                    <label for="contact-phone">Phone Number (required)</label>
+                    <input type="tel" class="form-control" placeholder="+91 00000 00000" id="contact-phone" name="phone" required>
+                  </div>
+                </div><!-- /.col-lg-6 -->
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                  <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input type="email" class="form-control" placeholder="Email" id="contact-email" name="email">
+                  </div>
+                </div><!-- /.col-lg-6 -->
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                  <div class="form-group">
+                    <label for="contact-service">Select Service</label>
+                    <select id="contact-service" class="form-control">
+                      <option value="General OPD Consultation">General OPD Consultation</option>
+                      <option value="Diagnostic Laboratory">Diagnostic Laboratory</option>
+                      <option value="Ultrasound & Scanning">Ultrasound &amp; Scanning</option>
+                      <option value="Home Sample Collection">Home Sample Collection</option>
+                      <option value="Health Checkup Package">Health Checkup Package</option>
+                    </select>
+                  </div>
+                </div><!-- /.col-lg-6 -->
+                <div class="col-12">
+                  <div class="form-group">
+                    <label for="contact-message">How can we help you?</label>
+                    <textarea class="form-control" placeholder="Describe your enquiry or test requirements..." id="contact-message" rows="4"></textarea>
+                  </div>
+                  <button type="submit" id="btnSendWhatsApp" id="btnSendWhatsApp" class="btn btn-secondary btn-block btn-xhight font-weight-bold">
+                    <span>Send Enquiry via WhatsApp</span> <i class="icon-arrow-right"></i>
+                  </button>
+                  <small class="text-muted d-block text-center mt-2">Enquiries are forwarded directly to our reception desk.</small>
+                </div><!-- /.col-lg-12 -->
+              </div><!-- /.row -->
+            </form>
+          </div><!-- /.col-lg-8 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+                <script>
+              function handleContactEnquiry(e) {
+                if (e) {
+                  if (e.preventDefault) e.preventDefault();
+                  if (e.stopPropagation) e.stopPropagation();
+                }
+                var nameEl = document.getElementById('contact-name');
+                var phoneEl = document.getElementById('contact-phone');
+                var emailEl = document.getElementById('contact-email');
+                var serviceEl = document.getElementById('contact-service');
+                var messageEl = document.getElementById('contact-message');
+
+                var name = nameEl ? nameEl.value.trim() : '';
+                var phone = phoneEl ? phoneEl.value.trim() : '';
+                var email = emailEl ? emailEl.value.trim() : '';
+                var service = serviceEl ? serviceEl.value : '';
+                var message = messageEl ? messageEl.value.trim() : '';
+
+                if (!name) {
+                  alert('Please enter your full name.');
+                  if (nameEl) nameEl.focus();
+                  return false;
+                }
+                if (!phone) {
+                  alert('Please enter your phone number.');
+                  if (phoneEl) phoneEl.focus();
+                  return false;
+                }
+
+                var msg = "Hello DR CAREX Diagnostics,
+
+" +
+                  "I would like to submit an enquiry via your website:
+" +
+                  "• Name: " + name + "
+" +
+                  "• Phone: " + phone;
+
+                if (email) {
+                  msg += "
+• Email: " + email;
+                }
+                if (service) {
+                  msg += "
+• Service: " + service;
+                }
+                if (message) {
+                  msg += "
+• Enquiry: " + message;
+                }
+
+                var waUrl = "https://api.whatsapp.com/send?phone=918884933339&text=" + encodeURIComponent(msg);
+
+                try {
+                  var win = window.open(waUrl, '_blank');
+                  if (!win || win.closed || typeof win.closed === 'undefined') {
+                    window.location.href = waUrl;
+                  }
+                } catch(err) {
+                  window.location.href = waUrl;
+                }
+
+                return false;
+              }
+
+              document.addEventListener('DOMContentLoaded', function() {
+                var form = document.getElementById('contactEnquiryForm');
+                if (form) {
+                  form.addEventListener('submit', handleContactEnquiry);
+                }
+                var btn = document.getElementById('btnSendWhatsApp');
+                if (btn) {
+                  btn.addEventListener('click', function(e) {
+                    var nameEl = document.getElementById('contact-name');
+                    var phoneEl = document.getElementById('contact-phone');
+                    if (nameEl && !nameEl.value.trim()) {
+                      nameEl.focus();
+                      return;
+                    }
+                    if (phoneEl && !phoneEl.value.trim()) {
+                      phoneEl.focus();
+                      return;
+                    }
+                    handleContactEnquiry(e);
+                  });
+                }
+              });
+            </script>
+    </section><!-- /.contact layout 1 -->
+
+    <!-- ========================= 
+            Google Map
+    =========================  -->
+    <section class="map py-0">
+      <iframe height="620"
+        src="https://maps.google.com/maps?q=DR+CAREX+DIAGNOSTICS+AND+POLYCLINIC,+Chikkabanavara,+Bengaluru&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+        style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      <div class="map-container">
+        <div class="contact-panel p-0">
+          <div class="panel-header">
+            <h3 class="panel-title color-white mb-0">Clinic &amp; Sample Collection</h3>
+          </div>
+          <div class="accordion" id="accordion">
+            <div class="accordion-item opened">
+              <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
+                <a class="accordion-title" href="#">Main Clinic &amp; Lab</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse1" class="collapse show" data-parent="#accordion">
+                <div class="accordion-body">
+                  <ul class="contact-list list-unstyled mb-0">
+                    <li><strong>Phone:</strong> <a href="tel:918884933339">+91 88849 33339</a></li>
+                    <li><strong>Email:</strong> <a href="mailto:drcarexdiagnostics@gmail.com">drcarexdiagnostics@gmail.com</a></li>
+                    <li><strong>Address:</strong> Chikkabanavara, Bengaluru, Karnataka, India</li>
+                    <li><strong>Hours:</strong> Open Daily: 7:00 AM – 9:00 PM</li>
+                  </ul>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+            <div class="accordion-item">
+              <div class="accordion-header" data-toggle="collapse" data-target="#collapse2">
+                <a class="accordion-title" href="#">Home Sample Collection</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse2" class="collapse" data-parent="#accordion">
+                <div class="accordion-body">
+                  <ul class="contact-list list-unstyled mb-0">
+                    <li><strong>Coverage:</strong> Chikkabanavara &amp; Bengaluru areas</li>
+                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/918884933339" target="_blank">+91 88849 33339</a></li>
+                    <li><strong>Safety:</strong> Sterile single-use collection kits</li>
+                    <li><strong>Reports:</strong> Sent directly via WhatsApp</li>
+                  </ul>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+          </div><!-- /.accordion -->
+        </div>
+      </div><!-- /.map-container -->
+    </section><!-- /.GoogleMap -->
+{% endblock %}

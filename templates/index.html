@@ -1,0 +1,879 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}DR CAREX DIAGNOSTICS &amp; POLYCLINIC | Advanced Diagnostics in Bengaluru{% endblock %}
+
+{% block content %}
+    <!-- ============================
+        Hero Slider
+    ============================== -->
+    <section class="slider">
+      <div class="slick-carousel carousel-dots-light m-slides-0"
+        data-slick='{"slidesToShow": 1,"autoplay": true, "arrows": true, "dots": true, "speed": 700,"fade": true,"cssEase": "linear"}'>
+        <div class="slide-item bg-overlay align-v-h">
+          <div class="bg-img"><img src="/assets/images/sliders/1.jpg" alt="DR CAREX Diagnostics"></div>
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-sm-12 col-md-12 col-lg-12 col-xl-7">
+                <div class="slide-content">
+                  <span class="slide-subtitle">Advanced Diagnostics &amp; Polyclinic in Chikkabanavara, Bengaluru</span>
+                  <h2 class="slide-title">Accurate Results.<br>Trusted Care.</h2>
+                  <p class="slide-desc">Accurate blood tests, ultrasound scanning, general OPD consultation, and home sample collection in Chikkabanavara, Bengaluru. Open daily 7 AM – 9 PM.</p>
+                  <div class="d-flex flex-wrap align-items-center">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-white btn-white-style2 mr-30">
+                      <span>Book Appointment</span>
+                      <i class="icon-arrow-right"></i>
+                    </a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20tests%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-white btn-outlined">
+                      <span>WhatsApp Enquiry</span>
+                    </a>
+                  </div>
+                </div><!-- /.slide-content -->
+              </div><!-- /.col-xl-7 -->
+              <div class="col-sm-12 col-md-12 col-lg-12 col-xl-4 offset-xl-1">
+                <div class="fancybox-layout5 p-0 m-0">
+                  <div class="fancybox-container">
+                    <!-- fancybox item #1 -->
+                    <div class="fancybox-item">
+                      <div class="fancybox-body">
+                        <div class="fancybox-icon">
+                          <i class="icon-chemical5"></i>
+                        </div><!-- /.fancybox-icon -->
+                        <h4 class="fancybox-title">Automated Analyzers</h4>
+                        <p class="mb-0 text-white-50" style="font-size: 13px;">99.8% precision testing equipment</p>
+                      </div><!-- /.fancybox-body -->
+                    </div><!-- /.fancybox-item -->
+                    <!-- fancybox item #2 -->
+                    <div class="fancybox-item">
+                      <div class="fancybox-body">
+                        <div class="fancybox-icon">
+                          <i class="icon-chemical2"></i>
+                        </div><!-- /.fancybox-icon -->
+                        <h4 class="fancybox-title">Certified Laboratory</h4>
+                        <p class="mb-0 text-white-50" style="font-size: 13px;">High safety &amp; quality standards</p>
+                      </div><!-- /.fancybox-body -->
+                    </div><!-- /.fancybox-item -->
+                    <!-- fancybox item #3 -->
+                    <div class="fancybox-item">
+                      <div class="fancybox-body">
+                        <div class="fancybox-icon">
+                          <i class="icon-archive"></i>
+                        </div><!-- /.fancybox-icon -->
+                        <h4 class="fancybox-title">Fast 6-12h Reports</h4>
+                        <p class="mb-0 text-white-50" style="font-size: 13px;">Digital delivery via WhatsApp</p>
+                      </div><!-- /.fancybox-body -->
+                    </div><!-- /.fancybox-item -->
+                  </div><!-- /.fancybox-container -->
+                </div><!-- /.fancybox-layout5 -->
+              </div><!-- /.col-xl-3 -->
+            </div><!-- /.row -->
+          </div><!-- /.container -->
+        </div><!-- /.slide-item -->
+        <div class="slide-item bg-overlay align-v-h">
+          <div class="bg-img"><img src="/assets/images/sliders/2.jpg" alt="Home Sample Collection"></div>
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-sm-12 col-md-12 col-lg-12 col-xl-7">
+                <div class="slide-content">
+                  <span class="slide-subtitle">At Your Doorstep Across Bengaluru</span>
+                  <h2 class="slide-title">Convenient Home Sample Collection!</h2>
+                  <p class="slide-desc">Get tested from the comfort and safety of your home. Our expert phlebotomists ensure a painless, hygienic, and timely collection process.</p>
+                  <div class="d-flex flex-wrap align-items-center">
+                    <a href="/tests-book-visit.html" class="btn btn-white btn-white-style2 mr-30">
+                      <span>Schedule Home Visit</span>
+                      <i class="icon-arrow-right"></i>
+                    </a>
+                    <a href="/tests-services.html" class="btn btn-white btn-outlined">
+                      <span>Health Packages</span>
+                    </a>
+                  </div>
+                </div><!-- /.slide-content -->
+              </div><!-- /.col-xl-7 -->
+              <div class="col-sm-12 col-md-12 col-lg-12 col-xl-4 offset-xl-1">
+                <div class="fancybox-layout5 p-0 m-0">
+                  <div class="fancybox-container">
+                    <div class="fancybox-item">
+                      <div class="fancybox-body">
+                        <div class="fancybox-icon">
+                          <i class="icon-chemical5"></i>
+                        </div>
+                        <h4 class="fancybox-title">Strict Hygiene</h4>
+                        <p class="mb-0 text-white-50" style="font-size: 13px;">Sterile single-use collection kits</p>
+                      </div>
+                    </div>
+                    <div class="fancybox-item">
+                      <div class="fancybox-body">
+                        <div class="fancybox-icon">
+                          <i class="icon-chemical2"></i>
+                        </div>
+                        <h4 class="fancybox-title">Flexible Time Slots</h4>
+                        <p class="mb-0 text-white-50" style="font-size: 13px;">Book morning or evening visits</p>
+                      </div>
+                    </div>
+                    <div class="fancybox-item">
+                      <div class="fancybox-body">
+                        <div class="fancybox-icon">
+                          <i class="icon-archive"></i>
+                        </div>
+                        <h4 class="fancybox-title">Direct Doctor Consult</h4>
+                        <p class="mb-0 text-white-50" style="font-size: 13px;">Follow-up with general physician</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.row -->
+          </div><!-- /.container -->
+        </div><!-- /.slide-item -->
+      </div><!-- /.carousel -->
+    </section><!-- /.slider -->
+
+    <!-- ========================
+      Stats Bar
+    =========================== -->
+    <section class="cat-area py-4 bg-white border-bottom">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-6 col-md-3 border-right py-2">
+            <h3 class="color-primary font-weight-bold mb-1">10k+</h3>
+            <span class="text-muted text-uppercase font-weight-bold" style="font-size: 12px; letter-spacing: 1px;">Patients Served</span>
+          </div>
+          <div class="col-6 col-md-3 border-right py-2">
+            <h3 class="color-primary font-weight-bold mb-1">25k+</h3>
+            <span class="text-muted text-uppercase font-weight-bold" style="font-size: 12px; letter-spacing: 1px;">Tests Conducted</span>
+          </div>
+          <div class="col-6 col-md-3 border-right py-2">
+            <h3 class="color-primary font-weight-bold mb-1">5+</h3>
+            <span class="text-muted text-uppercase font-weight-bold" style="font-size: 12px; letter-spacing: 1px;">Years Experience</span>
+          </div>
+          <div class="col-6 col-md-3 py-2">
+            <h3 class="color-primary font-weight-bold mb-1">99.8%</h3>
+            <span class="text-muted text-uppercase font-weight-bold" style="font-size: 12px; letter-spacing: 1px;">Accuracy Rate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+      About Layout 2
+    =========================== -->
+    <section class="about-layout2 pt-100 pb-100">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-10 col-lg-8 col-xl-7">
+            <div class="about-text mb-30">
+              <div class="about-badge">
+                <div class="about-icon"><i class="icon-beaker"></i></div>
+              </div>
+              <div class="about-text-banner">
+                <div class="heading-layout2">
+                  <h3 class="heading-title mb-0">DR CAREX DIAGNOSTICS &amp; POLYCLINIC — Accurate Diagnostics and Compassionate Clinical Care</h3>
+                </div>
+              </div>
+            </div>
+            <div class="about-img d-flex justify-content-end">
+              <img src="/assets/images/about/2.png" alt="DR CAREX Diagnostics">
+            </div>
+          </div><!-- /.col-7 -->
+          <div class="col-sm-12 col-md-10 col-lg-8 col-xl-5">
+            <div class="about-Text">
+              <p class="mb-30">Located in Chikkabanavara, Bengaluru, DR CAREX DIAGNOSTICS &amp; POLYCLINIC brings world-class pathology, ultrasound scanning, general OPD medical consultations, and doorstep home sample collection under one roof.
+              </p>
+              <ul class="features-list-layout2 list-unstyled mb-40">
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">Automated analyzers ensuring 99.8% test accuracy</h4>
+                </li>
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">Experienced physicians &amp; certified lab technologists</h4>
+                </li>
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">Reports delivered securely via WhatsApp &amp; Email</h4>
+                </li>
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">Open Daily from 7:00 AM to 9:00 PM</h4>
+                </li>
+              </ul>
+              <div class="d-flex flex-wrap align-items-center">
+                <a href="/about-us.html" class="btn btn-secondary mr-30">
+                  <span>Learn More About Us</span>
+                  <i class="icon-arrow-right"></i>
+                </a>
+                <a href="tel:918884933339" class="btn btn-primary btn-outlined">
+                  <span>Call +91 88849 33339</span>
+                </a>
+              </div>
+            </div>
+          </div><!-- /.col-5 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.About Layout 2 -->
+
+    <!-- ========================
+        Services Layout 4 (Core Services)
+    =========================== -->
+    <section class="services-layout4 pb-0 bg-gray">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-8 offset-lg-2">
+            <div class="heading-layout2 text-center mb-50">
+              <h2 class="heading-subtitle">What We Offer</h2>
+              <h3 class="heading-title">Comprehensive Healthcare &amp; Diagnostic Services</h3>
+              <p class="heading-desc">A complete range of diagnostic testing and clinical services designed around your health needs.</p>
+            </div>
+          </div><!-- /.col-lg-8 -->
+        </div><!-- /.row -->
+        <div class="row">
+          <div class="col-12">
+            <div class="slick-carousel"
+              data-slick='{"slidesToShow": 4, "slidesToScroll": 1, "autoplay": true, "arrows": false, "dots": true, "responsive": [ {"breakpoint": 1100, "settings": {"slidesToShow": 3}},{"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
+              <!-- service item #1: Diagnostic Laboratory -->
+              <div class="service-item">
+                <div class="service-body">
+                  <div class="service-icon">
+                    <i class="icon-education4 icon-item"></i>
+                    <i class="icon-education4 icon-item"></i>
+                  </div>
+                  <h4 class="service-title">
+                    <a href="/tests-single-test.html">Diagnostic Laboratory</a>
+                  </h4>
+                  <p class="service-desc">Accurate blood tests, hematology, lipid profiles, and biochemistry for reliable health insights with quick reporting.</p>
+                </div><!-- /.service-body -->
+                <div class="service-img">
+                  <img src="/assets/images/services/7.jpg" alt="Diagnostic Laboratory">
+                </div>
+                <a href="/tests-single-test.html" class="service-more">
+                  <i class="plus-icon">+</i>
+                </a>
+              </div><!-- /.service-item -->
+
+              <!-- service item #2: General OPD Consultation -->
+              <div class="service-item">
+                <div class="service-body">
+                  <div class="service-icon">
+                    <i class="icon-biology6 icon-item"></i>
+                    <i class="icon-biology6 icon-item"></i>
+                  </div>
+                  <h4 class="service-title">
+                    <a href="/team.html">General OPD Consultation</a>
+                  </h4>
+                  <p class="service-desc">Expert medical advice, clinical evaluations, and preventive healthcare checkups from experienced general physicians.</p>
+                </div><!-- /.service-body -->
+                <div class="service-img">
+                  <img src="/assets/images/services/8.jpg" alt="General OPD Consultation">
+                </div>
+                <a href="/team.html" class="service-more">
+                  <i class="plus-icon">+</i>
+                </a>
+              </div><!-- /.service-item -->
+
+              <!-- service item #3: Ultrasound & Scanning -->
+              <div class="service-item">
+                <div class="service-body">
+                  <div class="service-icon">
+                    <i class="icon-chemical4 icon-item"></i>
+                    <i class="icon-chemical4 icon-item"></i>
+                  </div>
+                  <h4 class="service-title">
+                    <a href="/tests-services.html">Ultrasound &amp; Scanning</a>
+                  </h4>
+                  <p class="service-desc">High-resolution diagnostic ultrasound imaging, abdominal scans, and pelvic evaluations with specialist radiologist reporting.</p>
+                </div><!-- /.service-body -->
+                <div class="service-img">
+                  <img src="/assets/images/services/9.jpg" alt="Ultrasound & Scanning">
+                </div>
+                <a href="/tests-services.html" class="service-more">
+                  <i class="plus-icon">+</i>
+                </a>
+              </div><!-- /.service-item -->
+
+              <!-- service item #4: Home Sample Collection -->
+              <div class="service-item">
+                <div class="service-body">
+                  <div class="service-icon">
+                    <i class="icon-allotropy icon-item"></i>
+                    <i class="icon-allotropy icon-item"></i>
+                  </div>
+                  <h4 class="service-title">
+                    <a href="/tests-book-visit.html">Home Sample Collection</a>
+                  </h4>
+                  <p class="service-desc">Convenient, sterile sample collection delivered right at your doorstep in Bengaluru with flexible morning and evening slots.</p>
+                </div><!-- /.service-body -->
+                <div class="service-img">
+                  <img src="/assets/images/services/10.jpg" alt="Home Sample Collection">
+                </div>
+                <a href="/tests-book-visit.html" class="service-more">
+                  <i class="plus-icon">+</i>
+                </a>
+              </div><!-- /.service-item -->
+
+              <!-- service item #5: Health Packages -->
+              <div class="service-item">
+                <div class="service-body">
+                  <div class="service-icon">
+                    <i class="icon-drugs icon-item"></i>
+                    <i class="icon-drugs icon-item"></i>
+                  </div>
+                  <h4 class="service-title">
+                    <a href="/tests-billing.html">Health Packages</a>
+                  </h4>
+                  <p class="service-desc">Full body health checks, senior health screening, diabetes profiles, and pre-marital checkup packages at discounted rates.</p>
+                </div><!-- /.service-body -->
+                <div class="service-img">
+                  <img src="/assets/images/services/11.jpg" alt="Health Packages">
+                </div>
+                <a href="/tests-billing.html" class="service-more">
+                  <i class="plus-icon">+</i>
+                </a>
+              </div><!-- /.service-item -->
+            </div><!-- /.slick-carousel -->
+          </div><!-- /.col-12 -->
+        </div><!-- /.row -->
+
+        <div class="cat-area pt-50 pb-50 mt-60 border-top">
+          <div class="row align-items-center">
+            <div class="col-md-12 col-lg-6 col-xl-5">
+              <p class="font-weight-bold mb-0">Need a test or want to schedule home collection in Bengaluru?
+                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="color-secondary font-weight-bold">Chat with us on WhatsApp</a>
+              </p>
+            </div><!-- /.col-xl-5 -->
+            <div class="col-md-12 col-lg-6 col-xl-6 offset-xl-1 d-flex flex-wrap justify-content-xl-end align-items-center">
+              <a href="/tests-services.html" class="btn btn-primary btn-xl mr-30">
+                <span>View All Services</span>
+                <i class="icon-arrow-right"></i>
+              </a>
+              <div class="contact-phone d-flex align-items-center">
+                <div class="phone-icon mr-20">
+                  <i class="icon-phone icon-item"></i>
+                </div>
+                <span class="fz-14">Reception: <a href="tel:918884933339" class="font-weight-bold">+91 88849 33339</a></span>
+              </div>
+            </div><!-- /.col-xl-6 -->
+          </div><!-- /.row -->
+        </div><!-- /.Call to action Area -->
+      </div><!-- /.container -->
+    </section><!-- /.Services Layout 4 -->
+
+    <!-- ========================
+      Health Checkup Packages
+    =========================== -->
+    <section class="fancybox-layout4 bg-overlay bg-overlay-primary-gradient pt-100 pb-100">
+      <div class="bg-img"><img src="/assets/images/backgrounds/1.jpg" alt="Health Packages"></div>
+      <div class="container">
+        <div class="row heading-layout2 heading-light mb-50">
+          <div class="col-12">
+            <h2 class="heading-subtitle">Save More &amp; Stay Healthy</h2>
+          </div>
+          <div class="col-sm-12 col-md-12 col-lg-6">
+            <h3 class="heading-title">Popular Health Checkup Packages</h3>
+          </div>
+          <div class="col-sm-12 col-md-12 col-lg-6">
+            <p class="heading-desc font-weight-bold">Comprehensive preventive health checkups covering vital organs, blood profiling, diabetes parameters, and vitamin levels at affordable, transparent prices.</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <!-- Package #1: Super Man/Woman Care (Most Popular) -->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-package-card featured">
+              <div class="carex-pkg-header">
+                <div class="carex-pkg-badge-row">
+                  <span class="carex-pkg-badge carex-pkg-badge-popular">
+                    <i class="fas fa-fire mr-1"></i> Most Popular
+                  </span>
+                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> 40+ Tests</span>
+                </div>
+                <h4 class="carex-pkg-title">Super Man/Woman Care</h4>
+                <p class="carex-pkg-desc">Complete health checkup covering vitamins, diabetes, liver, kidney, heart, bone &amp; hormone profiles.</p>
+                <div class="carex-pkg-price-box">
+                  <div class="carex-pkg-price-wrap">
+                    <span class="carex-pkg-currency">&#8377;</span>
+                    <span class="carex-pkg-amount">9,100</span>
+                    <span class="carex-pkg-period">/ all-inclusive</span>
+                  </div>
+                  <span class="carex-pkg-tag"><i class="fas fa-shield-alt mr-1"></i> Full Organ Care</span>
+                </div>
+                <div class="carex-pkg-features">
+                  <div class="carex-pkg-features-title">
+                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
+                  </div>
+                  <ul class="carex-pkg-list">
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> Complete Blood Count (CBC + ESR)</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vitamin Profile:</strong> Vit. B12 &amp; Vit. D (25-OH)</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Diabetes Screen:</strong> Fasting BSL &amp; HbA1c</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Liver Panel:</strong> LFT (7 vital parameters)</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Kidney Panel:</strong> KFT &amp; eGFR filtration</span></li>
+                  </ul>
+                </div>
+              </div>
+              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Super%20Man/Woman%20Health%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-featured">
+                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Package #2: Basic Health Care -->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-package-card">
+              <div class="carex-pkg-header">
+                <div class="carex-pkg-badge-row">
+                  <span class="carex-pkg-badge carex-pkg-badge-essential">
+                    <i class="fas fa-heartbeat mr-1"></i> Essential
+                  </span>
+                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> 25+ Tests</span>
+                </div>
+                <h4 class="carex-pkg-title">Basic Health Care</h4>
+                <p class="carex-pkg-desc">Essential baseline health screening with vital organ profiling for early detection.</p>
+                <div class="carex-pkg-price-box">
+                  <div class="carex-pkg-price-wrap">
+                    <span class="carex-pkg-currency">&#8377;</span>
+                    <span class="carex-pkg-amount">4,400</span>
+                    <span class="carex-pkg-period">/ all-inclusive</span>
+                  </div>
+                  <span class="carex-pkg-tag"><i class="fas fa-check-circle mr-1"></i> Routine Baseline</span>
+                </div>
+                <div class="carex-pkg-features">
+                  <div class="carex-pkg-features-title">
+                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
+                  </div>
+                  <ul class="carex-pkg-list">
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> General Blood Count</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Diabetes:</strong> Fasting Blood Sugar (BSL)</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Liver Panel:</strong> Complete Liver Function (LFT)</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Kidney Panel:</strong> BUN, Creatinine, Uric Acid</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Lipid Profile:</strong> Total Cholesterol &amp; eGFR</span></li>
+                  </ul>
+                </div>
+              </div>
+              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Basic%20Health%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
+                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Package #3: Senior Man/Woman Care -->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-package-card">
+              <div class="carex-pkg-header">
+                <div class="carex-pkg-badge-row">
+                  <span class="carex-pkg-badge carex-pkg-badge-senior">
+                    <i class="fas fa-user-shield mr-1"></i> Senior Care
+                  </span>
+                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> 50+ Tests</span>
+                </div>
+                <h4 class="carex-pkg-title">Senior Man/Woman Care</h4>
+                <p class="carex-pkg-desc">Advanced geriatric health profiling with thalassemia screen, homocysteine &amp; PSA.</p>
+                <div class="carex-pkg-price-box">
+                  <div class="carex-pkg-price-wrap">
+                    <span class="carex-pkg-currency">&#8377;</span>
+                    <span class="carex-pkg-amount">12,450</span>
+                    <span class="carex-pkg-period">/ all-inclusive</span>
+                  </div>
+                  <span class="carex-pkg-tag"><i class="fas fa-award mr-1"></i> Geriatric Special</span>
+                </div>
+                <div class="carex-pkg-features">
+                  <div class="carex-pkg-features-title">
+                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
+                  </div>
+                  <ul class="carex-pkg-list">
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Blood Profile:</strong> CBC &amp; Thalassemia Screen</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vitamins:</strong> Vitamin B12 &amp; Vitamin D</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Diabetes:</strong> Fasting BSL &amp; HbA1c</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vital Organs:</strong> Full Liver, Kidney &amp; Heart Profile</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Special Markers:</strong> PSA (Men) / Thyroid (Women)</span></li>
+                  </ul>
+                </div>
+              </div>
+              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Senior%20Man/Woman%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
+                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Package #4: Diabetes Health Care Gold -->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-package-card">
+              <div class="carex-pkg-header">
+                <div class="carex-pkg-badge-row">
+                  <span class="carex-pkg-badge carex-pkg-badge-diabetes">
+                    <i class="fas fa-tint mr-1"></i> Diabetes Focus
+                  </span>
+                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> Metabolic Panel</span>
+                </div>
+                <h4 class="carex-pkg-title">Diabetes Health Care Gold</h4>
+                <p class="carex-pkg-desc">Targeted diabetes evaluation with insulin, lipid profile, and kidney assessment.</p>
+                <div class="carex-pkg-price-box">
+                  <div class="carex-pkg-price-wrap">
+                    <span class="carex-pkg-currency">&#8377;</span>
+                    <span class="carex-pkg-amount">6,750</span>
+                    <span class="carex-pkg-period">/ all-inclusive</span>
+                  </div>
+                  <span class="carex-pkg-tag"><i class="fas fa-chart-line mr-1"></i> Glycemic Panel</span>
+                </div>
+                <div class="carex-pkg-features">
+                  <div class="carex-pkg-features-title">
+                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
+                  </div>
+                  <ul class="carex-pkg-list">
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> Complete Blood Count</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Glucose Profile:</strong> BSL (Fasting &amp; Post-Prandial)</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Glycated Hemoglobin:</strong> HbA1c 3-Month Avg</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Hormone:</strong> Fasting Insulin Level</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Kidney Health:</strong> BUN, Creatinine &amp; UACR</span></li>
+                  </ul>
+                </div>
+              </div>
+              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Diabetes%20Gold%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
+                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Package #5: Diabetes Care Platinum -->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-package-card">
+              <div class="carex-pkg-header">
+                <div class="carex-pkg-badge-row">
+                  <span class="carex-pkg-badge carex-pkg-badge-platinum">
+                    <i class="fas fa-gem mr-1"></i> Comprehensive
+                  </span>
+                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> Advanced Suite</span>
+                </div>
+                <h4 class="carex-pkg-title">Diabetes Care Platinum</h4>
+                <p class="carex-pkg-desc">Annual comprehensive checkup for known diabetics with C-Peptide, vitamins &amp; full organ profiling.</p>
+                <div class="carex-pkg-price-box">
+                  <div class="carex-pkg-price-wrap">
+                    <span class="carex-pkg-currency">&#8377;</span>
+                    <span class="carex-pkg-amount">12,750</span>
+                    <span class="carex-pkg-period">/ all-inclusive</span>
+                  </div>
+                  <span class="carex-pkg-tag"><i class="fas fa-star mr-1"></i> Annual Suite</span>
+                </div>
+                <div class="carex-pkg-features">
+                  <div class="carex-pkg-features-title">
+                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
+                  </div>
+                  <ul class="carex-pkg-list">
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> Full Blood Count Profile</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vitamins:</strong> Vit. B12 &amp; Vit. D3</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Endocrine:</strong> BSL, HbA1c, Insulin, C-Peptide</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Organ Panels:</strong> Full LFT, KFT &amp; Lipid Profile</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Microalbuminuria:</strong> Urine UACR Ratio</span></li>
+                  </ul>
+                </div>
+              </div>
+              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Diabetes%20Platinum%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
+                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Package #6: Marriage Match Care -->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-package-card">
+              <div class="carex-pkg-header">
+                <div class="carex-pkg-badge-row">
+                  <span class="carex-pkg-badge carex-pkg-badge-marital">
+                    <i class="fas fa-ring mr-1"></i> Pre-Marital
+                  </span>
+                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> Couples Panel</span>
+                </div>
+                <h4 class="carex-pkg-title">Marriage Match Care</h4>
+                <p class="carex-pkg-desc">Pre-marriage health screening covering blood group, infectious markers &amp; thyroid profile.</p>
+                <div class="carex-pkg-price-box">
+                  <div class="carex-pkg-price-wrap">
+                    <span class="carex-pkg-currency">&#8377;</span>
+                    <span class="carex-pkg-amount">3,650</span>
+                    <span class="carex-pkg-period">/ all-inclusive</span>
+                  </div>
+                  <span class="carex-pkg-tag"><i class="fas fa-shield-alt mr-1"></i> Couple Wellness</span>
+                </div>
+                <div class="carex-pkg-features">
+                  <div class="carex-pkg-features-title">
+                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
+                  </div>
+                  <ul class="carex-pkg-list">
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Blood Grouping:</strong> ABO &amp; Rh Typing</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Infection Screen:</strong> HIV 1 &amp; 2, VDRL</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Hepatitis Screen:</strong> HBsAg &amp; Hepatitis C</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Genetic Screen:</strong> Thalassemia Screening</span></li>
+                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Thyroid Panel:</strong> Complete FT3, FT4, TSH</span></li>
+                  </ul>
+                </div>
+              </div>
+              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Marriage%20Match%20Health%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
+                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================
+     Why Choose DR CAREX (Why Choose Us)
+    ========================= -->
+    <section class="cta-layout1 bg-secondary pt-60 pb-60">
+      <div class="container">
+        <div class="row mb-40">
+          <div class="col-12 text-center text-white">
+            <span class="text-uppercase text-white-50 font-weight-bold" style="letter-spacing: 2px;">Why Choose Us</span>
+            <h2 class="text-white font-weight-bold mt-2">Why Patients Trust DR CAREX</h2>
+            <p class="text-white-50 max-w-xl mx-auto">We combine cutting-edge technology with compassionate service to deliver results you can trust.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-trust-card">
+              <div>
+                <div class="carex-trust-icon-box">
+                  <i class="fas fa-microscope"></i>
+                </div>
+                <h4 class="carex-trust-title">Accurate Results</h4>
+                <p class="carex-trust-desc">State-of-the-art automated analyzers ensure 99.8% precision on every blood test and pathology screening.</p>
+              </div>
+              <div class="carex-trust-badge"><i class="fas fa-shield-alt mr-1"></i> 99.8% Precision</div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-trust-card">
+              <div>
+                <div class="carex-trust-icon-box">
+                  <i class="fas fa-certificate"></i>
+                </div>
+                <h4 class="carex-trust-title">Certified Laboratory</h4>
+                <p class="carex-trust-desc">Fully equipped, hygienic diagnostic lab meeting the highest quality, safety, and calibration standards.</p>
+              </div>
+              <div class="carex-trust-badge"><i class="fas fa-award mr-1"></i> Standardized Protocols</div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-trust-card">
+              <div>
+                <div class="carex-trust-icon-box">
+                  <i class="fas fa-bolt"></i>
+                </div>
+                <h4 class="carex-trust-title">Fast Turnaround</h4>
+                <p class="carex-trust-desc">Most routine tests reported within 6–12 hours, with secure digital delivery to your WhatsApp &amp; Email.</p>
+              </div>
+              <div class="carex-trust-badge"><i class="fas fa-clock mr-1"></i> 6–12h Express Reporting</div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-trust-card">
+              <div>
+                <div class="carex-trust-icon-box">
+                  <i class="fas fa-home"></i>
+                </div>
+                <h4 class="carex-trust-title">Home Collection</h4>
+                <p class="carex-trust-desc">Trained and courteous phlebotomists come to your home in Bengaluru at your preferred scheduled time.</p>
+              </div>
+              <div class="carex-trust-badge"><i class="fas fa-map-marker-alt mr-1"></i> Doorstep Sample Pickup</div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-trust-card">
+              <div>
+                <div class="carex-trust-icon-box">
+                  <i class="fas fa-user-md"></i>
+                </div>
+                <h4 class="carex-trust-title">Experienced Doctors</h4>
+                <p class="carex-trust-desc">In-house general physicians and medical specialists available for consultation and follow-up care.</p>
+              </div>
+              <div class="carex-trust-badge"><i class="fas fa-stethoscope mr-1"></i> Clinical Consultation</div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
+            <div class="carex-trust-card">
+              <div>
+                <div class="carex-trust-icon-box">
+                  <i class="fas fa-tags"></i>
+                </div>
+                <h4 class="carex-trust-title">Affordable Pricing</h4>
+                <p class="carex-trust-desc">Transparent and fair pricing with discounted packages and zero hidden charges or surcharges.</p>
+              </div>
+              <div class="carex-trust-badge"><i class="fas fa-check-circle mr-1"></i> 100% Transparent Rates</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================
+      Patient Reviews / Testimonials
+    ========================= -->
+    <section class="banner-layout7 pt-80 pb-80">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-50">
+            <span class="text-uppercase color-secondary font-weight-bold" style="letter-spacing: 2px;">Patient Voices</span>
+            <h2 class="heading-title mt-2">What Our Patients Say</h2>
+            <div class="d-flex justify-content-center align-items-center mt-2">
+              <span class="text-warning mr-2">
+                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              </span>
+              <span class="font-weight-bold">5.0 / 5.0 Google Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4 mb-30">
+            <div class="p-4 border rounded shadow-sm h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="font-italic text-muted">"Exceptional service! The home collection was very convenient and the staff was extremely professional. Reports were delivered via WhatsApp within hours. Highly recommend Dr Carex for all diagnostic needs."</p>
+              </div>
+              <div class="d-flex align-items-center mt-3 pt-3 border-top">
+                <div class="mr-3 font-weight-bold rounded-circle bg-primary text-white d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;">PS</div>
+                <div>
+                  <h6 class="mb-0 font-weight-bold">Priya Sharma</h6>
+                  <small class="text-muted">Bengaluru · Verified Google Review</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-30">
+            <div class="p-4 border rounded shadow-sm h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="font-italic text-muted">"The best diagnostic lab in the Chikkabanavara area. Very clean, well-organised, and friendly staff. My thyroid and lipid reports were accurate and perfectly matched the doctor's expectations."</p>
+              </div>
+              <div class="d-flex align-items-center mt-3 pt-3 border-top">
+                <div class="mr-3 font-weight-bold rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;">RK</div>
+                <div>
+                  <h6 class="mb-0 font-weight-bold">Rajesh Kumar</h6>
+                  <small class="text-muted">Bengaluru · Verified Google Review</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-30">
+            <div class="p-4 border rounded shadow-sm h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="font-italic text-muted">"I've been visiting Dr Carex for my family's annual health checkups for 2 years. Always a smooth experience — quick sample collection, clear reports, and very reasonable pricing."</p>
+              </div>
+              <div class="d-flex align-items-center mt-3 pt-3 border-top">
+                <div class="mr-3 font-weight-bold rounded-circle bg-dark text-white d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;">DN</div>
+                <div>
+                  <h6 class="mb-0 font-weight-bold">Deepa Nair</h6>
+                  <small class="text-muted">Bengaluru · Verified Google Review</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================
+        Contact & Appointment Booking
+    =========================== -->
+    <section class="contact-layout3 bg-overlay bg-overlay-primary-gradient pt-80 pb-80">
+      <div class="bg-img"><img src="/assets/images/banners/6.jpg" alt="DR CAREX Diagnostics"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-5 d-flex flex-column justify-content-between text-white">
+            <div>
+              <div class="heading heading-light mb-30">
+                <h3 class="heading-title mb-20 text-white">Don't Delay Your Health Checkup</h3>
+                <p class="heading-desc text-white-50">Visit our modern clinic in Chikkabanavara, Bengaluru or contact our reception to book tests, schedule home collection, or consult our doctors.
+                </p>
+              </div>
+              <div class="d-flex flex-wrap mb-40">
+                <a href="tel:918884933339" class="btn btn-white mr-20 mb-2">
+                  <span>Call +91 88849 33339</span>
+                </a>
+                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-light btn-outlined mb-2">
+                  <span>WhatsApp Enquiry</span>
+                </a>
+              </div>
+            </div>
+            <div>
+              <p class="text-white font-weight-bold mb-20">Clinic Location &amp; Hours:</p>
+              <ul class="list-unstyled text-white-50" style="font-size: 14px; line-height: 2;">
+                <li><i class="fa fa-map-marker-alt text-primary mr-2"></i> Chikkabanavara, Bengaluru, Karnataka, India</li>
+                <li><i class="fa fa-phone text-primary mr-2"></i> Reception: +91 88849 33339</li>
+                <li><i class="fa fa-envelope text-primary mr-2"></i> drcarexdiagnostics@gmail.com</li>
+                <li><i class="fa fa-clock text-primary mr-2"></i> Open Daily: 7:00 AM – 9:00 PM</li>
+              </ul>
+            </div>
+          </div><!-- /.col-lg-5 -->
+
+          <div class="col-sm-12 col-md-12 col-lg-7">
+            <div class="contact-panel p-40 bg-white rounded shadow">
+              <form class="contact-panel-form" action="https://wa.me/918884933339" method="get" target="_blank">
+                <div class="row">
+                  <div class="col-sm-12">
+                    <h4 class="contact-panel-title font-weight-bold mb-2">Book an Appointment or Test</h4>
+                    <p class="contact-panel-desc mb-30 text-muted">Fill out the details below to schedule your clinic visit or home sample collection with our team.
+                    </p>
+                  </div>
+                  <div class="col-sm-6 col-md-6 col-lg-6">
+                    <div class="form-group">
+                      <label for="service">Select Service</label>
+                      <select id="service" class="form-control">
+                        <option value="General OPD Consultation">General OPD Consultation</option>
+                        <option value="Diagnostic Laboratory Blood Tests">Diagnostic Laboratory Blood Tests</option>
+                        <option value="Ultrasound &amp; Scanning">Ultrasound &amp; Scanning</option>
+                        <option value="Home Sample Collection">Home Sample Collection</option>
+                        <option value="Health Checkup Package">Health Checkup Package</option>
+                      </select>
+                    </div>
+                  </div><!-- /.col-lg-6 -->
+                  <div class="col-sm-6 col-md-6 col-lg-6">
+                    <div class="form-group">
+                      <label for="visitType">Visit Type</label>
+                      <select id="visitType" class="form-control">
+                        <option value="Clinic Visit">Clinic Visit (Chikkabanavara)</option>
+                        <option value="Home Sample Collection">Home Sample Collection (Doorstep)</option>
+                      </select>
+                    </div>
+                  </div><!-- /.col-lg-6 -->
+                  <div class="col-sm-6 col-md-6 col-lg-6">
+                    <div class="form-group">
+                      <label for="name">Full Name</label>
+                      <input type="text" class="form-control" placeholder="Your Name" id="name" required>
+                    </div>
+                  </div><!-- /.col-lg-6 -->
+                  <div class="col-sm-6 col-md-6 col-lg-6">
+                    <div class="form-group">
+                      <label for="phone">Phone Number</label>
+                      <input type="tel" class="form-control" placeholder="+91 00000 00000" id="phone" required>
+                    </div>
+                  </div><!-- /.col-lg-6 -->
+                  <div class="col-sm-6 col-md-6 col-lg-6">
+                    <div class="form-group form-group-date">
+                      <label for="date">Preferred Date</label>
+                      <input type="date" class="form-control" id="date" required>
+                    </div>
+                  </div><!-- /.col-lg-6 -->
+                  <div class="col-sm-6 col-md-6 col-lg-6">
+                    <div class="form-group form-group-date">
+                      <label for="time">Preferred Time</label>
+                      <input type="time" class="form-control" id="time" required>
+                    </div>
+                  </div><!-- /.col-lg-6 -->
+                  <div class="col-12 mt-2">
+                    <button type="submit" class="btn btn-secondary btn-block btn-xhight font-weight-bold">
+                      <span>Schedule Appointment via WhatsApp</span> <i class="icon-arrow-right"></i>
+                    </button>
+                    <small class="text-muted d-block text-center mt-2">Our reception team will confirm your slot promptly.</small>
+                  </div><!-- /.col-lg-12 -->
+                </div><!-- /.row -->
+              </form>
+            </div>
+          </div><!-- /.col-lg-7 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.contact layout 3 -->
+{% endblock %}

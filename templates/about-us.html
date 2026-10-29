@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About Us | DR CAREX DIAGNOSTICS &amp; POLYCLINIC{% endblock %}
+
+{% block content %}
+        <!-- ========================
+           Page Breadcrumb Hero (Recommended Banner Size: 1920x400)
+        =========================== -->
+    <section class="carex-page-hero" style="background-image: url('assets/images/page-titles/breadcrumb-banner.jpg');">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1>ABOUT US</h1>
+            <div class="carex-breadcrumb-box">
+              <a href="index.html"><i class="fas fa-home mr-1"></i> Home</a>
+              <span class="sep">&gt;</span>
+              <span class="current">About Us</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+      About Layout 1
+    =========================== -->
+    <section class="about-layout1 pt-100 pb-100">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-10 col-lg-10 col-xl-7">
+            <div class="heading-layout2">
+              <h2 class="heading-subtitle color-body">Accurate Results. Trusted Care.</h2>
+              <h3 class="heading-title mb-40">Your Trusted Healthcare Partner Delivering Precision Diagnostics in Bengaluru</h3>
+            </div>
+            <div class="about-img">
+              <div class="about-badge">
+                <div class="about-icon"><i class="icon-beaker"></i></div>
+              </div>
+              <img src="/assets/images/about/1.png" alt="about" class="w-100">
+            </div>
+          </div><!-- /.col-7 -->
+          <div class="col-sm-12 col-md-10 col-lg-10 col-xl-5">
+            <div class="about-Text">
+              <p class="mb-20">At DR CAREX DIAGNOSTICS &amp; POLYCLINIC, our mission is to deliver accurate, reliable, and timely medical diagnostic reports to empower both patients and doctors in making critical health decisions.</p>
+              <p class="mb-30">Our state-of-the-art facility in Chikkabanavara features fully automated analyzers, certified technicians, qualified general physicians, and trained phlebotomists who handle routine and specialized tests with the utmost precision and care.</p>
+              <div class="d-flex flex-wrap align-items-center mb-30">
+                <a href="/tests-book-visit.html" class="btn btn-secondary btn-xl mr-30">
+                  <span>Book a Home Visit</span>
+                  <i class="icon-arrow-right"></i>
+                </a>
+              </div>
+              <ul class="features-list list-unstyled mb-0">
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">10k+ Patients Served Across Bengaluru</h4>
+                </li>
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">99.8% Test Accuracy with Automated Analyzers</h4>
+                </li>
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">Fast 6-12 Hour Turnaround Time</h4>
+                </li>
+                <li class="feature-item">
+                  <i class="feature-icon"></i>
+                  <h4 class="feature-title mb-0">5.0 / 5.0 Google Rating from Happy Patients</h4>
+                </li>
+              </ul>
+            </div>
+          </div><!-- /.col-5 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.About Layout 1 -->
+
+    <!-- ======================
+     Why Choose Us
+    ========================= -->
+    <section class="fancybox-layout1 pb-80 pt-60 bg-gray">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-6 offset-lg-3">
+            <div class="heading text-center mb-50">
+              <h2 class="heading-subtitle">Our Values</h2>
+              <h3 class="heading-title">Why Patients Choose DR CAREX</h3>
+            </div>
+          </div><!-- /.col-lg-6 -->
+        </div><!-- /.row -->
+        <div class="row">
+          <div class="col-sm-6 col-md-4 col-lg-4 mb-30">
+            <div class="p-4 bg-white rounded shadow-sm h-100">
+              <h4 class="font-weight-bold mb-2"><i class="fa fa-microscope color-primary mr-2"></i> Modern Equipment</h4>
+              <p class="text-muted" style="font-size: 14px;">Equipped with cutting-edge automated biochemistry, hematology, and ultrasound instruments ensuring high diagnostic reliability.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4 col-lg-4 mb-30">
+            <div class="p-4 bg-white rounded shadow-sm h-100">
+              <h4 class="font-weight-bold mb-2"><i class="fa fa-user-md color-primary mr-2"></i> Qualified Physicians</h4>
+              <p class="text-muted" style="font-size: 14px;">Experienced general OPD doctors available for consultations, preventive health assessments, and review of diagnostic findings.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4 col-lg-4 mb-30">
+            <div class="p-4 bg-white rounded shadow-sm h-100">
+              <h4 class="font-weight-bold mb-2"><i class="fa fa-home color-primary mr-2"></i> Doorstep Collection</h4>
+              <p class="text-muted" style="font-size: 14px;">Hygienic, single-use sterile collection by trained phlebotomists at your convenience, with digital reports sent on WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+{% endblock %}
