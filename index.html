@@ -14,9 +14,11 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/libraries.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=logo-blue-2">
+  <link rel="stylesheet" href="assets/css/style.css?v=clean-nav-v8">
+  <link rel="stylesheet" href="assets/css/metropolis-header.css?v=clean-nav-v8">
   
 
   <style>
@@ -109,16 +111,88 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 8px #10b981;
+      background: #0077b6;
+      box-shadow: 0 0 8px #0077b6;
       margin-right: 8px;
       vertical-align: middle;
       animation: pulse-live 2s infinite;
     }
     @keyframes pulse-live {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-      70% { transform: scale(1); box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 7px rgba(0, 119, 182, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0); }
+    }
+
+    /* ========================================================
+       CAREX TOPBAR TICKER — marquee announcement strip
+       ======================================================== */
+    .carex-ticker-bar {
+      background: linear-gradient(90deg, #0a1560 0%, #0e2a8a 50%, #0a1560 100%);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.18);
+      height: 34px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .carex-ticker-label i {
+      margin-right: 7px;
+      font-size: 13px;
+      animation: pulse-live 2s infinite;
+    }
+    .carex-ticker-track-wrap {
+      flex: 1;
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%);
+    }
+    .carex-ticker-track {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: center;
+      width: max-content;
+      animation: carex-ticker-scroll 22s linear infinite;
+    }
+    .carex-ticker-track:hover {
+      animation-play-state: paused;
+    }
+    .carex-ticker-item {
+      display: inline-flex;
+      align-items: center;
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: #e0eaff;
+      white-space: nowrap;
+      padding: 0 36px;
+      letter-spacing: 0.25px;
+    }
+    .carex-ticker-item i {
+      color: #38bdf8;
+      margin-right: 9px;
+      font-size: 14px;
+    }
+    .carex-ticker-sep {
+      color: rgba(56, 189, 248, 0.45);
+      font-size: 18px;
+      padding: 0 4px;
+      user-select: none;
+    }
+    /* Scooter delivery SVG icon in ticker */
+    .carex-scooter-icon {
+      display: inline-block;
+      width: 28px;
+      height: 19px;
+      vertical-align: middle;
+      margin-right: 9px;
+      flex-shrink: 0;
+      overflow: visible;
+      transform: scaleX(-1);
+    }
+    @keyframes carex-ticker-scroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     .header-topbar-right {
@@ -664,6 +738,95 @@
       aspect-ratio: 1600 / 900;
       object-fit: cover;
     }
+    /* Slide 1 — Clinic Reception & Hospital Branding Wall */
+    .slider .slide-item.carex-clinic-slide,
+    .slider .slide-item.carex-clinic-slide.bg-img,
+    .slide-item.carex-clinic-slide {
+      --image-required-size: "1920 x 1080 px";
+      --image-aspect-ratio: "16:9 Widescreen";
+      --image-file: "assets/images/sliders/carex-clinic.jpg";
+      --designer-safe-zone: "Keep logo on RIGHT side, top 100-320px";
+      background-position: right top !important;
+      background-size: cover !important;
+    }
+    .slide-item.carex-clinic-slide .bg-img img {
+      object-position: right top !important;
+    }
+    @media (max-width: 991px) {
+      .slider .slide-item.carex-clinic-slide,
+      .slider .slide-item.carex-clinic-slide.bg-img,
+      .slide-item.carex-clinic-slide {
+        background-position: 90% top !important;
+      }
+      .slide-item.carex-clinic-slide .bg-img img {
+        object-position: 90% top !important;
+      }
+    }
+    @media (max-width: 767px) {
+      .slider .slide-item.carex-clinic-slide,
+      .slider .slide-item.carex-clinic-slide.bg-img,
+      .slide-item.carex-clinic-slide {
+        background-position: 88% top !important;
+      }
+      .slide-item.carex-clinic-slide .bg-img img {
+        object-position: 88% top !important;
+      }
+    }
+    @media (max-width: 480px) {
+      .slider .slide-item.carex-clinic-slide,
+      .slider .slide-item.carex-clinic-slide.bg-img,
+      .slide-item.carex-clinic-slide {
+        background-position: 85% top !important;
+      }
+      .slide-item.carex-clinic-slide .bg-img img {
+        object-position: 85% top !important;
+      }
+    }
+
+    /* Slide 2 — Laboratory & Diagnostic Testing */
+    .slider .slide-item.carex-lab-slide,
+    .slider .slide-item.carex-lab-slide.bg-img,
+    .slide-item.carex-lab-slide {
+      --image-required-size: "1920 x 1080 px";
+      --image-aspect-ratio: "16:9 Widescreen";
+      --image-file: "assets/images/sliders/carex-lab.jpg";
+      --designer-safe-zone: "Microscope & lab equipment on RIGHT side";
+      background-position: right center !important;
+      background-size: cover !important;
+    }
+    .slide-item.carex-lab-slide .bg-img img {
+      object-position: right center !important;
+    }
+    @media (max-width: 991px) {
+      .slider .slide-item.carex-lab-slide,
+      .slider .slide-item.carex-lab-slide.bg-img,
+      .slide-item.carex-lab-slide {
+        background-position: 90% center !important;
+      }
+      .slide-item.carex-lab-slide .bg-img img {
+        object-position: 90% center !important;
+      }
+    }
+    @media (max-width: 767px) {
+      .slider .slide-item.carex-lab-slide,
+      .slider .slide-item.carex-lab-slide.bg-img,
+      .slide-item.carex-lab-slide {
+        background-position: 88% center !important;
+      }
+      .slide-item.carex-lab-slide .bg-img img {
+        object-position: 88% center !important;
+      }
+    }
+    @media (max-width: 480px) {
+      .slider .slide-item.carex-lab-slide,
+      .slider .slide-item.carex-lab-slide.bg-img,
+      .slide-item.carex-lab-slide {
+        background-position: 85% center !important;
+      }
+      .slide-item.carex-lab-slide .bg-img img {
+        object-position: 85% center !important;
+      }
+    }
     .page-title .bg-img img {
       width: 100%;
       height: 100%;
@@ -799,9 +962,9 @@
       border: 1px solid rgba(37, 39, 117, 0.2) !important;
     }
     .carex-pkg-badge-senior {
-      background: rgba(16, 185, 129, 0.1) !important;
-      color: #047857 !important;
-      border: 1px solid rgba(16, 185, 129, 0.25) !important;
+      background: rgba(37, 39, 117, 0.08) !important;
+      color: #252775 !important;
+      border: 1px solid rgba(37, 39, 117, 0.2) !important;
     }
     .carex-pkg-badge-diabetes {
       background: rgba(217, 119, 6, 0.1) !important;
@@ -885,8 +1048,8 @@
     .carex-pkg-tag {
       font-size: 11px !important;
       font-weight: 700 !important;
-      color: #047857 !important;
-      background: #d1fae5 !important;
+      color: #252775 !important;
+      background: #dbeafe !important;
       padding: 3px 9px !important;
       border-radius: 6px !important;
       display: inline-flex !important;
@@ -930,9 +1093,9 @@
       width: 19px !important;
       height: 19px !important;
       border-radius: 50% !important;
-      background: #ecfdf5 !important;
-      color: #10b981 !important;
-      border: 1px solid #a7f3d0 !important;
+      background: #eef7ff !important;
+      color: #0077b6 !important;
+      border: 1px solid #bfdbfe !important;
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
@@ -1467,208 +1630,264 @@
     <!-- =========================
         Header
     =========================== -->
-    <header class="header header-layout1">
-      <div class="header-topbar">
-        <div class="container-fluid">
-          <div class="row align-items-center">
-            <div class="col-12">
-              <div class="topbar-content-wrap d-flex align-items-center justify-content-between">
-                <ul class="contact-list d-flex flex-wrap align-items-center list-unstyled mb-0">
-                  <li>
-                    <span class="topbar-live-dot"></span>
-                    <i class="icon-phone"></i><a href="tel:918884933339"><strong>Call Us:</strong>&nbsp;+91 88849 33339</a>
-                  </li>
-                  <li>
-                    <i class="icon-location"></i><a href="contact-us.html">Chikkabanavara, Bengaluru</a>
-                  </li>
-                  <li>
-                    <i class="icon-clock"></i><span>Open Daily: 7:00 am - 9:00 pm</span>
-                  </li>
-                </ul><!-- /.contact-list -->
-                <div class="header-topbar-right d-flex align-items-center">
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20chat%20with%20DR%20CAREX%20Diagnostics." target="_blank" class="header-topbar-whatsapp-btn" title="Chat on WhatsApp">
-                    <i class="fab fa-whatsapp"></i><span>WhatsApp Booking</span>
-                  </a>
-                  <ul class="social-icons list-unstyled mb-0 mr-20 d-flex align-items-center">
-                    <li><a href="https://wa.me/918884933339" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
-                    <li><a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                    <li><a href="#" title="Instagram"><i class="fab fa-instagram"></i></a></li>
-                  </ul><!-- /.social-icons -->
-                  <form class="header-topbar-search">
-                    <input type="text" class="form-control" placeholder="Search tests, packages...">
-                    <button class="header-topbar-search-btn" type="submit"><i class="fa fa-search"></i></button>
-                  </form>
+    <!-- =========================
+    Header (Metropolis-Style DR CAREX Diagnostic Header)
+=========================== -->
+<header class="header header-metropolis" id="mainHeader">
+  <!-- Top Announcement Bar -->
+  <div class="carex-metro-topbar" id="metroAnnouncementBar">
+    <div class="metro-container d-flex align-items-center justify-content-center position-relative">
+      <div class="metro-announcement-content">
+        <span class="announcement-highlight"><i class="fas fa-motorcycle mr-1" style="color: #252775;"></i> Home Collection in 60 Minutes*</span>
+        <span class="announcement-pipe">|</span>
+        <span class="announcement-highlight"><i class="fas fa-file-medical-alt mr-1" style="color: #252775;"></i> Reports in 6 Hours*</span>
+      </div>
+      <button type="button" class="metro-announcement-close" id="metroCloseAnnouncement" aria-label="Dismiss Announcement">&times;</button>
+    </div>
+  </div><!-- /.carex-metro-topbar -->
+
+  <!-- Main Navbar -->
+  <nav class="metro-navbar">
+    <div class="metro-container d-flex align-items-center justify-content-between">
+      
+      <!-- Left: Logo & Location Dropdown -->
+      <div class="metro-nav-left d-flex align-items-center">
+        <!-- Brand Logo -->
+        <a class="metro-brand" href="index.html" title="DR CAREX DIAGNOSTICS &amp; POLYCLINIC">
+          <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" class="metro-logo-img">
+        </a>
+
+        <!-- Location Pill & Center Info (Bengaluru, Chikkabanavara Main Center) -->
+        <div class="metro-location-wrapper position-relative">
+          <button type="button" class="metro-location-pill" id="metroLocationBtn" aria-expanded="false" aria-haspopup="true" title="DR CAREX Diagnostics Main Center Location">
+            <div class="loc-pin-wrap">
+              <svg viewBox="0 0 24 24" class="location-pin-svg" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+            </div>
+            <div class="metro-loc-text-wrap">
+              <div class="location-city-line">
+                <span class="location-name" id="metroCurrentCity">Bengaluru</span>
+                <span class="loc-badge-dot" title="Open Today"></span>
+              </div>
+              <span class="location-center-sub">Chikkabanavara (Main Center)</span>
+            </div>
+            <i class="fas fa-chevron-down location-arrow-icon"></i>
+          </button>
+          <div class="metro-location-dropdown" id="metroLocationMenu">
+            <div class="metro-loc-card-header">
+              <div class="d-flex align-items-center justify-content-between">
+                <span class="metro-loc-card-tag"><i class="fas fa-hospital mr-5"></i> Primary Facility</span>
+                <span class="metro-loc-status-badge"><span class="loc-live-dot"></span> Open 7 AM – 9 PM</span>
+              </div>
+            </div>
+            <div class="metro-loc-card-body">
+              <ul class="metro-location-list list-unstyled mb-0">
+                <li class="location-item active" data-city="Bengaluru (Chikkabanavara)">
+                  <div class="loc-main-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                  </div>
+                  <div class="loc-text">
+                    <strong>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</strong>
+                    <div class="loc-address"><i class="fas fa-check-circle mr-5 text-success"></i> Chikkabanavara (Main Center)</div>
+                    <div class="loc-sub">Bengaluru, Karnataka - 560090</div>
+                  </div>
+                </li>
+              </ul>
+              <div class="metro-loc-card-meta">
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-clock"></i>
+                  <span><strong>Timings:</strong> 7:00 AM – 9:00 PM (Daily)</span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-phone-alt"></i>
+                  <span><strong>Helpline:</strong> <a href="tel:918884933339">+91 88849 33339</a></span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-motorcycle"></i>
+                  <span><strong>Home Visit:</strong> Free Sample Pickup in 60 Mins</span>
                 </div>
               </div>
-            </div><!-- /.col-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container-fluid -->
-      </div><!-- /.header-topbar -->
-      <nav class="navbar navbar-expand-lg sticky-navbar">
-        <div class="container-fluid">
-          <a class="navbar-brand carex-brand" href="index.html">
-            <img src="assets/images/logo/logo-dark.png?v=carex-brand-1" class="logo-dark" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" width="220" height="54">
-          </a>
-          <button class="navbar-toggler" type="button">
-            <span class="menu-lines"><span></span></span>
-          </button>
-          <div class="collapse navbar-collapse justify-content-center" id="mainNavigation">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a href="index.html" class="nav-item-link active">Home</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item has-dropdown">
-                <a href="about-us.html" data-toggle="dropdown" class="dropdown-toggle nav-item-link">About Us</a>
-                <ul class="dropdown-menu">
-                  <li class="nav-item">
-                    <a href="about-us.html" class="nav-item-link">About DR CAREX</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="team.html" class="nav-item-link">Our Doctors &amp; Specialists</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="why-us.html" class="nav-item-link">Why Choose Us</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="testimonials.html" class="nav-item-link">Patient Reviews</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="faqs.html" class="nav-item-link">Help &amp; FAQs</a>
-                  </li> <!-- /.nav-item -->
-                </ul><!-- /.dropdown-menu -->
-              </li><!-- /.nav-item -->
-              <li class="nav-item has-dropdown">
-                <a href="tests-services.html" data-toggle="dropdown" class="dropdown-toggle nav-item-link">Services</a>
-                <ul class="dropdown-menu dropdown-menu-services">
-                  <li class="nav-item">
-                    <a href="tests-services.html" class="nav-item-link">
-                      <i class="fas fa-th-large"></i><span>All Services Overview</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="diagnostic-laboratory.html" class="nav-item-link">
-                      <i class="fas fa-microscope"></i><span>Diagnostic Laboratory</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="general-opd.html" class="nav-item-link">
-                      <i class="fas fa-user-md"></i><span>General OPD Consultation</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="ultrasound-scanning.html" class="nav-item-link">
-                      <i class="fas fa-wave-square"></i><span>Ultrasound &amp; Scanning</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="home-sample-collection.html" class="nav-item-link">
-                      <i class="fas fa-home"></i><span>Home Sample Collection</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="ecg-cardiovascular.html" class="nav-item-link">
-                      <i class="fas fa-heartbeat"></i><span>ECG &amp; Cardiovascular Tests</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="health-packages.html" class="nav-item-link">
-                      <i class="fas fa-shield-alt"></i><span>Health Checkup Packages</span>
-                    </a>
-                  </li>
-                </ul><!-- /.dropdown-menu -->
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="team.html" class="nav-item-link">Doctors</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="tests-book-visit.html" class="nav-item-link">Home Collection</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="blog.html" class="nav-item-link">Blog</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="contact-us.html" class="nav-item-link">Contact</a>
-              </li><!-- /.nav-item -->
-            </ul><!-- /.navbar-nav -->
-            <ul class="header-actions d-flex align-items-center position-relative list-unstyled mb-0">
-              <li class="d-none d-lg-flex align-items-center">
-                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="carex-btn-appointment">
-                  <i class="far fa-calendar-check"></i>
-                  <span>Book Appointment</span>
-                </a>
-              </li>
-            </ul>
-            <button class="close-mobile-menu d-block d-lg-none"><i class="fas fa-times"></i></button>
-          </div><!-- /.navbar-collapse -->
-          <div class="carex-contact-phone d-none d-xl-flex align-items-center">
-            <div class="carex-phone-badge"><i class="fas fa-headset"></i></div>
-            <div class="carex-phone-info">
-              <span class="carex-phone-label">Call Reception</span>
-              <a class="carex-phone-number" href="tel:918884933339">+91&nbsp;88849&nbsp;33339</a>
             </div>
           </div>
-        </div><!-- /.container -->
-      </nav><!-- /.navabr -->
-      <script>
-        (function() {
-          function highlightActiveNav() {
-            var path = window.location.pathname.toLowerCase();
-            var page = path.split("/").pop();
-            if (!page || page === "" || page === "carex" || page === "carex/") {
-              page = "index.html";
-            }
-            // Strip queries/hashes
-            page = page.split("?")[0].split("#")[0];
+        </div>
+      </div>
+      <!-- /.metro-nav-left -->
 
-            var navLinks = document.querySelectorAll(".header .navbar-nav > .nav-item > .nav-item-link");
-            navLinks.forEach(function(l) { l.classList.remove("active"); });
+      <!-- Center: Search Bar & Core Navigation -->
+      <div class="metro-nav-center d-flex align-items-center">
+        <!-- Search Bar (Rounded pill with magnifying glass) -->
+        <div class="metro-search-wrapper position-relative">
+          <form class="metro-search-form" id="metroSearchForm" action="blood-tests.html" method="GET">
+            <input type="text" name="q" class="metro-search-input" id="metroSearchInput" placeholder="Search Tests &amp; Checkups" autocomplete="off">
+            <button type="submit" class="metro-search-btn" aria-label="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+          </form>
+          <!-- Autocomplete Suggestions -->
+          <div class="metro-search-suggestions" id="metroSearchSuggestions" style="display: none;">
+            <div class="suggestion-header">Popular Diagnostic Tests</div>
+            <a href="blood-tests.html?q=Complete+Blood+Count" class="suggestion-item"><i class="fas fa-flask"></i> Complete Blood Count (CBC)</a>
+            <a href="blood-tests.html?q=HbA1c" class="suggestion-item"><i class="fas fa-flask"></i> HbA1c (Glycated Hemoglobin)</a>
+            <a href="blood-tests.html?q=Thyroid" class="suggestion-item"><i class="fas fa-flask"></i> Thyroid Profile Total (T3, T4, TSH)</a>
+            <a href="blood-tests.html?q=Lipid" class="suggestion-item"><i class="fas fa-flask"></i> Lipid Profile (Cholesterol &amp; Triglycerides)</a>
+            <a href="blood-tests.html?q=Liver" class="suggestion-item"><i class="fas fa-flask"></i> Liver Function Test (LFT)</a>
+            <a href="blood-tests.html?q=Kidney" class="suggestion-item"><i class="fas fa-flask"></i> Kidney Function Test (KFT)</a>
+            <a href="health-packages.html" class="suggestion-item highlight-package"><i class="fas fa-user-check"></i> Full Body Health Checkup Packages</a>
+          </div>
+        </div><!-- /.metro-search-wrapper -->
 
-            var aboutPages = ["about-us.html", "why-us.html", "testimonials.html", "faqs.html"];
-            var servicePages = [
-              "tests-services.html", "diagnostic-laboratory.html", "general-opd.html",
-              "ultrasound-scanning.html", "home-sample-collection.html", "ecg-cardiovascular.html",
-              "health-packages.html", "tests-single-test.html", "tests-prepare-test.html",
-              "tests-accreditation.html", "tests-billing.html", "supplies.html", "supplies-single.html"
-            ];
-            var blogPages = ["blog.html", "blog-single-post.html"];
+        <!-- Nav Items -->
+        <ul class="metro-nav-links list-unstyled mb-0 d-flex align-items-center">
+          <li class="metro-nav-item">
+            <a href="blood-tests.html" class="metro-nav-link" id="navBloodTests">
+              <span>Blood Tests</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="health-packages.html" class="metro-nav-link" id="navFullBody">
+              <span>Full Body Packages</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="home-sample-collection.html" class="metro-pill-btn" id="navHomeVisit">
+              <span>Home Visit</span>
+            </a>
+          </li>
+        </ul>
+      </div><!-- /.metro-nav-center -->
 
-            var target = null;
-            if (page === "index.html") {
-              target = document.querySelector('.header .navbar-nav a[href="index.html"]');
-            } else if (page === "contact-us.html") {
-              target = document.querySelector('.header .navbar-nav a[href="contact-us.html"]');
-            } else if (page === "team.html") {
-              target = document.querySelector('.header .navbar-nav a[href="team.html"]');
-            } else if (page === "tests-book-visit.html") {
-              target = document.querySelector('.header .navbar-nav a[href="tests-book-visit.html"]');
-            } else if (blogPages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="blog.html"]');
-            } else if (aboutPages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="about-us.html"]');
-            } else if (servicePages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="tests-services.html"]');
-            }
+            <!-- Right: WhatsApp, Phone, (No Login), Cart Button -->
+      <div class="metro-nav-right d-flex align-items-center">
+        <!-- WhatsApp Icon Button -->
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="metro-icon-btn metro-whatsapp-btn" title="Chat on WhatsApp" aria-label="WhatsApp">
+          <img src="assets/images/icons/whatsapp.svg" alt="WhatsApp" class="metro-whatsapp-img" width="36" height="36">
+        </a>
 
-            if (target) {
-              target.classList.add("active");
-            }
-          }
-          if (document.readyState === "loading") {
-            document.addEventListener("DOMContentLoaded", highlightActiveNav);
-          } else {
-            highlightActiveNav();
-          }
-        })();
-      </script>
-    </header><!-- /.Header -->
+        <!-- Call Phone Icon Button -->
+        <a href="tel:918884933339" class="metro-icon-btn metro-phone-btn" title="Call Us: +91 88849 33339" aria-label="Call Reception">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 3.99c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.61c0-.55-.45-1-1-1z"/></svg>
+        </a>
+
+        <!-- Add to Cart Button with Counter Badge (0) -->
+        <button type="button" class="metro-cart-btn position-relative" id="metroCartBtn" aria-label="Shopping Cart (0 items)">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span class="metro-cart-badge" id="metroCartCount">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button (Visible on mobile/tablet) -->
+        <button type="button" class="metro-mobile-toggle d-xl-none" id="metroMobileToggle" aria-label="Toggle Navigation">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div><!-- /.metro-nav-right -->
+
+    </div><!-- /.metro-container -->
+  </nav><!-- /.metro-navbar -->
+
+  <!-- Mobile Menu Drawer (Responsive for Mobile Screens) -->
+  <div class="metro-mobile-drawer" id="metroMobileDrawer">
+    <div class="metro-mobile-drawer-header d-flex align-items-center justify-content-between">
+      <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX" class="mobile-logo-img">
+      <button type="button" class="metro-drawer-close" id="metroCloseDrawer">&times;</button>
+    </div>
+    <div class="metro-mobile-drawer-body">
+      <!-- Mobile Search Form -->
+      <form class="metro-mobile-search mb-20" action="blood-tests.html" method="GET">
+        <input type="text" name="q" placeholder="Search Tests &amp; Checkups" class="form-control">
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+
+      <!-- Primary Metropolis Links -->
+      <ul class="metro-mobile-menu list-unstyled mb-20">
+        <li>
+          <a href="blood-tests.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-flask"></i> <strong>Blood Tests</strong>
+          </a>
+        </li>
+        <li>
+          <a href="health-packages.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-user-check"></i> <strong>Full Body Packages</strong>
+          </a>
+        </li>
+        <li>
+          <a href="home-sample-collection.html" class="mobile-menu-item highlight-pill">
+            <i class="fas fa-home"></i> <strong>Home Visit (Book Express Collection)</strong>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-menu-divider"></div>
+      <div class="mobile-menu-section-title">Explore DR CAREX</div>
+
+      <!-- Secondary Sections kept accessible in menu & footer -->
+      <ul class="metro-mobile-menu list-unstyled">
+        <li><a href="index.html" class="mobile-menu-item"><i class="fas fa-th-large"></i> Home</a></li>
+        <li><a href="tests-services.html" class="mobile-menu-item"><i class="fas fa-stethoscope"></i> Diagnostic Services Overview</a></li>
+        <li><a href="diagnostic-laboratory.html" class="mobile-menu-item sub-item"><i class="fas fa-microscope"></i> Diagnostic Laboratory</a></li>
+        <li><a href="general-opd.html" class="mobile-menu-item sub-item"><i class="fas fa-user-md"></i> General OPD Consultation</a></li>
+        <li><a href="ultrasound-scanning.html" class="mobile-menu-item sub-item"><i class="fas fa-wave-square"></i> Ultrasound &amp; Scanning</a></li>
+        <li><a href="ecg-cardiovascular.html" class="mobile-menu-item sub-item"><i class="fas fa-heartbeat"></i> ECG &amp; Cardiovascular</a></li>
+        <li><a href="team.html" class="mobile-menu-item"><i class="fas fa-user-nurse"></i> Our Doctors &amp; Specialists</a></li>
+        <li><a href="about-us.html" class="mobile-menu-item"><i class="fas fa-hospital"></i> About DR CAREX</a></li>
+        <li><a href="why-us.html" class="mobile-menu-item"><i class="fas fa-award"></i> Why Choose Us</a></li>
+        <li><a href="blog.html" class="mobile-menu-item"><i class="fas fa-newspaper"></i> Health Blog &amp; Tips</a></li>
+        <li><a href="contact-us.html" class="mobile-menu-item"><i class="fas fa-map-marker-alt"></i> Contact Clinic</a></li>
+      </ul>
+
+      <!-- Mobile CTA Contacts -->
+      <div class="mobile-drawer-cta mt-20">
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-success btn-block mb-10">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="tel:918884933339" class="btn btn-primary btn-block">
+          <i class="fas fa-phone-alt"></i> Call +91 88849 33339
+        </a>
+      </div>
+    </div>
+  </div><!-- /.metro-mobile-drawer -->
+  <div class="metro-drawer-overlay" id="metroDrawerOverlay"></div>
+
+  <!-- Cart Off-canvas Drawer / Modal -->
+  <div class="metro-cart-drawer" id="metroCartDrawer">
+    <div class="metro-cart-drawer-header d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <i class="fas fa-shopping-cart cart-header-icon mr-10"></i>
+        <h5 class="mb-0">My Cart (<span id="cartDrawerCount">0</span> items)</h5>
+      </div>
+      <button type="button" class="metro-drawer-close" id="metroCloseCart">&times;</button>
+    </div>
+    <div class="metro-cart-drawer-body">
+      <!-- Empty Cart State -->
+      <div class="metro-cart-empty text-center py-40">
+        <div class="cart-empty-icon mb-15">
+          <i class="fas fa-shopping-basket"></i>
+        </div>
+        <h6 class="cart-empty-title">Your Health Cart is Empty</h6>
+        <p class="cart-empty-desc">You have not added any blood tests or health checkup packages yet. Browse our diagnostic catalog to book tests.</p>
+        <div class="cart-empty-actions mt-20">
+          <a href="blood-tests.html" class="btn btn-primary btn-block mb-10">
+            <i class="fas fa-flask"></i> Browse Blood Tests
+          </a>
+          <a href="health-packages.html" class="btn btn-outline-primary btn-block">
+            <i class="fas fa-user-check"></i> Explore Full Body Packages
+          </a>
+        </div>
+      </div>
+    </div>
+  </div><!-- /.metro-cart-drawer -->
+  <div class="metro-cart-overlay" id="metroCartOverlay"></div>
+</header><!-- /.Header --><!-- /.Header -->
 <!-- ============================
         Hero Slider
     ============================== -->
     <section class="slider">
       <div class="slick-carousel carousel-dots-light m-slides-0"
         data-slick='{"slidesToShow": 1,"autoplay": true, "arrows": true, "dots": true, "speed": 700,"fade": true,"cssEase": "linear"}'>
-        <div class="slide-item bg-overlay align-v-h">
-          <div class="bg-img"><img src="assets/images/sliders/1.jpg" alt="DR CAREX Diagnostics"></div>
+        <div class="slide-item bg-overlay align-v-h carex-clinic-slide"
+             data-image-spec="1920x1080 (16:9 Full HD)" 
+             data-image-size="1920x1080" 
+             data-image-aspect-ratio="16:9" 
+             data-image-file="assets/images/sliders/carex-clinic.jpg"
+             style="background-position: right top !important;">
+          <div class="bg-img"><img src="assets/images/sliders/carex-clinic.jpg" width="1920" height="1080" alt="DR CAREX Diagnostics Clinic – Reception & Waiting Area"></div>
           <div class="container">
             <div class="row align-items-center">
               <div class="col-sm-12 col-md-12 col-lg-12 col-xl-7">
@@ -1687,47 +1906,17 @@
                   </div>
                 </div><!-- /.slide-content -->
               </div><!-- /.col-xl-7 -->
-              <div class="col-sm-12 col-md-12 col-lg-12 col-xl-4 offset-xl-1">
-                <div class="fancybox-layout5 p-0 m-0">
-                  <div class="fancybox-container">
-                    <!-- fancybox item #1 -->
-                    <div class="fancybox-item">
-                      <div class="fancybox-body">
-                        <div class="fancybox-icon">
-                          <i class="icon-chemical5"></i>
-                        </div><!-- /.fancybox-icon -->
-                        <h4 class="fancybox-title">Automated Analyzers</h4>
-                        <p class="mb-0 text-white-50" style="font-size: 13px;">99.8% precision testing equipment</p>
-                      </div><!-- /.fancybox-body -->
-                    </div><!-- /.fancybox-item -->
-                    <!-- fancybox item #2 -->
-                    <div class="fancybox-item">
-                      <div class="fancybox-body">
-                        <div class="fancybox-icon">
-                          <i class="icon-chemical2"></i>
-                        </div><!-- /.fancybox-icon -->
-                        <h4 class="fancybox-title">Certified Laboratory</h4>
-                        <p class="mb-0 text-white-50" style="font-size: 13px;">High safety &amp; quality standards</p>
-                      </div><!-- /.fancybox-body -->
-                    </div><!-- /.fancybox-item -->
-                    <!-- fancybox item #3 -->
-                    <div class="fancybox-item">
-                      <div class="fancybox-body">
-                        <div class="fancybox-icon">
-                          <i class="icon-archive"></i>
-                        </div><!-- /.fancybox-icon -->
-                        <h4 class="fancybox-title">Fast 6-12h Reports</h4>
-                        <p class="mb-0 text-white-50" style="font-size: 13px;">Digital delivery via WhatsApp</p>
-                      </div><!-- /.fancybox-body -->
-                    </div><!-- /.fancybox-item -->
-                  </div><!-- /.fancybox-container -->
-                </div><!-- /.fancybox-layout5 -->
-              </div><!-- /.col-xl-3 -->
+              
             </div><!-- /.row -->
           </div><!-- /.container -->
         </div><!-- /.slide-item -->
-        <div class="slide-item bg-overlay align-v-h">
-          <div class="bg-img"><img src="assets/images/sliders/2.jpg" alt="Home Sample Collection"></div>
+        <div class="slide-item bg-overlay align-v-h carex-lab-slide" 
+             data-image-spec="1920x1080 (16:9 Full HD)" 
+             data-image-size="1920x1080" 
+             data-image-aspect-ratio="16:9" 
+             data-image-file="assets/images/sliders/carex-lab.jpg"
+             style="background-position: right center !important;">
+          <div class="bg-img"><img src="assets/images/sliders/carex-lab.jpg" width="1920" height="1080" alt="DR CAREX Diagnostics – Advanced Laboratory & Diagnostic Testing"></div>
           <div class="container">
             <div class="row align-items-center">
               <div class="col-sm-12 col-md-12 col-lg-12 col-xl-7">
@@ -1746,39 +1935,7 @@
                   </div>
                 </div><!-- /.slide-content -->
               </div><!-- /.col-xl-7 -->
-              <div class="col-sm-12 col-md-12 col-lg-12 col-xl-4 offset-xl-1">
-                <div class="fancybox-layout5 p-0 m-0">
-                  <div class="fancybox-container">
-                    <div class="fancybox-item">
-                      <div class="fancybox-body">
-                        <div class="fancybox-icon">
-                          <i class="icon-chemical5"></i>
-                        </div>
-                        <h4 class="fancybox-title">Strict Hygiene</h4>
-                        <p class="mb-0 text-white-50" style="font-size: 13px;">Sterile single-use collection kits</p>
-                      </div>
-                    </div>
-                    <div class="fancybox-item">
-                      <div class="fancybox-body">
-                        <div class="fancybox-icon">
-                          <i class="icon-chemical2"></i>
-                        </div>
-                        <h4 class="fancybox-title">Flexible Time Slots</h4>
-                        <p class="mb-0 text-white-50" style="font-size: 13px;">Book morning or evening visits</p>
-                      </div>
-                    </div>
-                    <div class="fancybox-item">
-                      <div class="fancybox-body">
-                        <div class="fancybox-icon">
-                          <i class="icon-archive"></i>
-                        </div>
-                        <h4 class="fancybox-title">Direct Doctor Consult</h4>
-                        <p class="mb-0 text-white-50" style="font-size: 13px;">Follow-up with general physician</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              
             </div><!-- /.row -->
           </div><!-- /.container -->
         </div><!-- /.slide-item -->
@@ -1816,25 +1973,19 @@
     =========================== -->
     <section class="about-layout2 pt-100 pb-100">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-10 col-lg-8 col-xl-7">
-            <div class="about-text mb-30">
-              <div class="about-badge">
-                <div class="about-icon"><i class="icon-beaker"></i></div>
-              </div>
-              <div class="about-text-banner">
-                <div class="heading-layout2">
-                  <h3 class="heading-title mb-0">DR CAREX DIAGNOSTICS &amp; POLYCLINIC — Accurate Diagnostics and Compassionate Clinical Care</h3>
-                </div>
-              </div>
+        <div class="row align-items-center">
+          <div class="col-sm-12 col-md-12 col-lg-6 mb-40">
+            <div class="about-img text-center">
+              <img src="assets/images/about/carex-about-page.png" alt="DR CAREX Diagnostics &amp; Polyclinic" class="img-fluid" style="border-radius: 14px; box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08); max-height: 560px; object-fit: cover;">
             </div>
-            <div class="about-img d-flex justify-content-end">
-              <img src="assets/images/about/2.png" alt="DR CAREX Diagnostics">
-            </div>
-          </div><!-- /.col-7 -->
-          <div class="col-sm-12 col-md-10 col-lg-8 col-xl-5">
+          </div><!-- /.col-6 -->
+          <div class="col-sm-12 col-md-12 col-lg-6">
             <div class="about-Text">
-              <p class="mb-30">Located in Chikkabanavara, Bengaluru, DR CAREX DIAGNOSTICS &amp; POLYCLINIC brings world-class pathology, ultrasound scanning, general OPD medical consultations, and doorstep home sample collection under one roof.
+              <div class="heading-layout2 mb-24">
+                <span class="heading-subtitle text-uppercase text-primary font-weight-bold" style="font-size: 13.5px; letter-spacing: 1.5px; display: block; margin-bottom: 8px;">About DR CAREX</span>
+                <h3 class="heading-title" style="font-size: 32px; font-weight: 700; color: #111827; line-height: 1.3; margin-bottom: 0;">DR CAREX DIAGNOSTICS &amp; POLYCLINIC — Accurate Diagnostics and Compassionate Clinical Care</h3>
+              </div>
+              <p class="mb-30" style="font-size: 16px; line-height: 1.7; color: #4b5563;">Located in Chikkabanavara, Bengaluru, DR CAREX DIAGNOSTICS &amp; POLYCLINIC brings world-class pathology, ultrasound scanning, general OPD medical consultations, and doorstep home sample collection under one roof.
               </p>
               <ul class="features-list-layout2 list-unstyled mb-40">
                 <li class="feature-item">
@@ -1864,614 +2015,605 @@
                 </a>
               </div>
             </div>
-          </div><!-- /.col-5 -->
+          </div><!-- /.col-6 -->
         </div><!-- /.row -->
       </div><!-- /.container -->
     </section><!-- /.About Layout 2 -->
 
     <!-- ========================
-        Services Layout 4 (Core Services)
+      Full Body Packages (Health Checkups)
     =========================== -->
-    <section class="services-layout4 pb-0 bg-gray">
+    <section class="truhealth-packages-section pt-80 pb-90">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-8 offset-lg-2">
-            <div class="heading-layout2 text-center mb-50">
-              <h2 class="heading-subtitle">What We Offer</h2>
-              <h3 class="heading-title">Comprehensive Healthcare &amp; Diagnostic Services</h3>
-              <p class="heading-desc">A complete range of diagnostic testing and clinical services designed around your health needs.</p>
-            </div>
-          </div><!-- /.col-lg-8 -->
-        </div><!-- /.row -->
-        <div class="row">
-          <div class="col-12">
-            <!-- CSS Marquee: infinite auto-scroll service cards -->
-            <div class="carex-marquee-track-wrap">
-              <div class="carex-marquee-track" id="carexMarqueeTrack">
-
-                <!-- === SET 1 (original) === -->
-                <!-- service item #1: Diagnostic Laboratory -->
-                <div class="service-item">
-                  <div class="service-body">
-                    <div class="service-icon">
-                      <i class="icon-education4 icon-item"></i>
-                      <i class="icon-education4 icon-item"></i>
-                    </div>
-                    <h4 class="service-title">
-                      <a href="tests-single-test.html">Diagnostic Laboratory</a>
-                    </h4>
-                    <p class="service-desc">Accurate blood tests, hematology, lipid profiles, and biochemistry for reliable health insights with quick reporting.</p>
-                  </div><!-- /.service-body -->
-                  <div class="service-img">
-                    <img src="assets/images/services/7.jpg" alt="Diagnostic Laboratory">
-                  </div>
-                  <a href="tests-single-test.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div><!-- /.service-item -->
-
-                <!-- service item #2: General OPD Consultation -->
-                <div class="service-item">
-                  <div class="service-body">
-                    <div class="service-icon">
-                      <i class="icon-biology6 icon-item"></i>
-                      <i class="icon-biology6 icon-item"></i>
-                    </div>
-                    <h4 class="service-title">
-                      <a href="team.html">General OPD Consultation</a>
-                    </h4>
-                    <p class="service-desc">Expert medical advice, clinical evaluations, and preventive healthcare checkups from experienced general physicians.</p>
-                  </div><!-- /.service-body -->
-                  <div class="service-img">
-                    <img src="assets/images/services/8.jpg" alt="General OPD Consultation">
-                  </div>
-                  <a href="team.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div><!-- /.service-item -->
-
-                <!-- service item #3: Ultrasound & Scanning -->
-                <div class="service-item">
-                  <div class="service-body">
-                    <div class="service-icon">
-                      <i class="icon-chemical4 icon-item"></i>
-                      <i class="icon-chemical4 icon-item"></i>
-                    </div>
-                    <h4 class="service-title">
-                      <a href="tests-services.html">Ultrasound &amp; Scanning</a>
-                    </h4>
-                    <p class="service-desc">High-resolution diagnostic ultrasound imaging, abdominal scans, and pelvic evaluations with specialist radiologist reporting.</p>
-                  </div><!-- /.service-body -->
-                  <div class="service-img">
-                    <img src="assets/images/services/9.jpg" alt="Ultrasound &amp; Scanning">
-                  </div>
-                  <a href="tests-services.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div><!-- /.service-item -->
-
-                <!-- service item #4: Home Sample Collection -->
-                <div class="service-item">
-                  <div class="service-body">
-                    <div class="service-icon">
-                      <i class="icon-allotropy icon-item"></i>
-                      <i class="icon-allotropy icon-item"></i>
-                    </div>
-                    <h4 class="service-title">
-                      <a href="tests-book-visit.html">Home Sample Collection</a>
-                    </h4>
-                    <p class="service-desc">Convenient, sterile sample collection delivered right at your doorstep in Bengaluru with flexible morning and evening slots.</p>
-                  </div><!-- /.service-body -->
-                  <div class="service-img">
-                    <img src="assets/images/services/10.jpg" alt="Home Sample Collection">
-                  </div>
-                  <a href="tests-book-visit.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div><!-- /.service-item -->
-
-                <!-- service item #5: Health Packages -->
-                <div class="service-item">
-                  <div class="service-body">
-                    <div class="service-icon">
-                      <i class="icon-drugs icon-item"></i>
-                      <i class="icon-drugs icon-item"></i>
-                    </div>
-                    <h4 class="service-title">
-                      <a href="tests-billing.html">Health Packages</a>
-                    </h4>
-                    <p class="service-desc">Full body health checks, senior health screening, diabetes profiles, and pre-marital checkup packages at discounted rates.</p>
-                  </div><!-- /.service-body -->
-                  <div class="service-img">
-                    <img src="assets/images/services/11.jpg" alt="Health Packages">
-                  </div>
-                  <a href="tests-billing.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div><!-- /.service-item -->
-
-                <!-- === SET 2 (duplicate for seamless loop) === -->
-                <div class="service-item" aria-hidden="true">
-                  <div class="service-body">
-                    <div class="service-icon"><i class="icon-education4 icon-item"></i><i class="icon-education4 icon-item"></i></div>
-                    <h4 class="service-title"><a href="tests-single-test.html">Diagnostic Laboratory</a></h4>
-                    <p class="service-desc">Accurate blood tests, hematology, lipid profiles, and biochemistry for reliable health insights with quick reporting.</p>
-                  </div>
-                  <div class="service-img"><img src="assets/images/services/7.jpg" alt="Diagnostic Laboratory"></div>
-                  <a href="tests-single-test.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div>
-                <div class="service-item" aria-hidden="true">
-                  <div class="service-body">
-                    <div class="service-icon"><i class="icon-biology6 icon-item"></i><i class="icon-biology6 icon-item"></i></div>
-                    <h4 class="service-title"><a href="team.html">General OPD Consultation</a></h4>
-                    <p class="service-desc">Expert medical advice, clinical evaluations, and preventive healthcare checkups from experienced general physicians.</p>
-                  </div>
-                  <div class="service-img"><img src="assets/images/services/8.jpg" alt="General OPD Consultation"></div>
-                  <a href="team.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div>
-                <div class="service-item" aria-hidden="true">
-                  <div class="service-body">
-                    <div class="service-icon"><i class="icon-chemical4 icon-item"></i><i class="icon-chemical4 icon-item"></i></div>
-                    <h4 class="service-title"><a href="tests-services.html">Ultrasound &amp; Scanning</a></h4>
-                    <p class="service-desc">High-resolution diagnostic ultrasound imaging, abdominal scans, and pelvic evaluations with specialist radiologist reporting.</p>
-                  </div>
-                  <div class="service-img"><img src="assets/images/services/9.jpg" alt="Ultrasound &amp; Scanning"></div>
-                  <a href="tests-services.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div>
-                <div class="service-item" aria-hidden="true">
-                  <div class="service-body">
-                    <div class="service-icon"><i class="icon-allotropy icon-item"></i><i class="icon-allotropy icon-item"></i></div>
-                    <h4 class="service-title"><a href="tests-book-visit.html">Home Sample Collection</a></h4>
-                    <p class="service-desc">Convenient, sterile sample collection delivered right at your doorstep in Bengaluru with flexible morning and evening slots.</p>
-                  </div>
-                  <div class="service-img"><img src="assets/images/services/10.jpg" alt="Home Sample Collection"></div>
-                  <a href="tests-book-visit.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div>
-                <div class="service-item" aria-hidden="true">
-                  <div class="service-body">
-                    <div class="service-icon"><i class="icon-drugs icon-item"></i><i class="icon-drugs icon-item"></i></div>
-                    <h4 class="service-title"><a href="tests-billing.html">Health Packages</a></h4>
-                    <p class="service-desc">Full body health checks, senior health screening, diabetes profiles, and pre-marital checkup packages at discounted rates.</p>
-                  </div>
-                  <div class="service-img"><img src="assets/images/services/11.jpg" alt="Health Packages"></div>
-                  <a href="tests-billing.html" class="service-more"><i class="plus-icon">+</i></a>
-                </div>
-
-              </div><!-- /.carex-marquee-track -->
-            </div><!-- /.carex-marquee-track-wrap -->
-          </div><!-- /.col-12 -->
-        </div><!-- /.row -->
-
-        <!-- ====== CAREX SERVICE PAGINATION & NAVIGATION CONTROLS ====== -->
-        <div class="carex-svc-pagination-wrapper">
-          <button type="button" class="carex-svc-nav-btn carex-svc-prev" id="carexSvcPrev" aria-label="Previous service" title="Previous service">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-          </button>
-
-          <div class="carex-svc-pagination-dots" id="carexSvcDots" role="tablist" aria-label="Service navigation">
-            <button type="button" class="carex-svc-dot active" data-index="0" title="1. Diagnostic Laboratory" aria-label="1. Diagnostic Laboratory" aria-selected="true">
-              <span class="carex-svc-dot-pill"></span>
-            </button>
-            <button type="button" class="carex-svc-dot" data-index="1" title="2. General OPD Consultation" aria-label="2. General OPD Consultation" aria-selected="false">
-              <span class="carex-svc-dot-pill"></span>
-            </button>
-            <button type="button" class="carex-svc-dot" data-index="2" title="3. Ultrasound &amp; Scanning" aria-label="3. Ultrasound &amp; Scanning" aria-selected="false">
-              <span class="carex-svc-dot-pill"></span>
-            </button>
-            <button type="button" class="carex-svc-dot" data-index="3" title="4. Home Sample Collection" aria-label="4. Home Sample Collection" aria-selected="false">
-              <span class="carex-svc-dot-pill"></span>
-            </button>
-            <button type="button" class="carex-svc-dot" data-index="4" title="5. Health Packages" aria-label="5. Health Packages" aria-selected="false">
-              <span class="carex-svc-dot-pill"></span>
-            </button>
+        <!-- Section Header Row -->
+        <div class="row align-items-end mb-35 truhealth-header-row">
+          <div class="col-12 col-lg-7">
+            <h2 class="truhealth-main-title">Full Body Packages</h2>
+            <p class="truhealth-sub-title">Choose from our wide range of Full Body Packages and Health Checkups</p>
           </div>
+          <div class="col-12 col-lg-5 d-flex justify-content-lg-end align-items-center mt-3 mt-lg-0">
+            <!-- Filter Pills -->
+            <div class="truhealth-filter-tabs mr-20">
+              <button class="truhealth-tab-btn active" data-filter="all" type="button" onclick="filterTruHealth('all')">All</button>
+              <button class="truhealth-tab-btn" data-filter="male" type="button" onclick="filterTruHealth('male')">Male</button>
+              <button class="truhealth-tab-btn" data-filter="female" type="button" onclick="filterTruHealth('female')">Female</button>
+            </div>
+            <!-- Navigation Arrows -->
+            <div class="truhealth-nav-btns">
+              <button aria-label="Previous packages" class="truhealth-arrow-btn truhealth-arrow-prev" type="button" onclick="scrollTruHealth(-320)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 18l-6-6 6-6"/>
+                </svg>
+              </button>
+              <button aria-label="Next packages" class="truhealth-arrow-btn truhealth-arrow-next" type="button" onclick="scrollTruHealth(320)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
 
-          <button type="button" class="carex-svc-nav-btn carex-svc-next" id="carexSvcNext" aria-label="Next service" title="Next service">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-          </button>
-        </div><!-- /.carex-svc-pagination-wrapper -->
+        <!-- Carousel Track -->
+        <div class="truhealth-carousel-wrap">
+          <div class="truhealth-carousel-track" id="truHealthTrack">
+              <!-- TruHealth Active (Male) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="male">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">TruHealth Active (Male) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">105</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;7500</span>
+                    <span class="truhealth-price-original">&#8377;20255</span>
+                    <span class="truhealth-discount-badge">65% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20TruHealth%20Active%20(Male)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20TruHealth%20Active%20(Male)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- TruHealth Active (Female) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="female">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">TruHealth Active (Female) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">106</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;7500</span>
+                    <span class="truhealth-price-original">&#8377;20485</span>
+                    <span class="truhealth-discount-badge">65% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20TruHealth%20Active%20(Female)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20TruHealth%20Active%20(Female)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- TruHealth Proactive (Female) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="female">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">TruHealth Proactive (Female) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">109</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;8500</span>
+                    <span class="truhealth-price-original">&#8377;23935</span>
+                    <span class="truhealth-discount-badge">66% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20TruHealth%20Proactive%20(Female)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20TruHealth%20Proactive%20(Female)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- TruHealth Proactive (Male) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="male">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">TruHealth Proactive (Male) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">109</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;8500</span>
+                    <span class="truhealth-price-original">&#8377;24355</span>
+                    <span class="truhealth-discount-badge">66% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20TruHealth%20Proactive%20(Male)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20TruHealth%20Proactive%20(Male)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- TruHealth Expert (Male) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="male">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">TruHealth Expert (Male) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">113</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;9500</span>
+                    <span class="truhealth-price-original">&#8377;27795</span>
+                    <span class="truhealth-discount-badge">67% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20TruHealth%20Expert%20(Male)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20TruHealth%20Expert%20(Male)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- TruHealth Expert (Female) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="female">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">TruHealth Expert (Female) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">114</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;9500</span>
+                    <span class="truhealth-price-original">&#8377;28950</span>
+                    <span class="truhealth-discount-badge">68% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20TruHealth%20Expert%20(Female)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20TruHealth%20Expert%20(Female)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Truhealth Elite (M) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="male">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">Truhealth Elite (M) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">118</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;11000</span>
+                    <span class="truhealth-price-original">&#8377;33525</span>
+                    <span class="truhealth-discount-badge">68% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20Truhealth%20Elite%20(M)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Truhealth%20Elite%20(M)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Truhealth Elite (F) + Tru Diet -->
+              <div class="truhealth-pkg-card" data-gender="female">
+                <div class="truhealth-card-header">
+                  <h4 class="truhealth-card-title">Truhealth Elite (F) + Tru Diet</h4>
+                </div>
+                <div class="truhealth-card-body">
+                  <div class="truhealth-meta-grid">
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 3v12a3 3 0 0 0 6 0V3"></path>
+                          <path d="M4 3h8"></path>
+                          <path d="M6 9h6"></path>
+                          <path d="M14 8v7a3 3 0 0 0 6 0V8"></path>
+                          <path d="M12 8h8"></path>
+                          <path d="M14 13h6"></path>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-num">121</span>
+                        <span class="truhealth-meta-label">Parameters Included</span>
+                      </div>
+                    </div>
+                    <div class="truhealth-meta-box">
+                      <span class="truhealth-meta-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0077b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                          <line x1="16" y1="13" x2="8" y2="13"></line>
+                          <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                      </span>
+                      <div class="truhealth-meta-text">
+                        <span class="truhealth-meta-label">Reports within</span>
+                        <span class="truhealth-meta-val">24hrs</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="truhealth-price-row">
+                    <span class="truhealth-price-current">&#8377;11000</span>
+                    <span class="truhealth-price-original">&#8377;37730</span>
+                    <span class="truhealth-discount-badge">72% off</span>
+                  </div>
+                  <div class="truhealth-actions-row">
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20please%20share%20details%20for%20Truhealth%20Elite%20(F)%20%2B%20Tru%20Diet." target="_blank" class="truhealth-btn-details">View Details</a>
+                    <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Truhealth%20Elite%20(F)%20%2B%20Tru%20Diet%20package." target="_blank" class="truhealth-btn-cart">Add to Cart</a>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
 
-        <script>
-        (function () {
-          var track = document.getElementById('carexMarqueeTrack');
-          var wrap  = document.querySelector('.carex-marquee-track-wrap');
-          var dots  = document.querySelectorAll('#carexSvcDots .carex-svc-dot');
-          var prevBtn = document.getElementById('carexSvcPrev');
-          var nextBtn = document.getElementById('carexSvcNext');
-          if (!track || !wrap) return;
+      <script>
+        function scrollTruHealth(offset) {
+          var track = document.getElementById('truHealthTrack');
+          if (track) {
+            track.scrollBy({ left: offset, behavior: 'smooth' });
+          }
+        }
 
-          var currentX = 0;
-          var speed = 40; // marquee scrolling speed (px/sec)
-          var isHovered = false;
-          var pauseUntil = 0;
-          var isJumping = false;
-          var targetX = 0;
-          var jumpStartX = 0;
-          var jumpStartTime = 0;
-          var JUMP_DURATION = 260; // ms snappy transition
-          var lastTime = null;
-          var activeIndex = 0;
+        function filterTruHealth(filter) {
+          var tabBtns = document.querySelectorAll('.truhealth-tab-btn');
+          var cards = document.querySelectorAll('.truhealth-pkg-card');
+          var track = document.getElementById('truHealthTrack');
 
-          function getStep() {
-            var c0 = track.children[0];
-            var c1 = track.children[1];
-            if (c0 && c1) {
-              return c1.offsetLeft - c0.offsetLeft;
+          tabBtns.forEach(function(btn) {
+            if (btn.getAttribute('data-filter') === filter) {
+              btn.classList.add('active');
+            } else {
+              btn.classList.remove('active');
             }
-            return 324;
-          }
-
-          function getHalfWidth() {
-            return getStep() * 5;
-          }
-
-          function setActiveDot(idx) {
-            idx = ((idx % 5) + 5) % 5;
-            if (activeIndex === idx) return;
-            activeIndex = idx;
-            dots.forEach(function (d, i) {
-              var isActive = (i === idx);
-              d.classList.toggle('active', isActive);
-              d.setAttribute('aria-selected', isActive ? 'true' : 'false');
-            });
-          }
-
-          function jumpTo(idx) {
-            var step = getStep();
-            var half = getHalfWidth();
-            idx = ((idx % 5) + 5) % 5;
-            setActiveDot(idx);
-
-            var normalizedCurrent = currentX % half;
-            currentX = normalizedCurrent;
-            targetX = idx * step;
-
-            jumpStartX = currentX;
-            jumpStartTime = performance.now();
-            isJumping = true;
-            // Pause 2.8s after jump so user can read the card comfortably
-            pauseUntil = performance.now() + 2800;
-          }
-
-          if (prevBtn) {
-            prevBtn.addEventListener('click', function (e) {
-              e.preventDefault();
-              jumpTo(activeIndex - 1);
-            });
-          }
-          if (nextBtn) {
-            nextBtn.addEventListener('click', function (e) {
-              e.preventDefault();
-              jumpTo(activeIndex + 1);
-            });
-          }
-
-          dots.forEach(function (dot, i) {
-            dot.addEventListener('click', function (e) {
-              e.preventDefault();
-              jumpTo(i);
-            });
           });
 
-          // Pause marquee when hovering over cards or pagination
-          wrap.addEventListener('mouseenter', function () { isHovered = true; });
-          wrap.addEventListener('mouseleave', function () { isHovered = false; });
+          cards.forEach(function(card) {
+            var gender = (card.getAttribute('data-gender') || '').toLowerCase().trim();
+            var isMatch = (filter === 'all' || gender === filter);
+            if (isMatch) {
+              card.classList.remove('is-hidden');
+              card.removeAttribute('data-hidden');
+              card.style.setProperty('display', 'flex', 'important');
+            } else {
+              card.classList.add('is-hidden');
+              card.setAttribute('data-hidden', 'true');
+              card.style.setProperty('display', 'none', 'important');
+            }
+          });
 
-          var pagWrap = document.querySelector('.carex-svc-pagination-wrapper');
-          if (pagWrap) {
-            pagWrap.addEventListener('mouseenter', function () { isHovered = true; });
-            pagWrap.addEventListener('mouseleave', function () { isHovered = false; });
+          if (track) {
+            track.scrollTo({ left: 0, behavior: 'smooth' });
+          }
+        }
+
+        (function() {
+          function initTruHealthTabs() {
+            var tabBtns = document.querySelectorAll('.truhealth-tab-btn');
+            tabBtns.forEach(function(btn) {
+              btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                var filter = this.getAttribute('data-filter');
+                filterTruHealth(filter);
+              });
+            });
           }
 
-          function stepAnimation(timestamp) {
-            if (!lastTime) lastTime = timestamp;
-            var dt = (timestamp - lastTime) / 1000;
-            lastTime = timestamp;
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initTruHealthTabs);
+          } else {
+            initTruHealthTabs();
+          }
+        })();
+      </script>
+    </section>
 
-            var step = getStep();
-            var half = getHalfWidth();
 
-            if (isJumping) {
-              var elapsed = timestamp - jumpStartTime;
-              var progress = Math.min(1, elapsed / JUMP_DURATION);
-              // easeOutCubic curve
-              var ease = 1 - Math.pow(1 - progress, 3);
-              currentX = jumpStartX + (targetX - jumpStartX) * ease;
-              if (progress >= 1) {
-                currentX = targetX;
-                isJumping = false;
+
+                <!-- ========================
+      Vital Body Systems
+    =========================== -->
+    <section class="sapphire-container circular-tags circular-tags--horizontal circular-tags--medium full-width-container" data-size="medium" data-variant="horizontal">
+      <div class="sapphire-container inner-container">
+        <div class="widget-headers circular-tags-headers">
+          <p class="oui-typography widget-secondary-header oui-typography--transform-none oui-typography--size-16 oui-typography--weight-500 oui-typography--line-height-20 oui-typography--decoration-none">For your</p>
+          <h2 class="oui-typography widget-primary-header oui-typography--transform-none oui-typography--size-30 oui-typography--weight-600 oui-typography--decoration-none">Vital Body Systems</h2>
+        </div>
+
+        <div class="circular-tags-slider-wrapper">
+          <!-- Left Navigation Arrow (Dedicated space, outside the track) -->
+          <button aria-label="Go to previous slide" class="oui-button circular-tags-nav circular-tags-nav--prev" onclick="var track = document.getElementById('splide68-track') || document.querySelector('.circular-tags .splide__track'); if (track) { track.scrollBy({ left: -360, behavior: 'smooth' }); }" type="button">
+            <span class="oui-button--icon">
+              <svg class="oui-enforce-standard-icon-size" fill="currentColor" height="24" preserveaspectratio="xMidYMid meet" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.25" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.7071 18.7071C15.3166 19.0976 14.6836 19.0976 14.293 18.7071L8.29302 12.7071C7.90249 12.3166 7.90249 11.6836 8.29302 11.293L14.293 5.29289C14.6836 4.90237 15.3166 4.90237 15.7071 5.29289C16.0976 5.68342 16.0976 6.31643 15.7071 6.70696L10.4142 12L15.7071 17.293C16.0976 17.6836 16.0976 18.3166 15.7071 18.7071Z" fill="currentColor"></path>
+              </svg>
+            </span>
+          </button>
+
+          <!-- Carousel Container (Sandwiched between Left and Right Arrows) -->
+          <div class="circular-tags-fade circular-tags-carousel-container">
+            <div aria-roledescription="carousel" class="splide oui-carousel splide--slide splide--ltr splide--draggable is-active is-overflow is-initialized" id="splide68" role="region">
+              <div aria-atomic="true" aria-live="polite" class="splide__track splide__track--slide splide__track--ltr splide__track--draggable" id="splide68-track" style="padding-left: 0px; padding-right: 0px;">
+                <ul class="splide__list" id="splide68-list" style="transform: translateX(0px);">
+                  <li aria-label="1 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide is-active is-visible" id="splide68-slide01"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Blood" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/blood.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/blood.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/blood.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Blood</span></a></li>
+                  <li aria-label="2 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide is-visible is-next" id="splide68-slide02"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Heart" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/heart.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/heart.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/heart.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Heart</span></a></li>
+                  <li aria-label="3 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide is-visible" id="splide68-slide03"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Kidney" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/kidney.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/kidney.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/kidney.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Kidney</span></a></li>
+                  <li aria-label="4 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide is-visible" id="splide68-slide04"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Liver" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/liver.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/liver.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/liver.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Liver</span></a></li>
+                  <li aria-label="5 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide is-visible" id="splide68-slide05"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Thyroid" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/thyroid.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/thyroid.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/thyroid.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Thyroid</span></a></li>
+                  <li aria-label="6 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide is-visible" id="splide68-slide06"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Hormonal" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/hormonal.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/hormonal.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/hormonal.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Hormonal</span></a></li>
+                  <li aria-label="7 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide" id="splide68-slide07"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Nutrition" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/nutrition.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/nutrition.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/nutrition.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Nutrition</span></a></li>
+                  <li aria-label="8 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide" id="splide68-slide08"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Bone" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/bone.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/bone.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/bone.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Bone</span></a></li>
+                  <li aria-label="9 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide" id="splide68-slide09"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Immunity" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/immunity.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/immunity.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/immunity.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Immunity</span></a></li>
+                  <li aria-label="10 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide" id="splide68-slide10"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Aerobic" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/aerobic.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/aerobic.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/aerobic.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Aerobic</span></a></li>
+                  <li aria-label="11 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide" id="splide68-slide11"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Genetics" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/genetics.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/genetics.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/genetics.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Genetics</span></a></li>
+                  <li aria-label="12 of 12" aria-roledescription="slide" class="splide__slide oui-carousel--slide" id="splide68-slide12"><a aria-disabled="true" class="item" href="javascript:void(0)" style="pointer-events: none !important; cursor: default !important; text-decoration: none;" tabindex="-1"><span class="icon"><img alt="Gut" class="image" data-nimg="1" decoding="async" height="110" loading="lazy" src="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/gut.webp?width=256&amp;q=75&amp;format=webp" srcset="https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/gut.webp?width=128&amp;q=75&amp;format=webp 1x, https://assets.orangehealth.in/assets/cms-uploads/tag-assets/icons/vital-body-systems/gut.webp?width=256&amp;q=75&amp;format=webp 2x" style="color: transparent;" width="110"/></span><span class="oui-typography label oui-typography--transform-none oui-typography--size-18 oui-typography--weight-500 oui-typography--decoration-none oui-text-gray-600">Gut</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Navigation Arrow (Dedicated space, outside the track) -->
+          <button aria-label="Go to next slide" class="oui-button circular-tags-nav circular-tags-nav--next" onclick="var track = document.getElementById('splide68-track') || document.querySelector('.circular-tags .splide__track'); if (track) { track.scrollBy({ left: 360, behavior: 'smooth' }); }" type="button">
+            <span class="oui-button--icon">
+              <svg class="oui-enforce-standard-icon-size" fill="currentColor" height="24" preserveaspectratio="xMidYMid meet" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.25" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8.29302 5.29289C8.68354 4.90237 9.31655 4.90237 9.70708 5.29289L15.7071 11.2929C16.0976 11.6834 16.0976 12.3164 15.7071 12.707L9.70708 18.707C9.31655 19.0975 8.68354 19.0975 8.29302 18.707C7.90249 18.3164 7.90249 17.6834 8.29302 17.2929L13.586 11.9999L8.29302 6.70696C7.90249 6.31643 7.90249 5.68342 8.29302 5.29289Z" fill="currentColor"></path>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+      <script>
+        (function() {
+          function initVitalBodySystemsNav() {
+            var track = document.getElementById('splide68-track');
+            var prevBtn = document.querySelector('.circular-tags .circular-tags-nav--prev');
+            var nextBtn = document.querySelector('.circular-tags .circular-tags-nav--next');
+            if (!track || !prevBtn || !nextBtn) return;
+
+            function updateNavState() {
+              var scrollLeft = track.scrollLeft;
+              var maxScroll = track.scrollWidth - track.clientWidth - 5;
+              
+              if (scrollLeft <= 10) {
+                prevBtn.style.opacity = '0.35';
+                prevBtn.style.cursor = 'default';
+              } else {
+                prevBtn.style.opacity = '1';
+                prevBtn.style.cursor = 'pointer';
               }
-            } else {
-              var isPaused = isHovered || (timestamp < pauseUntil);
-              if (!isPaused && dt > 0 && dt < 0.2) {
-                currentX += speed * dt;
-                if (currentX >= half) {
-                  currentX = currentX % half;
-                }
+
+              if (scrollLeft >= maxScroll) {
+                nextBtn.style.opacity = '0.35';
+                nextBtn.style.cursor = 'default';
+              } else {
+                nextBtn.style.opacity = '1';
+                nextBtn.style.cursor = 'pointer';
               }
-              var nearest = Math.round((currentX % half) / step) % 5;
-              setActiveDot(nearest);
             }
 
-            track.style.transform = 'translate3d(-' + currentX + 'px, 0, 0)';
-            requestAnimationFrame(stepAnimation);
+            track.addEventListener('scroll', updateNavState, { passive: true });
+            window.addEventListener('resize', updateNavState);
+            updateNavState();
           }
-
-          // Override any CSS keyframe animation
-          track.style.animation = 'none';
-
-          requestAnimationFrame(stepAnimation);
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initVitalBodySystemsNav);
+          } else {
+            initVitalBodySystemsNav();
+          }
         })();
-        </script>
-        <div class="cat-area pt-50 pb-50 mt-60 border-top">
-          <div class="row align-items-center">
-            <div class="col-md-12 col-lg-6 col-xl-5">
-              <p class="font-weight-bold mb-0">Need a test or want to schedule home collection in Bengaluru?
-                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="color-secondary font-weight-bold">Chat with us on WhatsApp</a>
-              </p>
-            </div><!-- /.col-xl-5 -->
-            <div class="col-md-12 col-lg-6 col-xl-6 offset-xl-1 d-flex flex-wrap justify-content-xl-end align-items-center">
-              <a href="tests-services.html" class="btn btn-primary btn-xl mr-30">
-                <span>View All Services</span>
-                <i class="icon-arrow-right"></i>
-              </a>
-              <div class="contact-phone d-flex align-items-center">
-                <div class="phone-icon mr-20">
-                  <i class="icon-phone icon-item"></i>
-                </div>
-                <span class="fz-14">Reception: <a href="tel:918884933339" class="font-weight-bold">+91 88849 33339</a></span>
-              </div>
-            </div><!-- /.col-xl-6 -->
-          </div><!-- /.row -->
-        </div><!-- /.Call to action Area -->
-      </div><!-- /.container -->
-    </section><!-- /.Services Layout 4 -->
+      </script>
+    </section>
 
     <!-- ========================
       Health Checkup Packages
     =========================== -->
-    <section class="fancybox-layout4 bg-overlay bg-overlay-primary-gradient pt-100 pb-100">
-      <div class="bg-img"><img src="assets/images/backgrounds/1.jpg" alt="Health Packages"></div>
-      <div class="container">
-        <div class="row heading-layout2 heading-light mb-50">
-          <div class="col-12">
-            <h2 class="heading-subtitle">Save More &amp; Stay Healthy</h2>
-          </div>
-          <div class="col-sm-12 col-md-12 col-lg-6">
-            <h3 class="heading-title">Popular Health Checkup Packages</h3>
-          </div>
-          <div class="col-sm-12 col-md-12 col-lg-6">
-            <p class="heading-desc font-weight-bold">Comprehensive preventive health checkups covering vital organs, blood profiling, diabetes parameters, and vitamin levels at affordable, transparent prices.</p>
-          </div>
-        </div>
-
-        <div class="row">
-          <!-- Package #1: Super Man/Woman Care (Most Popular) -->
-          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
-            <div class="carex-package-card featured">
-              <div class="carex-pkg-header">
-                <div class="carex-pkg-badge-row">
-                  <span class="carex-pkg-badge carex-pkg-badge-popular">
-                    <i class="fas fa-fire mr-1"></i> Most Popular
-                  </span>
-                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> 40+ Tests</span>
-                </div>
-                <h4 class="carex-pkg-title">Super Man/Woman Care</h4>
-                <p class="carex-pkg-desc">Complete health checkup covering vitamins, diabetes, liver, kidney, heart, bone &amp; hormone profiles.</p>
-                <div class="carex-pkg-price-box">
-                  <div class="carex-pkg-price-wrap">
-                    <span class="carex-pkg-currency">&#8377;</span>
-                    <span class="carex-pkg-amount">9,100</span>
-                    <span class="carex-pkg-period">/ all-inclusive</span>
-                  </div>
-                  <span class="carex-pkg-tag"><i class="fas fa-shield-alt mr-1"></i> Full Organ Care</span>
-                </div>
-                <div class="carex-pkg-features">
-                  <div class="carex-pkg-features-title">
-                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
-                  </div>
-                  <ul class="carex-pkg-list">
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> Complete Blood Count (CBC + ESR)</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vitamin Profile:</strong> Vit. B12 &amp; Vit. D (25-OH)</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Diabetes Screen:</strong> Fasting BSL &amp; HbA1c</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Liver Panel:</strong> LFT (7 vital parameters)</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Kidney Panel:</strong> KFT &amp; eGFR filtration</span></li>
-                  </ul>
-                </div>
-              </div>
-              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Super%20Man/Woman%20Health%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-featured">
-                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Package #2: Basic Health Care -->
-          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
-            <div class="carex-package-card">
-              <div class="carex-pkg-header">
-                <div class="carex-pkg-badge-row">
-                  <span class="carex-pkg-badge carex-pkg-badge-essential">
-                    <i class="fas fa-heartbeat mr-1"></i> Essential
-                  </span>
-                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> 25+ Tests</span>
-                </div>
-                <h4 class="carex-pkg-title">Basic Health Care</h4>
-                <p class="carex-pkg-desc">Essential baseline health screening with vital organ profiling for early detection.</p>
-                <div class="carex-pkg-price-box">
-                  <div class="carex-pkg-price-wrap">
-                    <span class="carex-pkg-currency">&#8377;</span>
-                    <span class="carex-pkg-amount">4,400</span>
-                    <span class="carex-pkg-period">/ all-inclusive</span>
-                  </div>
-                  <span class="carex-pkg-tag"><i class="fas fa-check-circle mr-1"></i> Routine Baseline</span>
-                </div>
-                <div class="carex-pkg-features">
-                  <div class="carex-pkg-features-title">
-                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
-                  </div>
-                  <ul class="carex-pkg-list">
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> General Blood Count</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Diabetes:</strong> Fasting Blood Sugar (BSL)</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Liver Panel:</strong> Complete Liver Function (LFT)</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Kidney Panel:</strong> BUN, Creatinine, Uric Acid</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Lipid Profile:</strong> Total Cholesterol &amp; eGFR</span></li>
-                  </ul>
-                </div>
-              </div>
-              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Basic%20Health%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
-                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Package #3: Senior Man/Woman Care -->
-          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
-            <div class="carex-package-card">
-              <div class="carex-pkg-header">
-                <div class="carex-pkg-badge-row">
-                  <span class="carex-pkg-badge carex-pkg-badge-senior">
-                    <i class="fas fa-user-shield mr-1"></i> Senior Care
-                  </span>
-                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> 50+ Tests</span>
-                </div>
-                <h4 class="carex-pkg-title">Senior Man/Woman Care</h4>
-                <p class="carex-pkg-desc">Advanced geriatric health profiling with thalassemia screen, homocysteine &amp; PSA.</p>
-                <div class="carex-pkg-price-box">
-                  <div class="carex-pkg-price-wrap">
-                    <span class="carex-pkg-currency">&#8377;</span>
-                    <span class="carex-pkg-amount">12,450</span>
-                    <span class="carex-pkg-period">/ all-inclusive</span>
-                  </div>
-                  <span class="carex-pkg-tag"><i class="fas fa-award mr-1"></i> Geriatric Special</span>
-                </div>
-                <div class="carex-pkg-features">
-                  <div class="carex-pkg-features-title">
-                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
-                  </div>
-                  <ul class="carex-pkg-list">
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Blood Profile:</strong> CBC &amp; Thalassemia Screen</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vitamins:</strong> Vitamin B12 &amp; Vitamin D</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Diabetes:</strong> Fasting BSL &amp; HbA1c</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vital Organs:</strong> Full Liver, Kidney &amp; Heart Profile</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Special Markers:</strong> PSA (Men) / Thyroid (Women)</span></li>
-                  </ul>
-                </div>
-              </div>
-              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Senior%20Man/Woman%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
-                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Package #4: Diabetes Health Care Gold -->
-          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
-            <div class="carex-package-card">
-              <div class="carex-pkg-header">
-                <div class="carex-pkg-badge-row">
-                  <span class="carex-pkg-badge carex-pkg-badge-diabetes">
-                    <i class="fas fa-tint mr-1"></i> Diabetes Focus
-                  </span>
-                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> Metabolic Panel</span>
-                </div>
-                <h4 class="carex-pkg-title">Diabetes Health Care Gold</h4>
-                <p class="carex-pkg-desc">Targeted diabetes evaluation with insulin, lipid profile, and kidney assessment.</p>
-                <div class="carex-pkg-price-box">
-                  <div class="carex-pkg-price-wrap">
-                    <span class="carex-pkg-currency">&#8377;</span>
-                    <span class="carex-pkg-amount">6,750</span>
-                    <span class="carex-pkg-period">/ all-inclusive</span>
-                  </div>
-                  <span class="carex-pkg-tag"><i class="fas fa-chart-line mr-1"></i> Glycemic Panel</span>
-                </div>
-                <div class="carex-pkg-features">
-                  <div class="carex-pkg-features-title">
-                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
-                  </div>
-                  <ul class="carex-pkg-list">
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> Complete Blood Count</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Glucose Profile:</strong> BSL (Fasting &amp; Post-Prandial)</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Glycated Hemoglobin:</strong> HbA1c 3-Month Avg</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Hormone:</strong> Fasting Insulin Level</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Kidney Health:</strong> BUN, Creatinine &amp; UACR</span></li>
-                  </ul>
-                </div>
-              </div>
-              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Diabetes%20Gold%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
-                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Package #5: Diabetes Care Platinum -->
-          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
-            <div class="carex-package-card">
-              <div class="carex-pkg-header">
-                <div class="carex-pkg-badge-row">
-                  <span class="carex-pkg-badge carex-pkg-badge-platinum">
-                    <i class="fas fa-gem mr-1"></i> Comprehensive
-                  </span>
-                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> Advanced Suite</span>
-                </div>
-                <h4 class="carex-pkg-title">Diabetes Care Platinum</h4>
-                <p class="carex-pkg-desc">Annual comprehensive checkup for known diabetics with C-Peptide, vitamins &amp; full organ profiling.</p>
-                <div class="carex-pkg-price-box">
-                  <div class="carex-pkg-price-wrap">
-                    <span class="carex-pkg-currency">&#8377;</span>
-                    <span class="carex-pkg-amount">12,750</span>
-                    <span class="carex-pkg-period">/ all-inclusive</span>
-                  </div>
-                  <span class="carex-pkg-tag"><i class="fas fa-star mr-1"></i> Annual Suite</span>
-                </div>
-                <div class="carex-pkg-features">
-                  <div class="carex-pkg-features-title">
-                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
-                  </div>
-                  <ul class="carex-pkg-list">
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Haemogram:</strong> Full Blood Count Profile</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Vitamins:</strong> Vit. B12 &amp; Vit. D3</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Endocrine:</strong> BSL, HbA1c, Insulin, C-Peptide</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Organ Panels:</strong> Full LFT, KFT &amp; Lipid Profile</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Microalbuminuria:</strong> Urine UACR Ratio</span></li>
-                  </ul>
-                </div>
-              </div>
-              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Diabetes%20Platinum%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
-                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Package #6: Marriage Match Care -->
-          <div class="col-sm-12 col-md-6 col-lg-4 mb-30">
-            <div class="carex-package-card">
-              <div class="carex-pkg-header">
-                <div class="carex-pkg-badge-row">
-                  <span class="carex-pkg-badge carex-pkg-badge-marital">
-                    <i class="fas fa-ring mr-1"></i> Pre-Marital
-                  </span>
-                  <span class="carex-pkg-tests-pill"><i class="fas fa-vial mr-1 text-primary"></i> Couples Panel</span>
-                </div>
-                <h4 class="carex-pkg-title">Marriage Match Care</h4>
-                <p class="carex-pkg-desc">Pre-marriage health screening covering blood group, infectious markers &amp; thyroid profile.</p>
-                <div class="carex-pkg-price-box">
-                  <div class="carex-pkg-price-wrap">
-                    <span class="carex-pkg-currency">&#8377;</span>
-                    <span class="carex-pkg-amount">3,650</span>
-                    <span class="carex-pkg-period">/ all-inclusive</span>
-                  </div>
-                  <span class="carex-pkg-tag"><i class="fas fa-shield-alt mr-1"></i> Couple Wellness</span>
-                </div>
-                <div class="carex-pkg-features">
-                  <div class="carex-pkg-features-title">
-                    <i class="fas fa-clipboard-check text-primary mr-1"></i> Included Core Tests:
-                  </div>
-                  <ul class="carex-pkg-list">
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Blood Grouping:</strong> ABO &amp; Rh Typing</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Infection Screen:</strong> HIV 1 &amp; 2, VDRL</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Hepatitis Screen:</strong> HBsAg &amp; Hepatitis C</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Genetic Screen:</strong> Thalassemia Screening</span></li>
-                    <li><span class="carex-pkg-check"><i class="fas fa-check"></i></span><span><strong>Thyroid Panel:</strong> Complete FT3, FT4, TSH</span></li>
-                  </ul>
-                </div>
-              </div>
-              <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20the%20Marriage%20Match%20Health%20Care%20package." target="_blank" class="carex-pkg-btn carex-pkg-btn-primary">
-                <i class="fab fa-whatsapp mr-2" style="font-size: 16px;"></i><span>Book This Package</span><i class="fas fa-arrow-right ml-2 arrow-icon"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- ======================
      Why Choose DR CAREX (Why Choose Us)
@@ -2739,131 +2881,153 @@
 <!-- ========================
       Footer
     ========================== -->
-    <footer class="footer">
+    <!-- ========================
+      Footer (Metropolis & DR CAREX Enhanced Navigation)
+    ========================== -->
+    <footer class="footer footer-metropolis" id="footerSection">
       <div class="footer-primary">
         <div class="container">
           <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-3">
+            
+            <!-- Column 1: Brand Info & Accreditations -->
+            <div class="col-sm-12 col-md-6 col-lg-3 mb-30">
               <div class="footer-widget-contact">
-                <h6 class="footer-widget-title">DR CAREX DIAGNOSTICS</h6>
-                <p>A premier healthcare facility offering comprehensive diagnostic laboratory services, general OPD consultation, ultrasound scanning, and home sample collection in Chikkabanavara, Bengaluru.</p>
-                <ul class="contact-list list-unstyled">
-                  <li>
-                    <a href="mailto:drcarexdiagnostics@gmail.com">
-                      <i class="contact-icon icon-email"></i> <span>drcarexdiagnostics@gmail.com</span>
+                <div class="footer-brand mb-15">
+                  <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" width="210" height="52" style="max-height: 48px; width: auto;">
+                </div>
+                <p class="footer-desc" style="font-size: 13.5px; line-height: 1.6; color: #94a3b8; margin-bottom: 16px;">
+                  DR CAREX DIAGNOSTICS &amp; POLYCLINIC is Bengaluru's trusted center for precision pathology, advanced ultrasound, clinical consultations, and 60-minute express home sample collection.
+                </p>
+                <div class="footer-accreditation-badge mb-15" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.25); padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #38bdf8;">
+                  <i class="fas fa-certificate"></i>
+                  <span>NABH &amp; NABL Compliant Diagnostics</span>
+                </div>
+                <ul class="contact-list list-unstyled mb-0" style="font-size: 13.5px;">
+                  <li style="margin-bottom: 8px;">
+                    <a href="tel:918884933339" style="color: #ffffff; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;">
+                      <i class="fas fa-phone-alt" style="color: #38bdf8;"></i> +91 88849 33339
                     </a>
                   </li>
-                  <li>
-                    <a href="tel:918884933339">
-                      <i class="contact-icon icon-phone"></i> <span>+91 88849 33339</span>
+                  <li style="margin-bottom: 8px;">
+                    <a href="mailto:drcarexdiagnostics@gmail.com" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 8px;">
+                      <i class="fas fa-envelope" style="color: #38bdf8;"></i> drcarexdiagnostics@gmail.com
                     </a>
+                  </li>
+                  <li style="color: #cbd5e1; display: flex; align-items: flex-start; gap: 8px;">
+                    <i class="fas fa-map-marker-alt" style="color: #38bdf8; margin-top: 4px;"></i> 
+                    <span>Opp. Janapriya Apartments, Chikkabanavara, Bengaluru - 560090</span>
                   </li>
                 </ul>
-                <p>Chikkabanavara, Bengaluru, Karnataka, India</p>
-                <a href="https://maps.google.com/maps?q=DR+CAREX+DIAGNOSTICS+AND+POLYCLINIC,+Chikkabanavara,+Bengaluru" target="_blank" class="btn btn-white btn-link mr-30">
-                  <i class="fas fa-map-marker-alt"></i> <span>Get Directions</span>
-                </a>
               </div>
-            </div><!-- /.col-xl-3 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+            </div><!-- /.col-lg-3 -->
+
+            <!-- Column 2: About Us -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
-                <h6 class="footer-widget-title">Quick Links</h6>
+                <h6 class="footer-widget-title">About Us</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about-us.html">About Us</a></li>
-                    <li><a href="team.html">Our Doctors</a></li>
-                    <li><a href="why-us.html">Why Choose Us</a></li>
-                    <li><a href="testimonials.html">Patient Reviews</a></li>
-                    <li><a href="contact-us.html">Contact Clinic</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="about-us.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> About DR CAREX</a></li>
+                    <li><a href="why-us.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Why Choose Us</a></li>
+                    <li><a href="testimonials.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Patient Reviews</a></li>
+                    <li><a href="tests-accreditation.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Accreditations</a></li>
+                    <li><a href="faqs.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Help &amp; FAQs</a></li>
+                    <li><a href="careers.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Careers</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+
+            <!-- Column 3: Diagnostic Services -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
                 <h6 class="footer-widget-title">Our Services</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="tests-single-test.html">Diagnostic Laboratory</a></li>
-                    <li><a href="team.html">General OPD Consultation</a></li>
-                    <li><a href="tests-services.html">Ultrasound &amp; Scanning</a></li>
-                    <li><a href="tests-book-visit.html">Home Sample Collection</a></li>
-                    <li><a href="tests-services.html">Routine Blood Tests</a></li>
-                    <li><a href="tests-services.html">Preventive Screenings</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="tests-services.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> All Services</a></li>
+                    <li><a href="diagnostic-laboratory.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Diagnostic Lab</a></li>
+                    <li><a href="general-opd.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> General OPD</a></li>
+                    <li><a href="ultrasound-scanning.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Ultrasound &amp; Scan</a></li>
+                    <li><a href="ecg-cardiovascular.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> ECG &amp; Cardiology</a></li>
+                    <li><a href="home-sample-collection.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Home Sample Visit</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+
+            <!-- Column 4: Doctors & Clinical Team -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
-                <h6 class="footer-widget-title">Health Packages</h6>
+                <h6 class="footer-widget-title">Our Doctors</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="tests-billing.html">Super Man/Woman Care</a></li>
-                    <li><a href="tests-billing.html">Basic Health Care</a></li>
-                    <li><a href="tests-billing.html">Senior Health Care</a></li>
-                    <li><a href="tests-billing.html">Diabetes Gold Package</a></li>
-                    <li><a href="tests-billing.html">Diabetes Platinum Package</a></li>
-                    <li><a href="tests-billing.html">Marriage Match Care</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Doctor Profiles</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Senior Pathologist</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Consultant Radiologist</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> General Physician</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> OPD Consultation</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Second Opinion</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-3">
-              <div class="footer-widget-time">
-                <h6 class="footer-widget-title">Working Hours</h6>
-                <ul class="time-list list-unstyled">
-                  <li>
-                    <span class="day">Mon – Sat</span><span class="time">07:00 AM - 09:00 PM</span>
-                  </li>
-                  <li>
-                    <span class="day">Sunday</span><span class="time">07:00 AM - 09:00 PM</span>
-                  </li>
-                  <li>
-                    <span class="day">Home Collection</span><span class="time">Daily Available</span>
-                  </li>
-                </ul>
-                <div class="d-flex align-items-center">
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-primary btn-block">
-                    <span>Book Appointment</span> <i class="icon-arrow-right"></i>
+
+            <!-- Column 5: Tests, Packages & Blog -->
+            <div class="col-sm-6 col-md-6 col-lg-3 mb-30">
+              <div class="footer-widget-nav">
+                <h6 class="footer-widget-title">Tests, Packages &amp; Blog</h6>
+                <nav>
+                  <ul class="list-unstyled mb-15">
+                    <li><a href="blood-tests.html"><i class="fas fa-flask" style="color: #38bdf8;"></i> <strong>Blood Tests Directory</strong></a></li>
+                    <li><a href="health-packages.html"><i class="fas fa-user-check" style="color: #38bdf8;"></i> <strong>Full Body Health Packages</strong></a></li>
+                    <li><a href="tests-prepare-test.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Test Preparation Guide</a></li>
+                    <li><a href="blog.html"><i class="fas fa-newspaper" style="color: #38bdf8;"></i> <strong>Health Articles &amp; Blog</strong></a></li>
+                    <li><a href="contact-us.html"><i class="fas fa-map-pin" style="color: #38bdf8;"></i> <strong>Contact Clinic</strong></a></li>
+                  </ul>
+                </nav>
+                <div class="footer-cta-box" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 12px; margin-top: 10px;">
+                  <div style="font-size: 12px; color: #94a3b8; margin-bottom: 6px;">Need Instant Test Booking?</div>
+                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-sm btn-block" style="background: #25d366; color: #ffffff; font-weight: 600; border-radius: 6px; padding: 7px 12px; font-size: 13px;">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Booking
                   </a>
                 </div>
-              </div><!-- /.footer-widget-time -->
+              </div>
             </div><!-- /.col-lg-3 -->
+
           </div><!-- /.row -->
         </div><!-- /.container -->
       </div><!-- /.footer-primary -->
+
       <div class="footer-secondary">
         <div class="container">
           <div class="row align-items-center">
             <div class="col-12 d-flex flex-wrap align-items-center justify-content-between">
-              <ul class="social-icons list-unstyled mb-0 mr-50">
-                <li><a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
-                <li><a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                <li><a href="#" title="Instagram"><i class="fab fa-instagram"></i></a></li>
-              </ul><!-- /.social-icons -->
-              <div>
-                <nav>
-                  <ul class="list-unstyled footer-copyright-links d-flex flex-wrap mb-0">
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms of Use</a></li>
-                    <li><a href="#">Accreditation</a></li>
-                    <li><a href="contact-us.html">Contact Us</a></li>
-                  </ul>
-                </nav>
-                <div class="mt-1">
-                  <span>&copy; 2024 - 2026 DR CAREX DIAGNOSTICS &amp; POLYCLINIC. All Rights Reserved.</span>
-                </div>
+              <div class="footer-copyright-text" style="color: #94a3b8;">
+                <span>&copy; 2024 - 2026 DR CAREX DIAGNOSTICS &amp; POLYCLINIC. All Rights Reserved.</span>
               </div>
-            </div><!-- /.col-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container -->
+              <ul class="social-icons list-unstyled mb-0 d-flex align-items-center" style="gap: 12px;">
+                <li><a href="https://wa.me/918884933339" target="_blank" title="WhatsApp" style="color: #25d366;"><i class="fab fa-whatsapp"></i></a></li>
+                <li><a href="#" title="Facebook" style="color: #ffffff;"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#" title="Instagram" style="color: #ffffff;"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="contact-us.html" title="Location" style="color: #38bdf8;"><i class="fas fa-map-marker-alt"></i></a></li>
+              </ul>
+              <div>
+                <ul class="list-unstyled footer-copyright-links d-flex flex-wrap mb-0" style="gap: 16px; font-size: 13px;">
+                  <li><a href="about-us.html" style="color: #94a3b8;">About</a></li>
+                  <li><a href="tests-services.html" style="color: #94a3b8;">Services</a></li>
+                  <li><a href="team.html" style="color: #94a3b8;">Doctors</a></li>
+                  <li><a href="blog.html" style="color: #94a3b8;">Blog</a></li>
+                  <li><a href="contact-us.html" style="color: #94a3b8;">Contact</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
       </div><!-- /.footer-secondary -->
-    </footer><!-- /.Footer -->
+    </footer><!-- /.Footer --><!-- /.Footer -->
     <button id="scrollTopBtn"><i class="fas fa-long-arrow-alt-up"></i></button>
 
-    <svg class="svg-pathes" width="0" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <!-- <svg class="svg-pathes" width="0" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1"> -->
 
       <clipPath id="hexagon-clippath" clipPathUnits="objectBoundingBox">
         <path
@@ -2934,6 +3098,7 @@
   <script src="assets/js/plugins.js"></script>
   <script src="assets/js/main.js"></script>
   
+  <script src="assets/js/metropolis-header.js?v=search-modal-v3"></script>
 </body>
 
 </html>

@@ -9,14 +9,16 @@
   <link rel="icon" type="image/png" sizes="80x80" href="assets/images/favicon/favicon.png?v=carex-brand-1">
   <link rel="shortcut icon" href="assets/images/favicon/favicon.png?v=carex-brand-1">
   <link rel="apple-touch-icon" sizes="80x80" href="assets/images/favicon/favicon.png?v=carex-brand-1">
-  <title>Tests & Services - DR CAREX DIAGNOSTICS & POLYCLINIC</title>
+  <title>Diagnostic Laboratory Services - DR CAREX DIAGNOSTICS &amp; POLYCLINIC</title>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/libraries.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=logo-blue-2">
+  <link rel="stylesheet" href="assets/css/style.css?v=clean-nav-v8">
+  <link rel="stylesheet" href="assets/css/metropolis-header.css?v=clean-nav-v8">
   
 
   <style>
@@ -103,16 +105,16 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 6px #10b981;
+      background: #0077b6;
+      box-shadow: 0 0 6px #0077b6;
       margin-right: 6px;
       vertical-align: middle;
       animation: pulse-live 2s infinite;
     }
     @keyframes pulse-live {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(0, 119, 182, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0); }
     }
 
     .header-topbar-right {
@@ -774,9 +776,9 @@
       border: 1px solid rgba(37, 39, 117, 0.2) !important;
     }
     .carex-pkg-badge-senior {
-      background: rgba(16, 185, 129, 0.1) !important;
-      color: #047857 !important;
-      border: 1px solid rgba(16, 185, 129, 0.25) !important;
+      background: rgba(37, 39, 117, 0.08) !important;
+      color: #252775 !important;
+      border: 1px solid rgba(37, 39, 117, 0.2) !important;
     }
     .carex-pkg-badge-diabetes {
       background: rgba(217, 119, 6, 0.1) !important;
@@ -860,8 +862,8 @@
     .carex-pkg-tag {
       font-size: 11px !important;
       font-weight: 700 !important;
-      color: #047857 !important;
-      background: #d1fae5 !important;
+      color: #252775 !important;
+      background: #dbeafe !important;
       padding: 3px 9px !important;
       border-radius: 6px !important;
       display: inline-flex !important;
@@ -905,9 +907,9 @@
       width: 19px !important;
       height: 19px !important;
       border-radius: 50% !important;
-      background: #ecfdf5 !important;
-      color: #10b981 !important;
-      border: 1px solid #a7f3d0 !important;
+      background: #eef7ff !important;
+      color: #0077b6 !important;
+      border: 1px solid #bfdbfe !important;
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
@@ -1142,6 +1144,728 @@
       }
     }
   </style>
+<style>
+    /* ========================================================
+       DR CAREX DIAGNOSTICS — ULTRA-PROFESSIONAL HEALTHCARE THEME
+       Hospital Logo Colors: #2e3192 (Royal Navy), #0077b6 (Cyan), #1b2668 (Dark)
+       ======================================================== */
+    :root {
+      --carex-blue: #2e3192;
+      --carex-cyan: #0077b6;
+      --carex-dark: #1b2668;
+      --carex-navy: #161845;
+      --carex-gradient: linear-gradient(135deg, #161845 0%, #2e3192 65%, #0077b6 100%);
+      --carex-btn-gradient: linear-gradient(135deg, #2e3192 0%, #0077b6 100%);
+      --carex-soft-bg: #f8fafc;
+      --carex-border: #e2e8f0;
+    }
+
+    /* Top Announcement Bar */
+    .metro-announcement-bar {
+      background: linear-gradient(90deg, #eef4ff 0%, #f0f9ff 100%);
+      border-bottom: 1px solid #dbeafe;
+      color: #1e2478;
+      text-align: center;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      font-family: 'Titillium Web', sans-serif;
+    }
+    .metro-announcement-bar i {
+      color: var(--carex-cyan);
+      margin-right: 6px;
+    }
+    .metro-announcement-bar span {
+      margin: 0 14px;
+      color: var(--carex-blue);
+    }
+
+    /* Hero Banner - Elegant Healthcare Aesthetic (Image 1) */
+    .metro-hero-banner {
+      background: linear-gradient(135deg, #fdfbf4 0%, #f3f8fd 50%, #edf5fc 100%);
+      padding: 46px 0 40px;
+      border-bottom: 1px solid #e2e8f0;
+      position: relative;
+      overflow: hidden;
+    }
+    .metro-hero-banner::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      right: -80px;
+      width: 480px;
+      height: 480px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 119, 182, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .metro-hero-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+    .metro-hero-left {
+      flex: 1;
+      min-width: 320px;
+    }
+    .metro-hero-pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eef2ff;
+      border: 1px solid #c7d2fe;
+      color: var(--carex-blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 30px;
+      margin-bottom: 12px;
+    }
+    .metro-hero-heading {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+    .metro-hero-text {
+      font-size: 16px;
+      color: #475569;
+      margin-bottom: 18px;
+      line-height: 1.55;
+      max-width: 580px;
+    }
+    .metro-hero-trust-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .metro-hero-trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #334155;
+    }
+    .metro-hero-trust-item i {
+      color: var(--carex-cyan);
+      font-size: 14px;
+    }
+
+    /* Hero Right Badge (Circular Emblem) */
+    .metro-hero-right {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .metro-hero-badge {
+      width: 176px;
+      height: 176px;
+      border-radius: 50%;
+      background: var(--carex-gradient);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 14px 34px rgba(46, 49, 146, 0.3);
+      position: relative;
+      padding: 16px;
+      text-align: center;
+      border: 3px solid rgba(255, 255, 255, 0.4);
+    }
+    .metro-hero-badge::after {
+      content: '';
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(46, 49, 146, 0.35);
+      animation: rotateSlow 30s linear infinite;
+    }
+    @keyframes rotateSlow {
+      to { transform: rotate(360deg); }
+    }
+    .metro-hero-badge i {
+      font-size: 40px;
+      margin-bottom: 8px;
+      color: #ffffff;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2));
+    }
+    .metro-hero-badge-tag {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 3px 10px;
+      border-radius: 20px;
+      color: #ffffff;
+    }
+
+    /* Test Category Section (Image 1) */
+    .metro-category-section {
+      padding: 40px 0 20px;
+      background: #ffffff;
+    }
+    .metro-cat-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+    .metro-cat-title {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0;
+      letter-spacing: -0.3px;
+    }
+    .metro-carousel-arrows {
+      display: flex;
+      gap: 10px;
+    }
+    .metro-arrow-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid #e2e8f0;
+      background: #ffffff;
+      color: #334155;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      font-size: 14px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    .metro-arrow-btn:hover {
+      border-color: var(--carex-blue);
+      color: #ffffff;
+      background: var(--carex-blue);
+      transform: scale(1.06);
+      box-shadow: 0 4px 14px rgba(46, 49, 146, 0.3);
+    }
+
+    /* Category Cards Carousel */
+    .metro-category-carousel {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 8px 6px 20px 6px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .metro-category-carousel::-webkit-scrollbar {
+      display: none;
+    }
+    .metro-cat-card {
+      min-width: 128px;
+      max-width: 128px;
+      background: #ffffff;
+      border: 1.5px solid #edf2f7;
+      border-radius: 16px;
+      padding: 18px 10px 14px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      user-select: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+    .metro-cat-card:hover {
+      border-color: #93c5fd;
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(46, 49, 146, 0.12);
+    }
+    .metro-cat-card.active {
+      border: 2px solid var(--carex-blue) !important;
+      box-shadow: 0 8px 24px rgba(46, 49, 146, 0.22) !important;
+      background: #ffffff;
+    }
+    .metro-cat-card.active .metro-cat-icon-circle {
+      border-color: var(--carex-blue);
+      background: #eef2ff;
+      box-shadow: 0 0 0 4px rgba(46, 49, 146, 0.14);
+      transform: scale(1.05);
+    }
+    .metro-cat-card.active .metro-cat-label {
+      color: var(--carex-blue);
+      font-weight: 800;
+    }
+
+    /* Circular Icon Badge inside Category Card */
+    .metro-cat-icon-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f8faff 0%, #eef4fe 100%);
+      border: 2px solid #e0e7ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      transition: all 0.25s ease;
+      position: relative;
+    }
+    .metro-cat-icon-circle i {
+      font-size: 26px;
+      color: var(--carex-blue);
+      transition: transform 0.25s ease;
+    }
+    .metro-cat-card:hover .metro-cat-icon-circle i {
+      transform: scale(1.1);
+    }
+    .metro-cat-label {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #334155;
+      margin: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      width: 100%;
+      letter-spacing: -0.2px;
+    }
+
+    /* Subtitle & Search Row (Image 2) */
+    .metro-filter-header-bar {
+      padding: 18px 0 24px;
+      background: #ffffff;
+      border-top: 1px solid #f1f5f9;
+    }
+    .metro-filter-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .metro-showing-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .metro-showing-title {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0;
+      letter-spacing: -0.3px;
+    }
+    .metro-count-badge {
+      background: #eef2ff;
+      color: var(--carex-blue);
+      border: 1px solid #c7d2fe;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .metro-search-box-wrap {
+      display: flex;
+      align-items: center;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 50px;
+      padding: 8px 20px;
+      width: 340px;
+      max-width: 100%;
+      transition: all 0.25s ease;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+    .metro-search-box-wrap:focus-within {
+      border-color: var(--carex-blue);
+      box-shadow: 0 0 0 4px rgba(46, 49, 146, 0.12);
+    }
+    .metro-search-box-wrap i {
+      color: #94a3b8;
+      margin-right: 10px;
+      font-size: 14px;
+    }
+    .metro-search-box-input {
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 14.5px;
+      width: 100%;
+      font-family: inherit;
+      color: #0f172a;
+    }
+    .metro-search-box-input::placeholder {
+      color: #94a3b8;
+    }
+
+    /* Cards Grid (Image 2: 4 Columns) */
+    .metro-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      margin-bottom: 50px;
+    }
+    @media (max-width: 1200px) {
+      .metro-cards-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    }
+    @media (max-width: 900px) {
+      .metro-cards-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    }
+    @media (max-width: 600px) {
+      .metro-cards-grid { grid-template-columns: 1fr; }
+      .metro-hero-heading { font-size: 26px; }
+      .metro-hero-badge { display: none; }
+      .metro-search-box-wrap { width: 100%; }
+    }
+
+    /* Single Test Card */
+    .metro-test-card {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 18px rgba(22, 24, 69, 0.06);
+      border: 1px solid #eef2f6;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .metro-test-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(46, 49, 146, 0.14);
+      border-color: #93c5fd;
+    }
+
+    /* Card Header - Hospital Logo Gradient Theme */
+    .metro-test-card-header {
+      background: var(--carex-gradient);
+      padding: 16px 20px 15px;
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .metro-test-card-title {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0;
+      line-height: 1.35;
+      letter-spacing: -0.2px;
+      flex: 1;
+    }
+
+    /* White Body below Header */
+    .metro-test-card-body {
+      padding: 20px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      background: #ffffff;
+    }
+
+    /* 2 Meta Columns (Test Includes & Reports Within) */
+    .metro-meta-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .metro-meta-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid #edf2f7;
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+    .metro-meta-icon-sq {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: #eef2ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--carex-blue);
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .metro-meta-texts {
+      display: flex;
+      flex-direction: column;
+    }
+    .metro-meta-top {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .metro-meta-bottom {
+      font-size: 11px;
+      font-weight: 500;
+      color: #64748b;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    /* Price Row with Strikethrough MRP & Discount */
+    .metro-price-line {
+      margin-top: auto;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .metro-card-price {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.5px;
+    }
+    .metro-card-mrp {
+      font-size: 13.5px;
+      color: #94a3b8;
+      text-decoration: line-through;
+      font-weight: 500;
+      margin-left: 4px;
+    }
+    .metro-discount-pill {
+      font-size: 11px;
+      font-weight: 700;
+      color: #0077b6;
+      background: #eef7ff;
+      border: 1px solid #bfdbfe;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+
+    /* Action Buttons Row */
+    .metro-actions-line {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 10px;
+    }
+    .metro-btn-details-outline {
+      background: #ffffff;
+      border: 1.5px solid #c7d2fe;
+      color: var(--carex-blue);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .metro-btn-details-outline:hover {
+      border-color: var(--carex-blue);
+      background: #f0f4ff;
+      color: var(--carex-dark);
+    }
+    .metro-btn-add-cart-solid {
+      background: var(--carex-btn-gradient);
+      border: none;
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 4px 14px rgba(46, 49, 146, 0.22);
+    }
+    .metro-btn-add-cart-solid:hover {
+      box-shadow: 0 6px 20px rgba(46, 49, 146, 0.35);
+      transform: translateY(-1px);
+    }
+    .metro-btn-add-cart-solid.in-cart {
+      background: #0077b6;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+    }
+
+    /* Floating "Need Help?" Button */
+    .metro-need-help-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--carex-gradient);
+      color: #ffffff !important;
+      padding: 11px 22px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 14px;
+      box-shadow: 0 8px 24px rgba(46, 49, 146, 0.38);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none !important;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .metro-need-help-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(46, 49, 146, 0.48);
+    }
+
+    /* Floating Cart Bar */
+    .metro-floating-cart-bar {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #ffffff;
+      padding: 12px 26px;
+      border-radius: 50px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      z-index: 1000;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .metro-floating-cart-bar.visible {
+      transform: translateX(-50%) translateY(0);
+    }
+    .metro-cart-count-pill {
+      background: var(--carex-cyan);
+      color: #ffffff;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    /* Test Parameters Pop-up Modal */
+    .metro-popup-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      z-index: 10001;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .metro-popup-modal.show {
+      display: flex;
+    }
+    .metro-popup-box {
+      background: #ffffff;
+      border-radius: 20px;
+      max-width: 620px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      box-shadow: 0 25px 60px rgba(15, 23, 42, 0.35);
+      position: relative;
+    }
+    .metro-popup-header {
+      background: var(--carex-gradient);
+      color: #ffffff;
+      padding: 22px 26px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    .metro-popup-title {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0 0 4px;
+      letter-spacing: -0.2px;
+    }
+    .metro-popup-close {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      color: #ffffff;
+      cursor: pointer;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .metro-popup-close:hover {
+      background: rgba(255, 255, 255, 0.35);
+    }
+    .metro-popup-body {
+      padding: 24px 26px;
+    }
+    .metro-popup-params-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .metro-popup-param-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #334155;
+    }
+    .metro-popup-param-item i {
+      color: var(--carex-cyan);
+      font-size: 12px;
+    }
+  </style>
 </head>
 
 <body>
@@ -1153,212 +1877,274 @@
     <!-- =========================
         Header
     =========================== -->
-    <header class="header header-layout1">
-      <div class="header-topbar">
-        <div class="container-fluid">
-          <div class="row align-items-center">
-            <div class="col-12">
-              <div class="topbar-content-wrap d-flex align-items-center justify-content-between">
-                <ul class="contact-list d-flex flex-wrap align-items-center list-unstyled mb-0">
-                  <li>
-                    <span class="topbar-live-dot"></span>
-                    <i class="icon-phone"></i><a href="tel:918884933339"><strong>Call Us:</strong> +91 88849 33339</a>
-                  </li>
-                  <li>
-                    <i class="icon-location"></i><a href="contact-us.html">Chikkabanavara, Bengaluru</a>
-                  </li>
-                  <li>
-                    <i class="icon-clock"></i><span>Open Daily: 7:00 am - 9:00 pm</span>
-                  </li>
-                </ul><!-- /.contact-list -->
-                <div class="header-topbar-right d-flex align-items-center">
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20chat%20with%20DR%20CAREX%20Diagnostics." target="_blank" class="header-topbar-whatsapp-btn" title="Chat on WhatsApp">
-                    <i class="fab fa-whatsapp"></i><span>WhatsApp Booking</span>
-                  </a>
-                  <ul class="social-icons list-unstyled mb-0 mr-20 d-flex align-items-center">
-                    <li><a href="https://wa.me/918884933339" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
-                    <li><a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                    <li><a href="#" title="Instagram"><i class="fab fa-instagram"></i></a></li>
-                  </ul><!-- /.social-icons -->
-                  <form class="header-topbar-search">
-                    <input type="text" class="form-control" placeholder="Search tests, packages...">
-                    <button class="header-topbar-search-btn" type="submit"><i class="fa fa-search"></i></button>
-                  </form>
+    <!-- =========================
+    Header (Metropolis-Style DR CAREX Diagnostic Header)
+=========================== -->
+<header class="header header-metropolis" id="mainHeader">
+  <!-- Top Announcement Bar -->
+  <div class="carex-metro-topbar" id="metroAnnouncementBar">
+    <div class="metro-container d-flex align-items-center justify-content-center position-relative">
+      <div class="metro-announcement-content">
+        <span class="announcement-highlight"><i class="fas fa-motorcycle mr-1" style="color: #252775;"></i> Home Collection in 60 Minutes*</span>
+        <span class="announcement-pipe">|</span>
+        <span class="announcement-highlight"><i class="fas fa-file-medical-alt mr-1" style="color: #252775;"></i> Reports in 6 Hours*</span>
+      </div>
+      <button type="button" class="metro-announcement-close" id="metroCloseAnnouncement" aria-label="Dismiss Announcement">&times;</button>
+    </div>
+  </div><!-- /.carex-metro-topbar -->
+
+  <!-- Main Navbar -->
+  <nav class="metro-navbar">
+    <div class="metro-container d-flex align-items-center justify-content-between">
+      
+      <!-- Left: Logo & Location Dropdown -->
+      <div class="metro-nav-left d-flex align-items-center">
+        <!-- Brand Logo -->
+        <a class="metro-brand" href="index.html" title="DR CAREX DIAGNOSTICS &amp; POLYCLINIC">
+          <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" class="metro-logo-img">
+        </a>
+
+        <!-- Location Pill & Center Info (Bengaluru, Chikkabanavara Main Center) -->
+        <div class="metro-location-wrapper position-relative">
+          <button type="button" class="metro-location-pill" id="metroLocationBtn" aria-expanded="false" aria-haspopup="true" title="DR CAREX Diagnostics Main Center Location">
+            <div class="loc-pin-wrap">
+              <svg viewBox="0 0 24 24" class="location-pin-svg" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+            </div>
+            <div class="metro-loc-text-wrap">
+              <div class="location-city-line">
+                <span class="location-name" id="metroCurrentCity">Bengaluru</span>
+                <span class="loc-badge-dot" title="Open Today"></span>
+              </div>
+              <span class="location-center-sub">Chikkabanavara (Main Center)</span>
+            </div>
+            <i class="fas fa-chevron-down location-arrow-icon"></i>
+          </button>
+          <div class="metro-location-dropdown" id="metroLocationMenu">
+            <div class="metro-loc-card-header">
+              <div class="d-flex align-items-center justify-content-between">
+                <span class="metro-loc-card-tag"><i class="fas fa-hospital mr-5"></i> Primary Facility</span>
+                <span class="metro-loc-status-badge"><span class="loc-live-dot"></span> Open 7 AM – 9 PM</span>
+              </div>
+            </div>
+            <div class="metro-loc-card-body">
+              <ul class="metro-location-list list-unstyled mb-0">
+                <li class="location-item active" data-city="Bengaluru (Chikkabanavara)">
+                  <div class="loc-main-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                  </div>
+                  <div class="loc-text">
+                    <strong>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</strong>
+                    <div class="loc-address"><i class="fas fa-check-circle mr-5 text-success"></i> Chikkabanavara (Main Center)</div>
+                    <div class="loc-sub">Bengaluru, Karnataka - 560090</div>
+                  </div>
+                </li>
+              </ul>
+              <div class="metro-loc-card-meta">
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-clock"></i>
+                  <span><strong>Timings:</strong> 7:00 AM – 9:00 PM (Daily)</span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-phone-alt"></i>
+                  <span><strong>Helpline:</strong> <a href="tel:918884933339">+91 88849 33339</a></span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-motorcycle"></i>
+                  <span><strong>Home Visit:</strong> Free Sample Pickup in 60 Mins</span>
                 </div>
               </div>
-            </div><!-- /.col-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container-fluid -->
-      </div><!-- /.header-topbar -->
-      <nav class="navbar navbar-expand-lg sticky-navbar">
-        <div class="container-fluid">
-          <a class="navbar-brand carex-brand" href="index.html">
-            <img src="assets/images/logo/logo-dark.png?v=carex-brand-1" class="logo-dark" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" width="220" height="54">
-          </a>
-          <button class="navbar-toggler" type="button">
-            <span class="menu-lines"><span></span></span>
-          </button>
-          <div class="collapse navbar-collapse justify-content-center" id="mainNavigation">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a href="index.html" class="nav-item-link">Home</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item has-dropdown">
-                <a href="about-us.html" data-toggle="dropdown" class="dropdown-toggle nav-item-link">About Us</a>
-                <ul class="dropdown-menu">
-                  <li class="nav-item">
-                    <a href="about-us.html" class="nav-item-link">About DR CAREX</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="team.html" class="nav-item-link">Our Doctors &amp; Specialists</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="why-us.html" class="nav-item-link">Why Choose Us</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="testimonials.html" class="nav-item-link">Patient Reviews</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="faqs.html" class="nav-item-link">Help &amp; FAQs</a>
-                  </li> <!-- /.nav-item -->
-                </ul><!-- /.dropdown-menu -->
-              </li><!-- /.nav-item -->
-              <li class="nav-item has-dropdown">
-                <a href="tests-services.html" data-toggle="dropdown" class="dropdown-toggle nav-item-link active">Services</a>
-                <ul class="dropdown-menu dropdown-menu-services">
-                  <li class="nav-item">
-                    <a href="tests-services.html" class="nav-item-link">
-                      <i class="fas fa-th-large"></i><span>All Services Overview</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="diagnostic-laboratory.html" class="nav-item-link">
-                      <i class="fas fa-microscope"></i><span>Diagnostic Laboratory</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="general-opd.html" class="nav-item-link">
-                      <i class="fas fa-user-md"></i><span>General OPD Consultation</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="ultrasound-scanning.html" class="nav-item-link">
-                      <i class="fas fa-wave-square"></i><span>Ultrasound &amp; Scanning</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="home-sample-collection.html" class="nav-item-link">
-                      <i class="fas fa-home"></i><span>Home Sample Collection</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="ecg-cardiovascular.html" class="nav-item-link">
-                      <i class="fas fa-heartbeat"></i><span>ECG &amp; Cardiovascular Tests</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="health-packages.html" class="nav-item-link">
-                      <i class="fas fa-shield-alt"></i><span>Health Checkup Packages</span>
-                    </a>
-                  </li>
-                </ul><!-- /.dropdown-menu -->
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="team.html" class="nav-item-link">Doctors</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="tests-book-visit.html" class="nav-item-link">Home Collection</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="blog.html" class="nav-item-link">Blog</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="contact-us.html" class="nav-item-link">Contact</a>
-              </li><!-- /.nav-item -->
-            </ul><!-- /.navbar-nav -->
-            <ul class="header-actions d-flex align-items-center position-relative list-unstyled mb-0">
-              <li class="d-none d-lg-flex align-items-center">
-                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="carex-btn-appointment">
-                  <i class="far fa-calendar-check"></i>
-                  <span>Book Appointment</span>
-                </a>
-              </li>
-            </ul>
-            <button class="close-mobile-menu d-block d-lg-none"><i class="fas fa-times"></i></button>
-          </div><!-- /.navbar-collapse -->
-          <div class="carex-contact-phone d-none d-xl-flex align-items-center">
-            <div class="carex-phone-badge"><i class="fas fa-headset"></i></div>
-            <div class="carex-phone-info">
-              <span class="carex-phone-label">Call Reception</span>
-              <a class="carex-phone-number" href="tel:918884933339">+91&nbsp;88849&nbsp;33339</a>
             </div>
           </div>
-        </div><!-- /.container -->
-      </nav><!-- /.navabr -->
-      <script>
-        (function() {
-          function highlightActiveNav() {
-            var path = window.location.pathname.toLowerCase();
-            var page = path.split("/").pop();
-            if (!page || page === "" || page === "carex" || page === "carex/") {
-              page = "index.html";
-            }
-            // Strip queries/hashes
-            page = page.split("?")[0].split("#")[0];
+        </div>
+      </div><!-- /.metro-nav-left -->
 
-            var navLinks = document.querySelectorAll(".header .navbar-nav > .nav-item > .nav-item-link");
-            navLinks.forEach(function(l) { l.classList.remove("active"); });
+      <!-- Center: Search Bar & Core Navigation -->
+      <div class="metro-nav-center d-flex align-items-center">
+        <!-- Search Bar (Rounded pill with magnifying glass) -->
+        <div class="metro-search-wrapper position-relative">
+          <form class="metro-search-form" id="metroSearchForm" action="blood-tests.html" method="GET">
+            <input type="text" name="q" class="metro-search-input" id="metroSearchInput" placeholder="Search Tests &amp; Checkups" autocomplete="off">
+            <button type="submit" class="metro-search-btn" aria-label="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+          </form>
+          <!-- Autocomplete Suggestions -->
+          <div class="metro-search-suggestions" id="metroSearchSuggestions" style="display: none;">
+            <div class="suggestion-header">Popular Diagnostic Tests</div>
+            <a href="blood-tests.html?q=Complete+Blood+Count" class="suggestion-item"><i class="fas fa-flask"></i> Complete Blood Count (CBC)</a>
+            <a href="blood-tests.html?q=HbA1c" class="suggestion-item"><i class="fas fa-flask"></i> HbA1c (Glycated Hemoglobin)</a>
+            <a href="blood-tests.html?q=Thyroid" class="suggestion-item"><i class="fas fa-flask"></i> Thyroid Profile Total (T3, T4, TSH)</a>
+            <a href="blood-tests.html?q=Lipid" class="suggestion-item"><i class="fas fa-flask"></i> Lipid Profile (Cholesterol &amp; Triglycerides)</a>
+            <a href="blood-tests.html?q=Liver" class="suggestion-item"><i class="fas fa-flask"></i> Liver Function Test (LFT)</a>
+            <a href="blood-tests.html?q=Kidney" class="suggestion-item"><i class="fas fa-flask"></i> Kidney Function Test (KFT)</a>
+            <a href="health-packages.html" class="suggestion-item highlight-package"><i class="fas fa-user-check"></i> Full Body Health Checkup Packages</a>
+          </div>
+        </div><!-- /.metro-search-wrapper -->
 
-            var aboutPages = ["about-us.html", "why-us.html", "testimonials.html", "faqs.html"];
-            var servicePages = [
-              "tests-services.html", "diagnostic-laboratory.html", "general-opd.html",
-              "ultrasound-scanning.html", "home-sample-collection.html", "ecg-cardiovascular.html",
-              "health-packages.html", "tests-single-test.html", "tests-prepare-test.html",
-              "tests-accreditation.html", "tests-billing.html", "supplies.html", "supplies-single.html"
-            ];
-            var blogPages = ["blog.html", "blog-single-post.html"];
+        <!-- Nav Items -->
+        <ul class="metro-nav-links list-unstyled mb-0 d-flex align-items-center">
+          <li class="metro-nav-item">
+            <a href="blood-tests.html" class="metro-nav-link" id="navBloodTests">
+              <span>Blood Tests</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="health-packages.html" class="metro-nav-link" id="navFullBody">
+              <span>Full Body Packages</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="home-sample-collection.html" class="metro-pill-btn" id="navHomeVisit">
+              <span>Home Visit</span>
+            </a>
+          </li>
+        </ul>
+      </div><!-- /.metro-nav-center -->
 
-            var target = null;
-            if (page === "index.html") {
-              target = document.querySelector('.header .navbar-nav a[href="index.html"]');
-            } else if (page === "contact-us.html") {
-              target = document.querySelector('.header .navbar-nav a[href="contact-us.html"]');
-            } else if (page === "team.html") {
-              target = document.querySelector('.header .navbar-nav a[href="team.html"]');
-            } else if (page === "tests-book-visit.html") {
-              target = document.querySelector('.header .navbar-nav a[href="tests-book-visit.html"]');
-            } else if (blogPages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="blog.html"]');
-            } else if (aboutPages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="about-us.html"]');
-            } else if (servicePages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="tests-services.html"]');
-            }
+            <!-- Right: WhatsApp, Phone, (No Login), Cart Button -->
+      <div class="metro-nav-right d-flex align-items-center">
+        <!-- WhatsApp Icon Button -->
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="metro-icon-btn metro-whatsapp-btn" title="Chat on WhatsApp" aria-label="WhatsApp">
+          <img src="assets/images/icons/whatsapp.svg" alt="WhatsApp" class="metro-whatsapp-img" width="36" height="36">
+        </a>
 
-            if (target) {
-              target.classList.add("active");
-            }
-          }
-          if (document.readyState === "loading") {
-            document.addEventListener("DOMContentLoaded", highlightActiveNav);
-          } else {
-            highlightActiveNav();
-          }
-        })();
-      </script>
-    </header><!-- /.Header -->
+        <!-- Call Phone Icon Button -->
+        <a href="tel:918884933339" class="metro-icon-btn metro-phone-btn" title="Call Us: +91 88849 33339" aria-label="Call Reception">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 3.99c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.61c0-.55-.45-1-1-1z"/></svg>
+        </a>
+
+        <!-- Add to Cart Button with Counter Badge (0) -->
+        <button type="button" class="metro-cart-btn position-relative" id="metroCartBtn" aria-label="Shopping Cart (0 items)">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span class="metro-cart-badge" id="metroCartCount">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button (Visible on mobile/tablet) -->
+        <button type="button" class="metro-mobile-toggle d-xl-none" id="metroMobileToggle" aria-label="Toggle Navigation">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div><!-- /.metro-nav-right -->
+
+    </div><!-- /.metro-container -->
+  </nav><!-- /.metro-navbar -->
+
+  <!-- Mobile Menu Drawer (Responsive for Mobile Screens) -->
+  <div class="metro-mobile-drawer" id="metroMobileDrawer">
+    <div class="metro-mobile-drawer-header d-flex align-items-center justify-content-between">
+      <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX" class="mobile-logo-img">
+      <button type="button" class="metro-drawer-close" id="metroCloseDrawer">&times;</button>
+    </div>
+    <div class="metro-mobile-drawer-body">
+      <!-- Mobile Search Form -->
+      <form class="metro-mobile-search mb-20" action="blood-tests.html" method="GET">
+        <input type="text" name="q" placeholder="Search Tests &amp; Checkups" class="form-control">
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+
+      <!-- Primary Metropolis Links -->
+      <ul class="metro-mobile-menu list-unstyled mb-20">
+        <li>
+          <a href="blood-tests.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-flask"></i> <strong>Blood Tests</strong>
+          </a>
+        </li>
+        <li>
+          <a href="health-packages.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-user-check"></i> <strong>Full Body Packages</strong>
+          </a>
+        </li>
+        <li>
+          <a href="home-sample-collection.html" class="mobile-menu-item highlight-pill">
+            <i class="fas fa-home"></i> <strong>Home Visit (Book Express Collection)</strong>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-menu-divider"></div>
+      <div class="mobile-menu-section-title">Explore DR CAREX</div>
+
+      <!-- Secondary Sections kept accessible in menu & footer -->
+      <ul class="metro-mobile-menu list-unstyled">
+        <li><a href="index.html" class="mobile-menu-item"><i class="fas fa-th-large"></i> Home</a></li>
+        <li><a href="tests-services.html" class="mobile-menu-item"><i class="fas fa-stethoscope"></i> Diagnostic Services Overview</a></li>
+        <li><a href="diagnostic-laboratory.html" class="mobile-menu-item sub-item"><i class="fas fa-microscope"></i> Diagnostic Laboratory</a></li>
+        <li><a href="general-opd.html" class="mobile-menu-item sub-item"><i class="fas fa-user-md"></i> General OPD Consultation</a></li>
+        <li><a href="ultrasound-scanning.html" class="mobile-menu-item sub-item"><i class="fas fa-wave-square"></i> Ultrasound &amp; Scanning</a></li>
+        <li><a href="ecg-cardiovascular.html" class="mobile-menu-item sub-item"><i class="fas fa-heartbeat"></i> ECG &amp; Cardiovascular</a></li>
+        <li><a href="team.html" class="mobile-menu-item"><i class="fas fa-user-nurse"></i> Our Doctors &amp; Specialists</a></li>
+        <li><a href="about-us.html" class="mobile-menu-item"><i class="fas fa-hospital"></i> About DR CAREX</a></li>
+        <li><a href="why-us.html" class="mobile-menu-item"><i class="fas fa-award"></i> Why Choose Us</a></li>
+        <li><a href="blog.html" class="mobile-menu-item"><i class="fas fa-newspaper"></i> Health Blog &amp; Tips</a></li>
+        <li><a href="contact-us.html" class="mobile-menu-item"><i class="fas fa-map-marker-alt"></i> Contact Clinic</a></li>
+      </ul>
+
+      <!-- Mobile CTA Contacts -->
+      <div class="mobile-drawer-cta mt-20">
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-success btn-block mb-10">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="tel:918884933339" class="btn btn-primary btn-block">
+          <i class="fas fa-phone-alt"></i> Call +91 88849 33339
+        </a>
+      </div>
+    </div>
+  </div><!-- /.metro-mobile-drawer -->
+  <div class="metro-drawer-overlay" id="metroDrawerOverlay"></div>
+
+  <!-- Cart Off-canvas Drawer / Modal -->
+  <div class="metro-cart-drawer" id="metroCartDrawer">
+    <div class="metro-cart-drawer-header d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <i class="fas fa-shopping-cart cart-header-icon mr-10"></i>
+        <h5 class="mb-0">My Cart (<span id="cartDrawerCount">0</span> items)</h5>
+      </div>
+      <button type="button" class="metro-drawer-close" id="metroCloseCart">&times;</button>
+    </div>
+    <div class="metro-cart-drawer-body">
+      <!-- Empty Cart State -->
+      <div class="metro-cart-empty text-center py-40">
+        <div class="cart-empty-icon mb-15">
+          <i class="fas fa-shopping-basket"></i>
+        </div>
+        <h6 class="cart-empty-title">Your Health Cart is Empty</h6>
+        <p class="cart-empty-desc">You have not added any blood tests or health checkup packages yet. Browse our diagnostic catalog to book tests.</p>
+        <div class="cart-empty-actions mt-20">
+          <a href="blood-tests.html" class="btn btn-primary btn-block mb-10">
+            <i class="fas fa-flask"></i> Browse Blood Tests
+          </a>
+          <a href="health-packages.html" class="btn btn-outline-primary btn-block">
+            <i class="fas fa-user-check"></i> Explore Full Body Packages
+          </a>
+        </div>
+      </div>
+    </div>
+  </div><!-- /.metro-cart-drawer -->
+  <div class="metro-cart-overlay" id="metroCartOverlay"></div>
+</header><!-- /.Header --><!-- /.Header -->
+
+
 <!-- ========================
-           Page Breadcrumb Hero (Recommended Banner Size: 1920x400)
-        =========================== -->
-    <section class="carex-page-hero" style="background-image: url('assets/images/page-titles/breadcrumb-banner.jpg');">
+       Top Announcement Bar
+    =========================== -->
+    <div class="metro-announcement-bar">
+      <span>Home Collection in 60 Minutes*</span> | <span>Reports in 6 Hours*</span>
+    </div>
+
+    <!-- ========================
+       Hero Banner (Matching Image 1)
+    =========================== -->
+    <section class="metro-hero-banner">
       <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <h1>OUR DIAGNOSTIC SERVICES</h1>
-            <div class="carex-breadcrumb-box">
-              <a href="index.html"><i class="fas fa-home mr-1"></i> Home</a>
-              <span class="sep">&gt;</span>
-              <span class="current">Services</span>
+        <div class="metro-hero-wrap">
+          <div class="metro-hero-left">
+            <h1 class="metro-hero-heading">Find the right test for your health needs</h1>
+            <p class="metro-hero-text">From routine checks to specific health concerns, find the test you need with NABL-accredited diagnostic precision and doorstep sample collection.</p>
+          </div>
+          <div class="metro-hero-right">
+            <div class="metro-hero-badge">
+              <i class="fas fa-hand-holding-medical"></i>
+              <span style="font-weight: 800; font-size: 15px; margin-bottom: 4px;">DR CAREX</span>
+              <span class="metro-hero-badge-tag">IT'S GOOD TO BE SURE</span>
             </div>
           </div>
         </div>
@@ -1366,186 +2152,1763 @@
     </section>
 
     <!-- ========================
-        Services Layout 3
+       Test Category Section (Matching Image 1)
     =========================== -->
-    <section class="services-layout3 pb-0">
+    <section class="metro-category-section">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 offset-lg-3">
-            <div class="heading-layout2 text-center mb-50">
-              <h2 class="heading-subtitle">DR CAREX Diagnostic Solutions</h2>
-              <h3 class="heading-title">Providing Complete Health & Diagnostic Excellence</h3>
+        
+        <div class="metro-cat-header-row">
+          <h2 class="metro-cat-title">Test Category</h2>
+          <div class="metro-carousel-arrows">
+            <button class="metro-arrow-btn" onclick="scrollCatCarousel(-280)" title="Scroll Left"><i class="fas fa-chevron-left"></i></button>
+            <button class="metro-arrow-btn" onclick="scrollCatCarousel(280)" title="Scroll Right"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Scrollable Category Cards Carousel (Matching Image 1) -->
+        <div class="metro-category-carousel" id="metroCatCarousel">
+          
+          <!-- Category 1: All -->
+          <div class="metro-cat-card active" data-category="all" onclick="selectCategory('all', 'all tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-vial"></i>
             </div>
-          </div><!-- /.col-lg-6 -->
-        </div><!-- /.row -->
-        <div class="row">
-          <!-- service item #1 -->
-          <div class="col-sm-6 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-body">
-                <div class="service-icon">
-                  <i class="icon-education4 icon-item"></i>
-                  <i class="icon-education4 icon-item"></i>
-                </div>
-                <h4 class="service-title">
-                  <a href="tests-book-visit.html">Diagnostic Laboratory Services</a>
-                </h4>
-                <p class="service-desc">Complete routine and specialized blood, urine, biochemistry, hematology, and pathology investigations with computerized precision and same-day reporting.
-                </p>
-              </div><!-- /.service-body -->
-              <div class="service-img">
-                <img src="assets/images/services/7.jpg" alt="service">
-              </div><!-- /.service-img -->
-              <a href="tests-book-visit.html" class="service-more">
-                <svg class="service-more-svg">
-                  <path stroke-width="2px" stroke="white" fill="transparent"
-                    d="M105.000,82.843 L104.995,82.843 C104.982,87.968 102.169,92.700 97.606,95.262 L62.390,115.041 C57.816,117.610 52.181,117.610 47.607,115.041 L12.390,95.262 C7.827,92.700 5.014,87.968 5.001,82.843 L5.000,82.843 L5.000,82.821 C5.000,82.817 4.999,82.812 4.999,82.808 L5.000,82.808 L5.000,39.148 L4.992,39.148 C4.992,34.010 7.810,29.262 12.383,26.694 L47.600,6.915 C52.174,4.346 57.809,4.346 62.383,6.915 L97.599,26.694 C102.157,29.253 104.967,33.977 104.987,39.094 L105.000,39.094 L105.000,82.843 Z">
-                  </path>
-                </svg>
-                <i class="plus-icon">+</i>
-              </a>
-            </div><!-- /.service-item -->
-          </div><!-- /.col-lg-4 -->
-          <!-- service item #2 -->
-          <div class="col-sm-6 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-body">
-                <div class="service-icon">
-                  <i class="icon-biology6 icon-item"></i>
-                  <i class="icon-biology6 icon-item"></i>
-                </div>
-                <h4 class="service-title">
-                  <a href="tests-book-visit.html">General OPD Consultation</a>
-                </h4>
-                <p class="service-desc">Qualified general physicians and healthcare specialists available daily for primary health consultations, preventive guidance, chronic disease monitoring, and medical care.
-                </p>
-              </div><!-- /.service-body -->
-              <div class="service-img">
-                <img src="assets/images/services/8.jpg" alt="service">
-              </div><!-- /.service-img -->
-              <a href="tests-book-visit.html" class="service-more">
-                <svg class="service-more-svg">
-                  <path stroke-width="2px" stroke="white" fill="transparent"
-                    d="M105.000,82.843 L104.995,82.843 C104.982,87.968 102.169,92.700 97.606,95.262 L62.390,115.041 C57.816,117.610 52.181,117.610 47.607,115.041 L12.390,95.262 C7.827,92.700 5.014,87.968 5.001,82.843 L5.000,82.843 L5.000,82.821 C5.000,82.817 4.999,82.812 4.999,82.808 L5.000,82.808 L5.000,39.148 L4.992,39.148 C4.992,34.010 7.810,29.262 12.383,26.694 L47.600,6.915 C52.174,4.346 57.809,4.346 62.383,6.915 L97.599,26.694 C102.157,29.253 104.967,33.977 104.987,39.094 L105.000,39.094 L105.000,82.843 Z">
-                  </path>
-                </svg>
-                <i class="plus-icon">+</i>
-              </a>
-            </div><!-- /.service-item -->
-          </div><!-- /.col-lg-4 -->
-          <!-- service item #3 -->
-          <div class="col-sm-6 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-body">
-                <div class="service-icon">
-                  <i class="icon-chemical4 icon-item"></i>
-                  <i class="icon-chemical4 icon-item"></i>
-                </div>
-                <h4 class="service-title">
-                  <a href="tests-book-visit.html">Ultrasound & Sonography Scanning</a>
-                </h4>
-                <p class="service-desc">State-of-the-art sonography covering abdominal, pelvic, obstetrics, follicular studies, and thyroid ultrasound guided by experienced radiologists.
-                </p>
-              </div><!-- /.service-body -->
-              <div class="service-img">
-                <img src="assets/images/services/9.jpg" alt="service">
-              </div><!-- /.service-img -->
-              <a href="tests-book-visit.html" class="service-more">
-                <svg class="service-more-svg">
-                  <path stroke-width="2px" stroke="white" fill="transparent"
-                    d="M105.000,82.843 L104.995,82.843 C104.982,87.968 102.169,92.700 97.606,95.262 L62.390,115.041 C57.816,117.610 52.181,117.610 47.607,115.041 L12.390,95.262 C7.827,92.700 5.014,87.968 5.001,82.843 L5.000,82.843 L5.000,82.821 C5.000,82.817 4.999,82.812 4.999,82.808 L5.000,82.808 L5.000,39.148 L4.992,39.148 C4.992,34.010 7.810,29.262 12.383,26.694 L47.600,6.915 C52.174,4.346 57.809,4.346 62.383,6.915 L97.599,26.694 C102.157,29.253 104.967,33.977 104.987,39.094 L105.000,39.094 L105.000,82.843 Z">
-                  </path>
-                </svg>
-                <i class="plus-icon">+</i>
-              </a>
-            </div><!-- /.service-item -->
-          </div><!-- /.col-lg-4 -->
-          <!-- service item #4 -->
-          <div class="col-sm-6 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-body">
-                <div class="service-icon">
-                  <i class="icon-allotropy icon-item"></i>
-                  <i class="icon-allotropy icon-item"></i>
-                </div>
-                <h4 class="service-title">
-                  <a href="tests-book-visit.html">Home Sample Collection</a>
-                </h4>
-                <p class="service-desc">Convenient doorstep blood and specimen pickup across Chikkabanavara & Bengaluru by certified, trained phlebotomists using vacuum-sealed sterile vials.
-                </p>
-              </div><!-- /.service-body -->
-              <div class="service-img">
-                <img src="assets/images/services/10.jpg" alt="service">
-              </div><!-- /.service-img -->
-              <a href="tests-book-visit.html" class="service-more">
-                <svg class="service-more-svg">
-                  <path stroke-width="2px" stroke="white" fill="transparent"
-                    d="M105.000,82.843 L104.995,82.843 C104.982,87.968 102.169,92.700 97.606,95.262 L62.390,115.041 C57.816,117.610 52.181,117.610 47.607,115.041 L12.390,95.262 C7.827,92.700 5.014,87.968 5.001,82.843 L5.000,82.843 L5.000,82.821 C5.000,82.817 4.999,82.812 4.999,82.808 L5.000,82.808 L5.000,39.148 L4.992,39.148 C4.992,34.010 7.810,29.262 12.383,26.694 L47.600,6.915 C52.174,4.346 57.809,4.346 62.383,6.915 L97.599,26.694 C102.157,29.253 104.967,33.977 104.987,39.094 L105.000,39.094 L105.000,82.843 Z">
-                  </path>
-                </svg>
-                <i class="plus-icon">+</i>
-              </a>
-            </div><!-- /.service-item -->
-          </div><!-- /.col-lg-4 -->
-          <!-- service item #5 -->
-          <div class="col-sm-6 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-body">
-                <div class="service-icon">
-                  <i class="icon-drugs icon-item"></i>
-                  <i class="icon-drugs icon-item"></i>
-                </div>
-                <h4 class="service-title">
-                  <a href="tests-book-visit.html">ECG & Cardiovascular Tests</a>
-                </h4>
-                <p class="service-desc">Precision 12-lead electrocardiography (ECG) and cardiac markers to evaluate heart rhythm, identify abnormalities, and ensure comprehensive cardiovascular wellness.
-                </p>
-              </div><!-- /.service-body -->
-              <div class="service-img">
-                <img src="assets/images/services/11.jpg" alt="service">
-              </div><!-- /.service-img -->
-              <a href="tests-book-visit.html" class="service-more">
-                <svg class="service-more-svg">
-                  <path stroke-width="2px" stroke="white" fill="transparent"
-                    d="M105.000,82.843 L104.995,82.843 C104.982,87.968 102.169,92.700 97.606,95.262 L62.390,115.041 C57.816,117.610 52.181,117.610 47.607,115.041 L12.390,95.262 C7.827,92.700 5.014,87.968 5.001,82.843 L5.000,82.843 L5.000,82.821 C5.000,82.817 4.999,82.812 4.999,82.808 L5.000,82.808 L5.000,39.148 L4.992,39.148 C4.992,34.010 7.810,29.262 12.383,26.694 L47.600,6.915 C52.174,4.346 57.809,4.346 62.383,6.915 L97.599,26.694 C102.157,29.253 104.967,33.977 104.987,39.094 L105.000,39.094 L105.000,82.843 Z">
-                  </path>
-                </svg>
-                <i class="plus-icon">+</i>
-              </a>
-            </div><!-- /.service-item -->
-          </div><!-- /.col-lg-4 -->
-          <!-- service item #6 -->
-          <div class="col-sm-6 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-body">
-                <div class="service-icon">
-                  <i class="icon-beaker icon-item"></i>
-                  <i class="icon-beaker icon-item"></i>
-                </div>
-                <h4 class="service-title">
-                  <a href="tests-book-visit.html">Master Health Checkup Packages</a>
-                </h4>
-                <p class="service-desc">Affordable packages including Super Man/Woman Care, Senior Care, Diabetes Platinum & Gold, and Pre-marital Health Checkups with complete organ screening.
-                </p>
-              </div><!-- /.service-body -->
-              <div class="service-img">
-                <img src="assets/images/services/12.jpg" alt="service">
-              </div><!-- /.service-img -->
-              <a href="tests-book-visit.html" class="service-more">
-                <svg class="service-more-svg">
-                  <path stroke-width="2px" stroke="white" fill="transparent"
-                    d="M105.000,82.843 L104.995,82.843 C104.982,87.968 102.169,92.700 97.606,95.262 L62.390,115.041 C57.816,117.610 52.181,117.610 47.607,115.041 L12.390,95.262 C7.827,92.700 5.014,87.968 5.001,82.843 L5.000,82.843 L5.000,82.821 C5.000,82.817 4.999,82.812 4.999,82.808 L5.000,82.808 L5.000,39.148 L4.992,39.148 C4.992,34.010 7.810,29.262 12.383,26.694 L47.600,6.915 C52.174,4.346 57.809,4.346 62.383,6.915 L97.599,26.694 C102.157,29.253 104.967,33.977 104.987,39.094 L105.000,39.094 L105.000,82.843 Z">
-                  </path>
-                </svg>
-                <i class="plus-icon">+</i>
-              </a>
-            </div><!-- /.service-item -->
-          </div><!-- /.col-lg-4 -->
-        </div><!-- /.row -->
+            <span class="metro-cat-label">All</span>
+          </div>
+
+          <!-- Category 2: Diabetes (Matches Image 1 & Image 2!) -->
+          <div class="metro-cat-card" data-category="diabetes" onclick="selectCategory('diabetes', 'Diabetes tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-tint"></i>
+            </div>
+            <span class="metro-cat-label">Diabetes</span>
+          </div>
+
+          <!-- Category 3: Hypertension (Matches Image 1) -->
+          <div class="metro-cat-card" data-category="hypertension" onclick="selectCategory('hypertension', 'Hypertension tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+            <span class="metro-cat-label">Hypertension</span>
+          </div>
+
+          <!-- Category 4: Anemia (Matches Image 1) -->
+          <div class="metro-cat-card" data-category="anemia" onclick="selectCategory('anemia', 'Anemia tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-burn"></i>
+            </div>
+            <span class="metro-cat-label">Anemia</span>
+          </div>
+
+          <!-- Category 5: Obesity (Matches Image 1) -->
+          <div class="metro-cat-card" data-category="obesity" onclick="selectCategory('obesity', 'Obesity tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-weight"></i>
+            </div>
+            <span class="metro-cat-label">Obesity</span>
+          </div>
+
+          <!-- Category 6: Allergy (Matches Image 1) -->
+          <div class="metro-cat-card" data-category="allergy" onclick="selectCategory('allergy', 'Allergy tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-hand-sparkles"></i>
+            </div>
+            <span class="metro-cat-label">Allergy</span>
+          </div>
+
+          <!-- Category 7: Fever (Matches Image 1) -->
+          <div class="metro-cat-card" data-category="fever" onclick="selectCategory('fever', 'Fever tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-thermometer-half"></i>
+            </div>
+            <span class="metro-cat-label">Fever</span>
+          </div>
+
+          <!-- Category 8: Vitamins (Matches Image 1) -->
+          <div class="metro-cat-card" data-category="vitamins" onclick="selectCategory('vitamins', 'Vitamins tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-capsules"></i>
+            </div>
+            <span class="metro-cat-label">Vitamins</span>
+          </div>
+
+          <!-- Category 9: Thyroid -->
+          <div class="metro-cat-card" data-category="thyroid" onclick="selectCategory('thyroid', 'Thyroid tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-dna"></i>
+            </div>
+            <span class="metro-cat-label">Thyroid</span>
+          </div>
+
+          <!-- Category 10: Liver -->
+          <div class="metro-cat-card" data-category="liver" onclick="selectCategory('liver', 'Liver tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-lungs"></i>
+            </div>
+            <span class="metro-cat-label">Liver</span>
+          </div>
+
+          <!-- Category 11: Kidney -->
+          <div class="metro-cat-card" data-category="kidney" onclick="selectCategory('kidney', 'Kidney tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-disease"></i>
+            </div>
+            <span class="metro-cat-label">Kidney</span>
+          </div>
+
+          <!-- Category 12: Women's Health -->
+          <div class="metro-cat-card" data-category="women" onclick="selectCategory('women', 'Women\'s Health tests', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-female"></i>
+            </div>
+            <span class="metro-cat-label">Women</span>
+          </div>
+
+          <!-- Category 13: Full Body Packages -->
+          <div class="metro-cat-card" data-category="packages" onclick="selectCategory('packages', 'Full Body Health Packages', this)">
+            <div class="metro-cat-icon-circle">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <span class="metro-cat-label">Packages</span>
+          </div>
+
+        </div><!-- /.metro-category-carousel -->
+
       </div><!-- /.container -->
-    </section><!-- /.Services Layout 3 -->
+    </section>
 
     <!-- ========================
+       Subheading & Search Row (Matching Image 2)
+    =========================== -->
+    <section class="metro-filter-header-bar">
+      <div class="container">
+        <div class="metro-filter-flex">
+          <!-- Updates dynamically: 'Showing all tests' -> 'Showing Diabetes tests' etc. -->
+          <div class="metro-showing-title-wrap">
+            <h3 class="metro-showing-title" id="showingCategoryTitle">Showing all tests</h3>
+            <span class="metro-count-badge" id="categoryCountBadge">32 Tests Available</span>
+          </div>
+          
+          <!-- Search input matching Image 2 -->
+          <div class="metro-search-box-wrap">
+            <i class="fas fa-search"></i>
+            <input type="text" id="metroSearchInput" class="metro-search-box-input" placeholder="Search tests..." oninput="handleSearchFilter(this.value)">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+       Cards Grid (Matching Image 2 Exactly: 4 Columns)
+    =========================== -->
+    <section style="background: #ffffff; padding-bottom: 60px;">
+      <div class="container">
+        
+        <div class="metro-cards-grid" id="metroCardsContainer">
+
+          <!-- ====================
+               DIABETES CARDS (Exact match to Image 2!)
+          ========================= -->
+
+          <!-- 1. HbA1c -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">HbA1c- Glycated Haemoglobin, EDTA Blood</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">2 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹640</span><span class="metro-card-mrp">₹1,100</span><span class="metro-discount-pill">42% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('hba1c')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'HbA1c- Glycated Haemoglobin', 640)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Glucose Fasting -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Glucose Fasting, Fluoride Plasma</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹90</span><span class="metro-card-mrp">₹180</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('fasting_glucose')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Glucose Fasting', 90)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Glucose Post Prandial -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Glucose Post Prandial, Fluoride Plasma</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹90</span><span class="metro-card-mrp">₹180</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('pp_glucose')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Glucose Post Prandial', 90)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Glucose Random -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Glucose Random, Fluoride Plasma</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹100</span><span class="metro-card-mrp">₹190</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('random_glucose')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Glucose Random', 100)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. C-Peptide -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">C-Peptide - Fasting, Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹850</span><span class="metro-card-mrp">₹1,400</span><span class="metro-discount-pill">39% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('c_peptide')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'C-Peptide Fasting', 850)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Insulin Antibody -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Insulin Antibody, Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">Next Day 05:00 Pm</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹1,200</span><span class="metro-card-mrp">₹2,000</span><span class="metro-discount-pill">40% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('insulin_ab')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Insulin Antibody', 1200)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. MODY Gene Panel -->
+          <div class="metro-test-card" data-category="diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">MODY (Maturity-Onset Diabetes of the Young) Gene...</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">20 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">20th Day : 6:00pm</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹7,500</span><span class="metro-card-mrp">₹12,000</span><span class="metro-discount-pill">38% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('mody')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'MODY Gene Panel', 7500)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Diabetes Gold Package -->
+          <div class="metro-test-card" data-category="diabetes packages all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Diabetes Gold Care Comprehensive Package</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">28 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 24 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹1,999</span><span class="metro-card-mrp">₹3,999</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('diabgold')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Diabetes Gold Package', 1999)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               HYPERTENSION / HEART CARDS
+          ========================= -->
+
+          <!-- 9. Lipid Profile -->
+          <div class="metro-test-card" data-category="hypertension all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Lipid Profile (Cholesterol, HDL, LDL), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">8 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹499</span><span class="metro-card-mrp">₹950</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('lipid')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Lipid Profile', 499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. hs-CRP -->
+          <div class="metro-test-card" data-category="hypertension all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">hs-CRP (High Sensitivity Cardiac CRP), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹550</span><span class="metro-card-mrp">₹900</span><span class="metro-discount-pill">39% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('hscrp')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'hs-CRP Cardiac', 550)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 11. Serum Electrolytes -->
+          <div class="metro-test-card" data-category="hypertension kidney all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Serum Electrolytes (Sodium, Potassium, Chloride)</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">3 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹399</span><span class="metro-card-mrp">₹750</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('electrolytes')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Serum Electrolytes', 399)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 12. D-Dimer -->
+          <div class="metro-test-card" data-category="hypertension all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">D-Dimer Quantitative, Citrated Plasma</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹999</span><span class="metro-card-mrp">₹1,800</span><span class="metro-discount-pill">45% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('ddimer')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'D-Dimer', 999)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               ANEMIA CARDS
+          ========================= -->
+
+          <!-- 13. CBC -->
+          <div class="metro-test-card" data-category="anemia fever all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Complete Blood Count (CBC) with ESR, EDTA Blood</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">26 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹299</span><span class="metro-card-mrp">₹600</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('cbc')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'CBC with ESR', 299)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 14. Iron Deficiency Profile -->
+          <div class="metro-test-card" data-category="anemia women all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Iron Deficiency Profile (Iron, TIBC, %Sat), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">4 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹699</span><span class="metro-card-mrp">₹1,200</span><span class="metro-discount-pill">42% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('iron')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Iron Deficiency Profile', 699)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 15. Serum Ferritin -->
+          <div class="metro-test-card" data-category="anemia women all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Serum Ferritin (Iron Storage Level), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹599</span><span class="metro-card-mrp">₹1,000</span><span class="metro-discount-pill">40% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('ferritin')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Serum Ferritin', 599)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               OBESITY CARDS
+          ========================= -->
+
+          <!-- 16. Fasting Insulin -->
+          <div class="metro-test-card" data-category="obesity diabetes all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Fasting Insulin with HOMA-IR (Resistance), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">2 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹650</span><span class="metro-card-mrp">₹1,100</span><span class="metro-discount-pill">41% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('homair')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Fasting Insulin HOMA-IR', 650)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 17. Obesity Wellness Profile -->
+          <div class="metro-test-card" data-category="obesity packages all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Obesity &amp; Metabolic Risk Comprehensive Profile</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">15 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 24 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹1,499</span><span class="metro-card-mrp">₹2,999</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('obesity_prof')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Obesity Risk Profile', 1499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               ALLERGY CARDS
+          ========================= -->
+
+          <!-- 18. Total IgE -->
+          <div class="metro-test-card" data-category="allergy all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Total IgE (Allergy Screening Quantitative), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹650</span><span class="metro-card-mrp">₹1,100</span><span class="metro-discount-pill">41% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('ige')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Total IgE Allergy', 650)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 19. Absolute Eosinophil Count -->
+          <div class="metro-test-card" data-category="allergy all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Absolute Eosinophil Count (AEC), EDTA Blood</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹150</span><span class="metro-card-mrp">₹250</span><span class="metro-discount-pill">40% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('aec')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'AEC Eosinophils', 150)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               FEVER CARDS
+          ========================= -->
+
+          <!-- 20. Dengue NS1 -->
+          <div class="metro-test-card" data-category="fever all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Dengue NS1 Antigen &amp; IgM/IgG Antibodies, Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">3 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹799</span><span class="metro-card-mrp">₹1,500</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('dengue')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Dengue NS1 & Antibodies', 799)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 21. Widal Test -->
+          <div class="metro-test-card" data-category="fever all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Widal Test (Typhoid Fever Serology), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">4 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹250</span><span class="metro-card-mrp">₹400</span><span class="metro-discount-pill">38% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('widal')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Widal Test', 250)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               VITAMINS CARDS
+          ========================= -->
+
+          <!-- 22. Vitamin D3 -->
+          <div class="metro-test-card" data-category="vitamins all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Vitamin D3 (25-Hydroxy Cholecalciferol), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹799</span><span class="metro-card-mrp">₹1,500</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('vitd')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Vitamin D3', 799)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 23. Vitamin B12 -->
+          <div class="metro-test-card" data-category="vitamins all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Vitamin B12 (Active Cyanocobalamin), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹499</span><span class="metro-card-mrp">₹950</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('vitb12')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Vitamin B12', 499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               THYROID CARDS
+          ========================= -->
+
+          <!-- 24. Thyroid Profile -->
+          <div class="metro-test-card" data-category="thyroid all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Thyroid Profile Total (T3, T4, TSH), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">3 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹399</span><span class="metro-card-mrp">₹750</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('thyroid')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Thyroid Profile Total', 399)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 25. TSH Ultrasensitive -->
+          <div class="metro-test-card" data-category="thyroid all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">TSH (Thyroid Stimulating Hormone Ultra-Sensitive)</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹249</span><span class="metro-card-mrp">₹450</span><span class="metro-discount-pill">45% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('tsh')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'TSH Ultra-Sensitive', 249)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               LIVER CARDS
+          ========================= -->
+
+          <!-- 26. LFT -->
+          <div class="metro-test-card" data-category="liver all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Liver Function Test (LFT with Enzymes), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">11 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹499</span><span class="metro-card-mrp">₹950</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('lft')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Liver Function Test (LFT)', 499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               KIDNEY CARDS
+          ========================= -->
+
+          <!-- 27. KFT -->
+          <div class="metro-test-card" data-category="kidney all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Kidney Function Test (KFT with Electrolytes), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">10 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹499</span><span class="metro-card-mrp">₹950</span><span class="metro-discount-pill">47% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('kft')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Kidney Function Test', 499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 28. Serum Creatinine -->
+          <div class="metro-test-card" data-category="kidney all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Serum Creatinine with eGFR, Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹180</span><span class="metro-card-mrp">₹300</span><span class="metro-discount-pill">40% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('creatinine')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Serum Creatinine', 180)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               WOMEN'S HEALTH CARDS
+          ========================= -->
+
+          <!-- 29. Beta HCG -->
+          <div class="metro-test-card" data-category="women all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Beta HCG (Total Quantitative Pregnancy Test), Serum</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">1 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹650</span><span class="metro-card-mrp">₹1,100</span><span class="metro-discount-pill">41% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('betahcg')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Beta HCG Test', 650)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================
+               FULL BODY PACKAGES CARDS
+          ========================= -->
+
+          <!-- 30. Super TruHealth Package -->
+          <div class="metro-test-card" data-category="packages all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Super TruHealth Full Body Health Package</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">105 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 48 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹2,499</span><span class="metro-card-mrp">₹5,500</span><span class="metro-discount-pill">55% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('super')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Super TruHealth Package', 2499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 31. Senior Citizen Package -->
+          <div class="metro-test-card" data-category="packages all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Senior Citizen Comprehensive Health Package</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">78 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 48 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹2,999</span><span class="metro-card-mrp">₹6,000</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('senior')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Senior Health Package', 2999)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 32. Basic Health Care Package -->
+          <div class="metro-test-card" data-category="packages all">
+            <div class="metro-test-card-header">
+              <h4 class="metro-test-card-title">Basic Health Care Preventive Annual Package</h4>
+            </div>
+            <div class="metro-test-card-body">
+              <div class="metro-meta-columns">
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="fas fa-vial"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">45 Test</span>
+                    <span class="metro-meta-bottom">Includes</span>
+                  </div>
+                </div>
+                <div class="metro-meta-box">
+                  <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
+                  <div class="metro-meta-texts">
+                    <span class="metro-meta-top">Reports within</span>
+                    <span class="metro-meta-bottom">After 24 Hrs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="metro-price-line">
+                <span class="metro-card-price">₹1,499</span><span class="metro-card-mrp">₹2,999</span><span class="metro-discount-pill">50% OFF</span>
+              </div>
+              <div class="metro-actions-line">
+                <button class="metro-btn-details-outline" onclick="openDetailsModal('basic')">View Details</button>
+                <button class="metro-btn-add-cart-solid" onclick="toggleCartItem(this, 'Basic Health Care Package', 1499)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.metro-cards-grid -->
+
+        <!-- No Results Fallback -->
+        <div id="noResultsNotice" style="display: none; text-align: center; padding: 50px 20px;">
+          <i class="fas fa-search" style="font-size: 40px; color: #9ca3af; margin-bottom: 14px;"></i>
+          <h4 style="font-size: 18px; font-weight: 700; color: #111827;">No matching tests found</h4>
+          <p style="color: #6b7280; font-size: 14px;">Try searching with another keyword or pick a different test category.</p>
+        </div>
+
+      </div><!-- /.container -->
+    </section>
+
+    <!-- ========================
+       Floating "Need Help?" Button (Visible in Screenshot)
+    =========================== -->
+    <a href="https://wa.me/918884933339?text=Hi%20DR%20CAREX%20Diagnostics%2C%20I%20need%20help%20choosing%20the%20right%20blood%20test." target="_blank" class="metro-need-help-btn">
+      <i class="fas fa-headset"></i> Need Help? <i class="fas fa-chevron-up" style="font-size: 10px;"></i>
+    </a>
+
+    <!-- ========================
+       Floating Cart Sticky Bar
+    =========================== -->
+    <div class="metro-floating-cart-bar" id="metroFloatingCart">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <div class="metro-cart-count-pill" id="cartCountBadge">0</div>
+        <div>
+          <span style="font-size: 11px; color: #9ca3af; display: block;">Selected Tests</span>
+          <span style="font-size: 15px; font-weight: 800;" id="cartTotalVal">₹0</span>
+        </div>
+      </div>
+      <a href="javascript:void(0)" onclick="checkoutCartWhatsApp()" style="background: var(--carex-logo-blue); color: #ffffff !important; border-radius: 40px; padding: 9px 20px; font-weight: 700; font-size: 13px; text-decoration: none; display: flex; align-items: center; gap: 6px;">
+        <i class="fab fa-whatsapp"></i> Book Selected Tests
+      </a>
+    </div>
+
+    <!-- ========================
+       Test Details Pop-up Modal
+    =========================== -->
+    <div class="metro-popup-modal" id="detailsModal" onclick="closeModalBackdrop(event)">
+      <div class="metro-popup-box">
+        <div class="metro-popup-header">
+          <div>
+            <h3 class="metro-popup-title" id="modalTestTitle">Test Name</h3>
+            <span id="modalCategoryTag" style="font-size: 12px; color: #bfdbfe; font-weight: 600;"></span>
+          </div>
+          <button class="metro-popup-close" onclick="closeDetailsModal()">&times;</button>
+        </div>
+        <div class="metro-popup-body">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap;">
+            <span style="background: #f3f4f6; color: #374151; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 6px;" id="modalSpecimen"></span>
+            <span style="background: #f3f4f6; color: #374151; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 6px;" id="modalReports"></span>
+          </div>
+          <p id="modalDescription" style="font-size: 14px; color: #4b5563; line-height: 1.5; margin-bottom: 16px;"></p>
+          <h5 style="font-size: 14px; font-weight: 700; color: #111827; margin-bottom: 8px;">Parameters Included:</h5>
+          <div class="metro-popup-params-list" id="modalParamsContainer"></div>
+          <div style="border-top: 1px solid #e5e7eb; padding-top: 18px; margin-top: 20px; display: flex; align-items: center; justify-content: space-between;">
+            <div>
+              <span style="font-size: 12px; color: #6b7280; display: block;">Price</span>
+              <span id="modalPriceVal" style="font-size: 22px; font-weight: 800; color: #111827;"></span>
+            </div>
+            <a id="modalWhatsAppBookBtn" href="#" target="_blank" style="background: var(--carex-logo-blue); color: #ffffff !important; padding: 10px 22px; border-radius: 8px; font-weight: 700; font-size: 13.5px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+              <i class="fab fa-whatsapp"></i> Book on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================
+       JavaScript for Instant Category Filtering & Interactive Cart
+    =========================== -->
+    <script>
+      var activeCategory = 'all';
+      var activeSearch = '';
+      var cartList = [];
+
+      // Test details database
+      var testDetailsDB = {
+        hba1c: {
+          title: "HbA1c- Glycated Haemoglobin, EDTA Blood",
+          category: "Diabetes Care",
+          specimen: "EDTA Whole Blood",
+          reports: "Reports in 4 Hours",
+          price: "₹640",
+          desc: "Gold standard diagnostic test that measures your average blood sugar levels over the past 3 months. Essential for detecting pre-diabetes, diagnosing type 2 diabetes, and evaluating long-term diabetic therapy.",
+          params: ["HbA1c (Glycated Hemoglobin %)", "Estimated Average Glucose (eAG mg/dL)"]
+        },
+        fasting_glucose: {
+          title: "Glucose Fasting, Fluoride Plasma",
+          category: "Diabetes Care",
+          specimen: "Fluoride Plasma",
+          reports: "Reports in 4 Hours",
+          price: "₹90",
+          desc: "Measures baseline glucose levels in the bloodstream after an overnight fast (8 to 10 hours). Used as a primary screen for diabetes mellitus.",
+          params: ["Fasting Blood Glucose (mg/dL)"]
+        },
+        pp_glucose: {
+          title: "Glucose Post Prandial, Fluoride Plasma",
+          category: "Diabetes Care",
+          specimen: "Fluoride Plasma",
+          reports: "Reports in 4 Hours",
+          price: "₹90",
+          desc: "Measures blood glucose concentration exactly 2 hours after a meal to evaluate the body's insulin response to food.",
+          params: ["Post Prandial Glucose (mg/dL)"]
+        },
+        random_glucose: {
+          title: "Glucose Random, Fluoride Plasma",
+          category: "Diabetes Care",
+          specimen: "Fluoride Plasma",
+          reports: "Reports in 4 Hours",
+          price: "₹100",
+          desc: "Checks blood glucose level at any given time without regard to meals. Useful for detecting acute symptoms of high or low blood sugar.",
+          params: ["Random Blood Glucose (mg/dL)"]
+        },
+        c_peptide: {
+          title: "C-Peptide - Fasting, Serum",
+          category: "Diabetes Care",
+          specimen: "Serum",
+          reports: "Reports in 6 Hours",
+          price: "₹850",
+          desc: "Evaluates the pancreatic beta cell production of natural endogenous insulin. Differentiates between Type 1 and Type 2 diabetes.",
+          params: ["C-Peptide Fasting Concentration (ng/mL)"]
+        },
+        insulin_ab: {
+          title: "Insulin Antibody, Serum",
+          category: "Diabetes Care",
+          specimen: "Serum",
+          reports: "Next Day 05:00 Pm",
+          price: "₹1,200",
+          desc: "Detects antibodies against human or animal insulin. Crucial for evaluating insulin resistance, hypoglycemia, and autoimmune diabetes.",
+          params: ["Insulin Autoantibodies (IAA Titre)"]
+        },
+        mody: {
+          title: "MODY (Maturity-Onset Diabetes of the Young) Gene Panel",
+          category: "Genetic Diabetes",
+          specimen: "EDTA Blood",
+          reports: "20th Day : 6:00pm",
+          price: "₹7,500",
+          desc: "Next-Generation Sequencing (NGS) panel of 20 genes (GCK, HNF1A, HNF4A, etc.) to confirm monogenic familial diabetes.",
+          params: ["GCK Mutation Analysis", "HNF1A Mutation Analysis", "HNF4A Mutation Analysis", "PDX1 Gene Variant", "16 Additional MODY Target Loci"]
+        },
+        diabgold: {
+          title: "Diabetes Gold Care Comprehensive Package",
+          category: "Diabetes Care",
+          specimen: "Blood & Urine",
+          reports: "Reports in 24 Hours",
+          price: "₹1,999",
+          desc: "Complete multi-organ evaluation for diabetic patients: HbA1c, Fasting & PP Sugar, Lipid Profile, Kidney Function, and Urine Microalbumin.",
+          params: ["HbA1c + eAG", "Fasting Glucose & PPBS", "Complete Lipid Profile (8 Params)", "Serum Creatinine & BUN", "Urine Microalbumin/Creatinine Ratio"]
+        },
+        lipid: {
+          title: "Lipid Profile (Cholesterol, HDL, LDL), Serum",
+          category: "Hypertension / Heart",
+          specimen: "Serum",
+          reports: "Reports in 6 Hours",
+          price: "₹499",
+          desc: "Comprehensive cholesterol panel to evaluate cardiovascular risk, atherosclerosis, and hypertension.",
+          params: ["Total Cholesterol", "HDL (Good) Cholesterol", "LDL (Bad) Cholesterol", "VLDL Cholesterol", "Triglycerides", "TC/HDL Ratio", "LDL/HDL Ratio"]
+        },
+        hscrp: {
+          title: "hs-CRP (High Sensitivity Cardiac CRP), Serum",
+          category: "Hypertension / Heart",
+          specimen: "Serum",
+          reports: "Reports in 6 Hours",
+          price: "₹550",
+          desc: "Measures very low concentrations of CRP to assess arterial inflammation and cardiac event risk.",
+          params: ["High Sensitivity C-Reactive Protein (mg/L)"]
+        },
+        electrolytes: {
+          title: "Serum Electrolytes (Sodium, Potassium, Chloride)",
+          category: "Hypertension / Kidney",
+          specimen: "Serum",
+          reports: "Reports in 4 Hours",
+          price: "₹399",
+          desc: "Checks essential ionic minerals that maintain blood pressure, cardiac rhythm, and cellular hydration.",
+          params: ["Sodium (Na+)", "Potassium (K+)", "Chloride (Cl-)"]
+        },
+        ddimer: {
+          title: "D-Dimer Quantitative, Citrated Plasma",
+          category: "Hypertension / Coagulation",
+          specimen: "Citrated Plasma",
+          reports: "Reports in 6 Hours",
+          price: "₹999",
+          desc: "Measures fibrin clot degradation fragments to evaluate deep vein thrombosis and pulmonary embolism.",
+          params: ["D-Dimer Concentration (ng/mL FEU)"]
+        },
+        cbc: {
+          title: "Complete Blood Count (CBC) with ESR, EDTA Blood",
+          category: "Anemia & Infection",
+          specimen: "EDTA Blood",
+          reports: "Reports in 4 Hours",
+          price: "₹299",
+          desc: "Analyzes 26 hematology parameters including Hemoglobin, RBC, WBC Differential, Platelets, and ESR for anemia, infection, and leukemia screen.",
+          params: ["Hemoglobin", "Total WBC Count", "RBC Count", "Platelet Count", "PCV", "MCV", "MCH", "MCHC", "RDW", "Neutrophils", "Lymphocytes", "Eosinophils", "Monocytes", "Basophils", "ESR"]
+        },
+        iron: {
+          title: "Iron Deficiency Profile (Iron, TIBC, %Sat), Serum",
+          category: "Anemia & Nutrition",
+          specimen: "Serum",
+          reports: "Reports in 12 Hours",
+          price: "₹699",
+          desc: "Accurate assessment of circulating iron and transferrin saturation to diagnose iron-deficiency anemia.",
+          params: ["Serum Iron", "Total Iron Binding Capacity (TIBC)", "UIBC", "Transferrin Saturation (%)"]
+        },
+        ferritin: {
+          title: "Serum Ferritin (Iron Storage Level), Serum",
+          category: "Anemia & Hair Loss",
+          specimen: "Serum",
+          reports: "Reports in 12 Hours",
+          price: "₹599",
+          desc: "Measures deep cellular iron stores. First indicator to drop in latent iron deficiency and diffuse hair thinning.",
+          params: ["Serum Ferritin (ng/mL)"]
+        },
+        homair: {
+          title: "Fasting Insulin with HOMA-IR (Resistance), Serum",
+          category: "Obesity & Metabolism",
+          specimen: "Serum",
+          reports: "Reports in 12 Hours",
+          price: "₹650",
+          desc: "Calculates insulin resistance index to uncover hidden metabolic syndrome and prediabetes in overweight individuals.",
+          params: ["Fasting Serum Insulin", "HOMA-IR Score"]
+        },
+        obesity_prof: {
+          title: "Obesity & Metabolic Risk Comprehensive Profile",
+          category: "Obesity Profile",
+          specimen: "Blood & Serum",
+          reports: "Reports in 24 Hours",
+          price: "₹1,499",
+          desc: "Evaluates metabolic risk factors: Lipid Profile, HbA1c, Fasting Insulin, Liver Enzymes, and Thyroid Function.",
+          params: ["Lipid Profile (8 Params)", "HbA1c & Fasting Glucose", "Thyroid (TSH)", "Liver Enzymes (SGOT/SGPT)", "Serum Uric Acid"]
+        },
+        ige: {
+          title: "Total IgE (Allergy Screening Quantitative), Serum",
+          category: "Allergy",
+          specimen: "Serum",
+          reports: "Reports in 12 Hours",
+          price: "₹650",
+          desc: "Measures total immunoglobulin E antibodies to screen for atopic eczema, allergic asthma, and parasitic infections.",
+          params: ["Total Immunoglobulin E (IU/mL)"]
+        },
+        aec: {
+          title: "Absolute Eosinophil Count (AEC), EDTA Blood",
+          category: "Allergy",
+          specimen: "EDTA Blood",
+          reports: "Reports in 4 Hours",
+          price: "₹150",
+          desc: "Determines absolute number of circulating eosinophil white blood cells active in allergic responses.",
+          params: ["Absolute Eosinophil Count (/cumm)"]
+        },
+        dengue: {
+          title: "Dengue NS1 Antigen & IgM/IgG Antibodies, Serum",
+          category: "Fever",
+          specimen: "Serum",
+          reports: "Reports in 4 Hours",
+          price: "₹799",
+          desc: "Comprehensive dengue fever screening combining NS1 antigen for acute day 1-5 detection with IgM and IgG antibodies.",
+          params: ["Dengue NS1 Antigen", "Dengue IgM Antibody", "Dengue IgG Antibody"]
+        },
+        widal: {
+          title: "Widal Test (Typhoid Fever Serology), Serum",
+          category: "Fever",
+          specimen: "Serum",
+          reports: "Reports in 4 Hours",
+          price: "₹250",
+          desc: "Standard serological agglutination test for enteric typhoid fever caused by Salmonella typhi.",
+          params: ["S. typhi 'O' Titre", "S. typhi 'H' Titre", "S. paratyphi 'AH' Titre", "S. paratyphi 'BH' Titre"]
+        },
+        vitd: {
+          title: "Vitamin D3 (25-Hydroxy Cholecalciferol), Serum",
+          category: "Vitamins",
+          specimen: "Serum",
+          reports: "Reports in 12 Hours",
+          price: "₹799",
+          desc: "Quantifies 25-OH Vitamin D for bone strength, calcium absorption, and immune defenses.",
+          params: ["25-OH Vitamin D Total (ng/mL)"]
+        },
+        vitb12: {
+          title: "Vitamin B12 (Active Cyanocobalamin), Serum",
+          category: "Vitamins",
+          specimen: "Serum",
+          reports: "Reports in 12 Hours",
+          price: "₹499",
+          desc: "Checks active cobalamin essential for central nervous system myelin integrity and red blood cell production.",
+          params: ["Serum Vitamin B12 (pg/mL)"]
+        },
+        thyroid: {
+          title: "Thyroid Profile Total (T3, T4, TSH), Serum",
+          category: "Thyroid",
+          specimen: "Serum",
+          reports: "Reports in 6 Hours",
+          price: "₹399",
+          desc: "Evaluates thyroid gland metabolic activity. Essential for weight changes, fatigue, and hair fall.",
+          params: ["Total T3", "Total T4", "TSH Ultrasensitive"]
+        },
+        tsh: {
+          title: "TSH (Thyroid Stimulating Hormone Ultra-Sensitive)",
+          category: "Thyroid",
+          specimen: "Serum",
+          reports: "Reports in 4 Hours",
+          price: "₹249",
+          desc: "Single ultra-sensitive assay for pituitary thyroid regulation and thyroid medication monitoring.",
+          params: ["TSH Ultrasensitive (µIU/mL)"]
+        },
+        lft: {
+          title: "Liver Function Test (LFT with Enzymes), Serum",
+          category: "Liver",
+          specimen: "Serum",
+          reports: "Reports in 6 Hours",
+          price: "₹499",
+          desc: "Comprehensive liver panel evaluating Bilirubin, SGOT, SGPT, Alkaline Phosphatase, and Proteins.",
+          params: ["Bilirubin Total/Direct/Indirect", "SGOT", "SGPT", "Alkaline Phosphatase", "Total Protein", "Albumin/Globulin Ratio"]
+        },
+        kft: {
+          title: "Kidney Function Test (KFT with Electrolytes), Serum",
+          category: "Kidney",
+          specimen: "Serum",
+          reports: "Reports in 6 Hours",
+          price: "₹499",
+          desc: "Screens renal filtration and electrolyte regulation: Creatinine, BUN, Uric Acid, Calcium, and Electrolytes.",
+          params: ["Serum Creatinine", "Blood Urea Nitrogen", "Serum Uric Acid", "Serum Calcium", "Electrolytes (Na/K/Cl)"]
+        },
+        creatinine: {
+          title: "Serum Creatinine with eGFR, Serum",
+          category: "Kidney",
+          specimen: "Serum",
+          reports: "Reports in 4 Hours",
+          price: "₹180",
+          desc: "Primary single marker of kidney function and glomerular filtration.",
+          params: ["Serum Creatinine (mg/dL)", "Estimated GFR"]
+        },
+        betahcg: {
+          title: "Beta HCG (Total Quantitative Pregnancy Test), Serum",
+          category: "Women's Health",
+          specimen: "Serum",
+          reports: "Reports in 4 Hours",
+          price: "₹650",
+          desc: "Sensitive blood test for pregnancy confirmation, gestational tracking, and ectopic pregnancy evaluation.",
+          params: ["Beta HCG Total Quantitative (mIU/mL)"]
+        },
+        super: {
+          title: "Super TruHealth Full Body Health Package",
+          category: "Full Body Package",
+          specimen: "Blood & Urine",
+          reports: "Reports in 48 Hours",
+          price: "₹2,499",
+          desc: "Complete 105-parameter health checkup: CBC, LFT, KFT, Lipid Profile, Thyroid, Vitamin D3, B12, Blood Sugar, and Urine Analysis.",
+          params: ["Complete Blood Count (26 Params)", "Liver Function (11 Params)", "Kidney Function (10 Params)", "Lipid Profile (8 Params)", "Thyroid Profile (3 Params)", "Vitamin D3 & B12", "HbA1c & Fasting Glucose", "Urine Routine (18 Params)"]
+        },
+        senior: {
+          title: "Senior Citizen Comprehensive Health Package",
+          category: "Full Body Package",
+          specimen: "Blood & Urine",
+          reports: "Reports in 48 Hours",
+          price: "₹2,999",
+          desc: "Customized for adults above 50 years to evaluate heart, kidney, liver, bone minerals, arthritis, and diabetes.",
+          params: ["CBC with ESR", "Lipid Profile Complete", "Liver & Kidney Panels", "HbA1c & Glucose", "Thyroid TSH", "Serum Uric Acid (Gout)", "Calcium & Phosphorus", "Urine Routine"]
+        },
+        basic: {
+          title: "Basic Health Care Preventive Annual Package",
+          category: "Full Body Package",
+          specimen: "Blood & Urine",
+          reports: "Reports in 24 Hours",
+          price: "₹1,499",
+          desc: "45 essential parameters covering hematology, fasting blood sugar, creatinine, liver enzymes, and urine analysis.",
+          params: ["Complete Blood Count", "Fasting Blood Sugar", "Serum Creatinine", "SGOT / SGPT", "Total Cholesterol", "Urine Routine Examination"]
+        }
+      };
+
+      // Category Selection Function (MATCHES USER'S EXACT INSTRUCTION)
+      function selectCategory(cat, titleText, cardElement) {
+        activeCategory = cat;
+
+        // 1. Update active card styling in carousel
+        document.querySelectorAll('#metroCatCarousel .metro-cat-card').forEach(function(card) {
+          card.classList.remove('active');
+        });
+        if (cardElement) {
+          cardElement.classList.add('active');
+        }
+
+        // 2. Update the heading (e.g. 'Showing all tests' -> 'Showing Diabetes tests' as in Image 2!)
+        var titleEl = document.getElementById('showingCategoryTitle');
+        if (titleEl) {
+          if (cat === 'all') {
+            titleEl.innerText = 'Showing all tests';
+          } else {
+            titleEl.innerText = 'Showing ' + titleText;
+          }
+        }
+        var countBadge = document.getElementById('categoryCountBadge');
+        if (countBadge) {
+          setTimeout(function() {
+            var visible = document.querySelectorAll('#metroCardsContainer .metro-test-card[style*="display: flex"]').length;
+            if (cat === 'all') visible = document.querySelectorAll('#metroCardsContainer .metro-test-card').length;
+            countBadge.innerText = visible + ' Tests Available';
+          }, 50);
+        }
+
+        // 3. Filter cards grid
+        filterGridCards();
+      }
+
+      // Search Filter
+      function handleSearchFilter(query) {
+        activeSearch = query.trim().toLowerCase();
+        filterGridCards();
+      }
+
+      // Master Filter Engine
+      function filterGridCards() {
+        var cards = document.querySelectorAll('#metroCardsContainer .metro-test-card');
+        var visibleCount = 0;
+
+        cards.forEach(function(card) {
+          var cardCats = card.getAttribute('data-category') || '';
+          var cardTitle = (card.querySelector('.metro-test-card-title') ? card.querySelector('.metro-test-card-title').innerText : '').toLowerCase();
+
+          // Category match
+          var catMatch = (activeCategory === 'all') || (cardCats.indexOf(activeCategory) !== -1);
+
+          // Search match
+          var searchMatch = !activeSearch || (cardTitle.indexOf(activeSearch) !== -1);
+
+          if (catMatch && searchMatch) {
+            card.style.display = 'flex';
+            visibleCount++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        // Toggle No Results Notice
+        var noRes = document.getElementById('noResultsNotice');
+        if (noRes) {
+          noRes.style.display = (visibleCount === 0) ? 'block' : 'none';
+        }
+      }
+
+      // Scroll Category Carousel horizontally with < and > arrows
+      function scrollCatCarousel(amount) {
+        var el = document.getElementById('metroCatCarousel');
+        if (el) {
+          el.scrollBy({ left: amount, behavior: 'smooth' });
+        }
+      }
+
+      // Interactive Add to Cart
+      function toggleCartItem(btn, name, price) {
+        var existingIdx = cartList.findIndex(function(item) { return item.name === name; });
+        if (existingIdx !== -1) {
+          cartList.splice(existingIdx, 1);
+          btn.classList.remove('in-cart');
+          btn.innerText = 'Add to Cart';
+        } else {
+          cartList.push({ name: name, price: price });
+          btn.classList.add('in-cart');
+          btn.innerHTML = '<i class="fas fa-check"></i> Added';
+        }
+        updateCartBar();
+      }
+
+      function updateCartBar() {
+        var bar = document.getElementById('metroFloatingCart');
+        var badge = document.getElementById('cartCountBadge');
+        var totalEl = document.getElementById('cartTotalVal');
+
+        if (cartList.length > 0) {
+          var total = cartList.reduce(function(sum, item) { return sum + item.price; }, 0);
+          badge.innerText = cartList.length;
+          totalEl.innerText = '₹' + total.toLocaleString();
+          bar.classList.add('visible');
+        } else {
+          bar.classList.remove('visible');
+        }
+      }
+
+      function checkoutCartWhatsApp() {
+        if (cartList.length === 0) return;
+        var msg = "Hello DR CAREX Diagnostics,%0A%0AI would like to book the following tests:%0A";
+        var total = 0;
+        cartList.forEach(function(item, idx) {
+          msg += (idx + 1) + ". " + encodeURIComponent(item.name) + " - ₹" + item.price + "%0A";
+          total += item.price;
+        });
+        msg += "%0ATotal Amount: ₹" + total + "%0APlease confirm sample collection timing.";
+        window.open("https://wa.me/918884933339?text=" + msg, "_blank");
+      }
+
+      // Modal Details
+      function openDetailsModal(key) {
+        var data = testDetailsDB[key];
+        if (!data) return;
+
+        document.getElementById('modalTestTitle').innerText = data.title;
+        document.getElementById('modalCategoryTag').innerText = data.category;
+        document.getElementById('modalSpecimen').innerText = "Specimen: " + data.specimen;
+        document.getElementById('modalReports').innerText = "TAT: " + data.reports;
+        document.getElementById('modalDescription').innerText = data.desc;
+        document.getElementById('modalPriceVal').innerText = data.price;
+
+        var paramsHtml = '';
+        data.params.forEach(function(param) {
+          paramsHtml += '<div class="metro-popup-param-item"><i class="fas fa-check-circle"></i> ' + param + '</div>';
+        });
+        document.getElementById('modalParamsContainer').innerHTML = paramsHtml;
+
+        var waText = "Hi%2C%20I%20want%20to%20book%20" + encodeURIComponent(data.title) + "%20(" + encodeURIComponent(data.price) + ").%20Please%20confirm.";
+        document.getElementById('modalWhatsAppBookBtn').href = "https://wa.me/918884933339?text=" + waText;
+
+        document.getElementById('detailsModal').classList.add('show');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDetailsModal() {
+        document.getElementById('detailsModal').classList.remove('show');
+        document.body.style.overflow = '';
+      }
+
+      function closeModalBackdrop(e) {
+        if (e.target.id === 'detailsModal') {
+          closeDetailsModal();
+        }
+      }
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeDetailsModal();
+      });
+    </script>
+
+
+<!-- ========================
      Banner Layout 3
     =========================== -->
     <section class="banner-layout3 py-0">
@@ -1966,128 +4329,150 @@
 <!-- ========================
       Footer
     ========================== -->
-    <footer class="footer">
+    <!-- ========================
+      Footer (Metropolis & DR CAREX Enhanced Navigation)
+    ========================== -->
+    <footer class="footer footer-metropolis" id="footerSection">
       <div class="footer-primary">
         <div class="container">
           <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-3">
+            
+            <!-- Column 1: Brand Info & Accreditations -->
+            <div class="col-sm-12 col-md-6 col-lg-3 mb-30">
               <div class="footer-widget-contact">
-                <h6 class="footer-widget-title">DR CAREX DIAGNOSTICS</h6>
-                <p>A premier healthcare facility offering comprehensive diagnostic laboratory services, general OPD consultation, ultrasound scanning, and home sample collection in Chikkabanavara, Bengaluru.</p>
-                <ul class="contact-list list-unstyled">
-                  <li>
-                    <a href="mailto:drcarexdiagnostics@gmail.com">
-                      <i class="contact-icon icon-email"></i> <span>drcarexdiagnostics@gmail.com</span>
+                <div class="footer-brand mb-15">
+                  <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" width="210" height="52" style="max-height: 48px; width: auto;">
+                </div>
+                <p class="footer-desc" style="font-size: 13.5px; line-height: 1.6; color: #94a3b8; margin-bottom: 16px;">
+                  DR CAREX DIAGNOSTICS &amp; POLYCLINIC is Bengaluru's trusted center for precision pathology, advanced ultrasound, clinical consultations, and 60-minute express home sample collection.
+                </p>
+                <div class="footer-accreditation-badge mb-15" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.25); padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #38bdf8;">
+                  <i class="fas fa-certificate"></i>
+                  <span>NABH &amp; NABL Compliant Diagnostics</span>
+                </div>
+                <ul class="contact-list list-unstyled mb-0" style="font-size: 13.5px;">
+                  <li style="margin-bottom: 8px;">
+                    <a href="tel:918884933339" style="color: #ffffff; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;">
+                      <i class="fas fa-phone-alt" style="color: #38bdf8;"></i> +91 88849 33339
                     </a>
                   </li>
-                  <li>
-                    <a href="tel:918884933339">
-                      <i class="contact-icon icon-phone"></i> <span>+91 88849 33339</span>
+                  <li style="margin-bottom: 8px;">
+                    <a href="mailto:drcarexdiagnostics@gmail.com" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 8px;">
+                      <i class="fas fa-envelope" style="color: #38bdf8;"></i> drcarexdiagnostics@gmail.com
                     </a>
+                  </li>
+                  <li style="color: #cbd5e1; display: flex; align-items: flex-start; gap: 8px;">
+                    <i class="fas fa-map-marker-alt" style="color: #38bdf8; margin-top: 4px;"></i> 
+                    <span>Opp. Janapriya Apartments, Chikkabanavara, Bengaluru - 560090</span>
                   </li>
                 </ul>
-                <p>Chikkabanavara, Bengaluru, Karnataka, India</p>
-                <a href="https://maps.google.com/maps?q=DR+CAREX+DIAGNOSTICS+AND+POLYCLINIC,+Chikkabanavara,+Bengaluru" target="_blank" class="btn btn-white btn-link mr-30">
-                  <i class="fas fa-map-marker-alt"></i> <span>Get Directions</span>
-                </a>
               </div>
-            </div><!-- /.col-xl-3 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+            </div><!-- /.col-lg-3 -->
+
+            <!-- Column 2: About Us -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
-                <h6 class="footer-widget-title">Quick Links</h6>
+                <h6 class="footer-widget-title">About Us</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about-us.html">About Us</a></li>
-                    <li><a href="team.html">Our Doctors</a></li>
-                    <li><a href="why-us.html">Why Choose Us</a></li>
-                    <li><a href="testimonials.html">Patient Reviews</a></li>
-                    <li><a href="contact-us.html">Contact Clinic</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="about-us.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> About DR CAREX</a></li>
+                    <li><a href="why-us.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Why Choose Us</a></li>
+                    <li><a href="testimonials.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Patient Reviews</a></li>
+                    <li><a href="tests-accreditation.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Accreditations</a></li>
+                    <li><a href="faqs.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Help &amp; FAQs</a></li>
+                    <li><a href="careers.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Careers</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+
+            <!-- Column 3: Diagnostic Services -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
                 <h6 class="footer-widget-title">Our Services</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="tests-single-test.html">Diagnostic Laboratory</a></li>
-                    <li><a href="team.html">General OPD Consultation</a></li>
-                    <li><a href="tests-services.html">Ultrasound &amp; Scanning</a></li>
-                    <li><a href="tests-book-visit.html">Home Sample Collection</a></li>
-                    <li><a href="tests-services.html">Routine Blood Tests</a></li>
-                    <li><a href="tests-services.html">Preventive Screenings</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="tests-services.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> All Services</a></li>
+                    <li><a href="diagnostic-laboratory.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Diagnostic Lab</a></li>
+                    <li><a href="general-opd.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> General OPD</a></li>
+                    <li><a href="ultrasound-scanning.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Ultrasound &amp; Scan</a></li>
+                    <li><a href="ecg-cardiovascular.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> ECG &amp; Cardiology</a></li>
+                    <li><a href="home-sample-collection.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Home Sample Visit</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+
+            <!-- Column 4: Doctors & Clinical Team -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
-                <h6 class="footer-widget-title">Health Packages</h6>
+                <h6 class="footer-widget-title">Our Doctors</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="tests-billing.html">Super Man/Woman Care</a></li>
-                    <li><a href="tests-billing.html">Basic Health Care</a></li>
-                    <li><a href="tests-billing.html">Senior Health Care</a></li>
-                    <li><a href="tests-billing.html">Diabetes Gold Package</a></li>
-                    <li><a href="tests-billing.html">Diabetes Platinum Package</a></li>
-                    <li><a href="tests-billing.html">Marriage Match Care</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Doctor Profiles</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Senior Pathologist</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Consultant Radiologist</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> General Physician</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> OPD Consultation</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Second Opinion</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-3">
-              <div class="footer-widget-time">
-                <h6 class="footer-widget-title">Working Hours</h6>
-                <ul class="time-list list-unstyled">
-                  <li>
-                    <span class="day">Mon – Sat</span><span class="time">07:00 AM - 09:00 PM</span>
-                  </li>
-                  <li>
-                    <span class="day">Sunday</span><span class="time">07:00 AM - 09:00 PM</span>
-                  </li>
-                  <li>
-                    <span class="day">Home Collection</span><span class="time">Daily Available</span>
-                  </li>
-                </ul>
-                <div class="d-flex align-items-center">
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-primary btn-block">
-                    <span>Book Appointment</span> <i class="icon-arrow-right"></i>
+
+            <!-- Column 5: Tests, Packages & Blog -->
+            <div class="col-sm-6 col-md-6 col-lg-3 mb-30">
+              <div class="footer-widget-nav">
+                <h6 class="footer-widget-title">Tests, Packages &amp; Blog</h6>
+                <nav>
+                  <ul class="list-unstyled mb-15">
+                    <li><a href="blood-tests.html"><i class="fas fa-flask" style="color: #38bdf8;"></i> <strong>Blood Tests Directory</strong></a></li>
+                    <li><a href="health-packages.html"><i class="fas fa-user-check" style="color: #38bdf8;"></i> <strong>Full Body Health Packages</strong></a></li>
+                    <li><a href="tests-prepare-test.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Test Preparation Guide</a></li>
+                    <li><a href="blog.html"><i class="fas fa-newspaper" style="color: #38bdf8;"></i> <strong>Health Articles &amp; Blog</strong></a></li>
+                    <li><a href="contact-us.html"><i class="fas fa-map-pin" style="color: #38bdf8;"></i> <strong>Contact Clinic</strong></a></li>
+                  </ul>
+                </nav>
+                <div class="footer-cta-box" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 12px; margin-top: 10px;">
+                  <div style="font-size: 12px; color: #94a3b8; margin-bottom: 6px;">Need Instant Test Booking?</div>
+                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-sm btn-block" style="background: #25d366; color: #ffffff; font-weight: 600; border-radius: 6px; padding: 7px 12px; font-size: 13px;">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Booking
                   </a>
                 </div>
-              </div><!-- /.footer-widget-time -->
+              </div>
             </div><!-- /.col-lg-3 -->
+
           </div><!-- /.row -->
         </div><!-- /.container -->
       </div><!-- /.footer-primary -->
+
       <div class="footer-secondary">
         <div class="container">
           <div class="row align-items-center">
             <div class="col-12 d-flex flex-wrap align-items-center justify-content-between">
-              <ul class="social-icons list-unstyled mb-0 mr-50">
-                <li><a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
-                <li><a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                <li><a href="#" title="Instagram"><i class="fab fa-instagram"></i></a></li>
-              </ul><!-- /.social-icons -->
-              <div>
-                <nav>
-                  <ul class="list-unstyled footer-copyright-links d-flex flex-wrap mb-0">
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms of Use</a></li>
-                    <li><a href="#">Accreditation</a></li>
-                    <li><a href="contact-us.html">Contact Us</a></li>
-                  </ul>
-                </nav>
-                <div class="mt-1">
-                  <span>&copy; 2024 - 2026 DR CAREX DIAGNOSTICS &amp; POLYCLINIC. All Rights Reserved.</span>
-                </div>
+              <div class="footer-copyright-text" style="color: #94a3b8;">
+                <span>&copy; 2024 - 2026 DR CAREX DIAGNOSTICS &amp; POLYCLINIC. All Rights Reserved.</span>
               </div>
-            </div><!-- /.col-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container -->
+              <ul class="social-icons list-unstyled mb-0 d-flex align-items-center" style="gap: 12px;">
+                <li><a href="https://wa.me/918884933339" target="_blank" title="WhatsApp" style="color: #25d366;"><i class="fab fa-whatsapp"></i></a></li>
+                <li><a href="#" title="Facebook" style="color: #ffffff;"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#" title="Instagram" style="color: #ffffff;"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="contact-us.html" title="Location" style="color: #38bdf8;"><i class="fas fa-map-marker-alt"></i></a></li>
+              </ul>
+              <div>
+                <ul class="list-unstyled footer-copyright-links d-flex flex-wrap mb-0" style="gap: 16px; font-size: 13px;">
+                  <li><a href="about-us.html" style="color: #94a3b8;">About</a></li>
+                  <li><a href="tests-services.html" style="color: #94a3b8;">Services</a></li>
+                  <li><a href="team.html" style="color: #94a3b8;">Doctors</a></li>
+                  <li><a href="blog.html" style="color: #94a3b8;">Blog</a></li>
+                  <li><a href="contact-us.html" style="color: #94a3b8;">Contact</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
       </div><!-- /.footer-secondary -->
-    </footer><!-- /.Footer -->
+    </footer><!-- /.Footer --><!-- /.Footer -->
     <button id="scrollTopBtn"><i class="fas fa-long-arrow-alt-up"></i></button>
 
     <svg class="svg-pathes" width="0" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1">
@@ -2161,6 +4546,7 @@
   <script src="assets/js/plugins.js"></script>
   <script src="assets/js/main.js"></script>
   
+  <script src="assets/js/metropolis-header.js?v=search-modal-v3"></script>
 </body>
 
 </html>

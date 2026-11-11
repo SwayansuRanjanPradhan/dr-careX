@@ -14,9 +14,11 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/libraries.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=logo-blue-2">
+  <link rel="stylesheet" href="assets/css/style.css?v=clean-nav-v8">
+  <link rel="stylesheet" href="assets/css/metropolis-header.css?v=clean-nav-v8">
   
 
   <style>
@@ -103,16 +105,16 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 6px #10b981;
+      background: #0077b6;
+      box-shadow: 0 0 6px #0077b6;
       margin-right: 6px;
       vertical-align: middle;
       animation: pulse-live 2s infinite;
     }
     @keyframes pulse-live {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(0, 119, 182, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0); }
     }
 
     .header-topbar-right {
@@ -774,9 +776,9 @@
       border: 1px solid rgba(37, 39, 117, 0.2) !important;
     }
     .carex-pkg-badge-senior {
-      background: rgba(16, 185, 129, 0.1) !important;
-      color: #047857 !important;
-      border: 1px solid rgba(16, 185, 129, 0.25) !important;
+      background: rgba(37, 39, 117, 0.08) !important;
+      color: #252775 !important;
+      border: 1px solid rgba(37, 39, 117, 0.2) !important;
     }
     .carex-pkg-badge-diabetes {
       background: rgba(217, 119, 6, 0.1) !important;
@@ -860,8 +862,8 @@
     .carex-pkg-tag {
       font-size: 11px !important;
       font-weight: 700 !important;
-      color: #047857 !important;
-      background: #d1fae5 !important;
+      color: #252775 !important;
+      background: #dbeafe !important;
       padding: 3px 9px !important;
       border-radius: 6px !important;
       display: inline-flex !important;
@@ -905,9 +907,9 @@
       width: 19px !important;
       height: 19px !important;
       border-radius: 50% !important;
-      background: #ecfdf5 !important;
-      color: #10b981 !important;
-      border: 1px solid #a7f3d0 !important;
+      background: #eef7ff !important;
+      color: #0077b6 !important;
+      border: 1px solid #bfdbfe !important;
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
@@ -1141,7 +1143,38 @@
         padding: 50px 0 42px !important;
       }
     }
-  </style>
+  
+  /* Popular Tests Table (Screenshot 2 Replica) */
+  .hv-test-table th {
+    background: #eef7ff !important;
+    color: #252775 !important;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 18px;
+    border: 1px solid #bfdbfe !important;
+  }
+  .hv-test-table td {
+    padding: 12px 18px;
+    font-size: 14px;
+    color: #334155;
+    border: 1px solid #e2e8f0 !important;
+    vertical-align: middle;
+  }
+  .hv-test-table tbody tr:hover {
+    background: #f8fafc;
+  }
+  .test-table-link {
+    color: #0077b6;
+    font-weight: 700;
+    text-decoration: underline;
+    font-size: 14px;
+    transition: color 0.2s ease;
+  }
+  .test-table-link:hover {
+    color: #161845;
+  }
+
+</style>
 </head>
 
 <body>
@@ -1153,448 +1186,1868 @@
     <!-- =========================
         Header
     =========================== -->
-    <header class="header header-layout1">
-      <div class="header-topbar">
-        <div class="container-fluid">
-          <div class="row align-items-center">
-            <div class="col-12">
-              <div class="topbar-content-wrap d-flex align-items-center justify-content-between">
-                <ul class="contact-list d-flex flex-wrap align-items-center list-unstyled mb-0">
-                  <li>
-                    <span class="topbar-live-dot"></span>
-                    <i class="icon-phone"></i><a href="tel:918884933339"><strong>Call Us:</strong> +91 88849 33339</a>
-                  </li>
-                  <li>
-                    <i class="icon-location"></i><a href="contact-us.html">Chikkabanavara, Bengaluru</a>
-                  </li>
-                  <li>
-                    <i class="icon-clock"></i><span>Open Daily: 7:00 am - 9:00 pm</span>
-                  </li>
-                </ul><!-- /.contact-list -->
-                <div class="header-topbar-right d-flex align-items-center">
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20chat%20with%20DR%20CAREX%20Diagnostics." target="_blank" class="header-topbar-whatsapp-btn" title="Chat on WhatsApp">
-                    <i class="fab fa-whatsapp"></i><span>WhatsApp Booking</span>
-                  </a>
-                  <ul class="social-icons list-unstyled mb-0 mr-20 d-flex align-items-center">
-                    <li><a href="https://wa.me/918884933339" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
-                    <li><a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                    <li><a href="#" title="Instagram"><i class="fab fa-instagram"></i></a></li>
-                  </ul><!-- /.social-icons -->
-                  <form class="header-topbar-search">
-                    <input type="text" class="form-control" placeholder="Search tests, packages...">
-                    <button class="header-topbar-search-btn" type="submit"><i class="fa fa-search"></i></button>
-                  </form>
+    <!-- =========================
+    Header (Metropolis-Style DR CAREX Diagnostic Header)
+=========================== -->
+<header class="header header-metropolis" id="mainHeader">
+  <!-- Top Announcement Bar -->
+  <div class="carex-metro-topbar" id="metroAnnouncementBar">
+    <div class="metro-container d-flex align-items-center justify-content-center position-relative">
+      <div class="metro-announcement-content">
+        <span class="announcement-highlight"><i class="fas fa-motorcycle mr-1" style="color: #252775;"></i> Home Collection in 60 Minutes*</span>
+        <span class="announcement-pipe">|</span>
+        <span class="announcement-highlight"><i class="fas fa-file-medical-alt mr-1" style="color: #252775;"></i> Reports in 6 Hours*</span>
+      </div>
+      <button type="button" class="metro-announcement-close" id="metroCloseAnnouncement" aria-label="Dismiss Announcement">&times;</button>
+    </div>
+  </div><!-- /.carex-metro-topbar -->
+
+  <!-- Main Navbar -->
+  <nav class="metro-navbar">
+    <div class="metro-container d-flex align-items-center justify-content-between">
+      
+      <!-- Left: Logo & Location Dropdown -->
+      <div class="metro-nav-left d-flex align-items-center">
+        <!-- Brand Logo -->
+        <a class="metro-brand" href="index.html" title="DR CAREX DIAGNOSTICS &amp; POLYCLINIC">
+          <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" class="metro-logo-img">
+        </a>
+
+        <!-- Location Pill & Center Info (Bengaluru, Chikkabanavara Main Center) -->
+        <div class="metro-location-wrapper position-relative">
+          <button type="button" class="metro-location-pill" id="metroLocationBtn" aria-expanded="false" aria-haspopup="true" title="DR CAREX Diagnostics Main Center Location">
+            <div class="loc-pin-wrap">
+              <svg viewBox="0 0 24 24" class="location-pin-svg" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+            </div>
+            <div class="metro-loc-text-wrap">
+              <div class="location-city-line">
+                <span class="location-name" id="metroCurrentCity">Bengaluru</span>
+                <span class="loc-badge-dot" title="Open Today"></span>
+              </div>
+              <span class="location-center-sub">Chikkabanavara (Main Center)</span>
+            </div>
+            <i class="fas fa-chevron-down location-arrow-icon"></i>
+          </button>
+          <div class="metro-location-dropdown" id="metroLocationMenu">
+            <div class="metro-loc-card-header">
+              <div class="d-flex align-items-center justify-content-between">
+                <span class="metro-loc-card-tag"><i class="fas fa-hospital mr-5"></i> Primary Facility</span>
+                <span class="metro-loc-status-badge"><span class="loc-live-dot"></span> Open 7 AM – 9 PM</span>
+              </div>
+            </div>
+            <div class="metro-loc-card-body">
+              <ul class="metro-location-list list-unstyled mb-0">
+                <li class="location-item active" data-city="Bengaluru (Chikkabanavara)">
+                  <div class="loc-main-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                  </div>
+                  <div class="loc-text">
+                    <strong>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</strong>
+                    <div class="loc-address"><i class="fas fa-check-circle mr-5 text-success"></i> Chikkabanavara (Main Center)</div>
+                    <div class="loc-sub">Bengaluru, Karnataka - 560090</div>
+                  </div>
+                </li>
+              </ul>
+              <div class="metro-loc-card-meta">
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-clock"></i>
+                  <span><strong>Timings:</strong> 7:00 AM – 9:00 PM (Daily)</span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-phone-alt"></i>
+                  <span><strong>Helpline:</strong> <a href="tel:918884933339">+91 88849 33339</a></span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-motorcycle"></i>
+                  <span><strong>Home Visit:</strong> Free Sample Pickup in 60 Mins</span>
                 </div>
               </div>
-            </div><!-- /.col-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container-fluid -->
-      </div><!-- /.header-topbar -->
-      <nav class="navbar navbar-expand-lg sticky-navbar">
-        <div class="container-fluid">
-          <a class="navbar-brand carex-brand" href="index.html">
-            <img src="assets/images/logo/logo-dark.png?v=carex-brand-1" class="logo-dark" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" width="220" height="54">
-          </a>
-          <button class="navbar-toggler" type="button">
-            <span class="menu-lines"><span></span></span>
-          </button>
-          <div class="collapse navbar-collapse justify-content-center" id="mainNavigation">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a href="index.html" class="nav-item-link">Home</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item has-dropdown">
-                <a href="about-us.html" data-toggle="dropdown" class="dropdown-toggle nav-item-link">About Us</a>
-                <ul class="dropdown-menu">
-                  <li class="nav-item">
-                    <a href="about-us.html" class="nav-item-link">About DR CAREX</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="team.html" class="nav-item-link">Our Doctors &amp; Specialists</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="why-us.html" class="nav-item-link">Why Choose Us</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="testimonials.html" class="nav-item-link">Patient Reviews</a>
-                  </li><!-- /.nav-item -->
-                  <li class="nav-item">
-                    <a href="faqs.html" class="nav-item-link">Help &amp; FAQs</a>
-                  </li> <!-- /.nav-item -->
-                </ul><!-- /.dropdown-menu -->
-              </li><!-- /.nav-item -->
-              <li class="nav-item has-dropdown">
-                <a href="tests-services.html" data-toggle="dropdown" class="dropdown-toggle nav-item-link active">Services</a>
-                <ul class="dropdown-menu dropdown-menu-services">
-                  <li class="nav-item">
-                    <a href="tests-services.html" class="nav-item-link">
-                      <i class="fas fa-th-large"></i><span>All Services Overview</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="diagnostic-laboratory.html" class="nav-item-link">
-                      <i class="fas fa-microscope"></i><span>Diagnostic Laboratory</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="general-opd.html" class="nav-item-link">
-                      <i class="fas fa-user-md"></i><span>General OPD Consultation</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="ultrasound-scanning.html" class="nav-item-link">
-                      <i class="fas fa-wave-square"></i><span>Ultrasound &amp; Scanning</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="home-sample-collection.html" class="nav-item-link">
-                      <i class="fas fa-home"></i><span>Home Sample Collection</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="ecg-cardiovascular.html" class="nav-item-link">
-                      <i class="fas fa-heartbeat"></i><span>ECG &amp; Cardiovascular Tests</span>
-                    </a>
-                  </li>
-                  <li class="nav-item">
-                    <a href="health-packages.html" class="nav-item-link">
-                      <i class="fas fa-shield-alt"></i><span>Health Checkup Packages</span>
-                    </a>
-                  </li>
-                </ul><!-- /.dropdown-menu -->
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="team.html" class="nav-item-link">Doctors</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="tests-book-visit.html" class="nav-item-link">Home Collection</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="blog.html" class="nav-item-link">Blog</a>
-              </li><!-- /.nav-item -->
-              <li class="nav-item">
-                <a href="contact-us.html" class="nav-item-link">Contact</a>
-              </li><!-- /.nav-item -->
-            </ul><!-- /.navbar-nav -->
-            <ul class="header-actions d-flex align-items-center position-relative list-unstyled mb-0">
-              <li class="d-none d-lg-flex align-items-center">
-                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="carex-btn-appointment">
-                  <i class="far fa-calendar-check"></i>
-                  <span>Book Appointment</span>
-                </a>
-              </li>
-            </ul>
-            <button class="close-mobile-menu d-block d-lg-none"><i class="fas fa-times"></i></button>
-          </div><!-- /.navbar-collapse -->
-          <div class="carex-contact-phone d-none d-xl-flex align-items-center">
-            <div class="carex-phone-badge"><i class="fas fa-headset"></i></div>
-            <div class="carex-phone-info">
-              <span class="carex-phone-label">Call Reception</span>
-              <a class="carex-phone-number" href="tel:918884933339">+91&nbsp;88849&nbsp;33339</a>
-            </div>
-          </div>
-        </div><!-- /.container -->
-      </nav><!-- /.navabr -->
-      <script>
-        (function() {
-          function highlightActiveNav() {
-            var path = window.location.pathname.toLowerCase();
-            var page = path.split("/").pop();
-            if (!page || page === "" || page === "carex" || page === "carex/") {
-              page = "index.html";
-            }
-            // Strip queries/hashes
-            page = page.split("?")[0].split("#")[0];
-
-            var navLinks = document.querySelectorAll(".header .navbar-nav > .nav-item > .nav-item-link");
-            navLinks.forEach(function(l) { l.classList.remove("active"); });
-
-            var aboutPages = ["about-us.html", "why-us.html", "testimonials.html", "faqs.html"];
-            var servicePages = [
-              "tests-services.html", "diagnostic-laboratory.html", "general-opd.html",
-              "ultrasound-scanning.html", "home-sample-collection.html", "ecg-cardiovascular.html",
-              "health-packages.html", "tests-single-test.html", "tests-prepare-test.html",
-              "tests-accreditation.html", "tests-billing.html", "supplies.html", "supplies-single.html"
-            ];
-            var blogPages = ["blog.html", "blog-single-post.html"];
-
-            var target = null;
-            if (page === "index.html") {
-              target = document.querySelector('.header .navbar-nav a[href="index.html"]');
-            } else if (page === "contact-us.html") {
-              target = document.querySelector('.header .navbar-nav a[href="contact-us.html"]');
-            } else if (page === "team.html") {
-              target = document.querySelector('.header .navbar-nav a[href="team.html"]');
-            } else if (page === "tests-book-visit.html") {
-              target = document.querySelector('.header .navbar-nav a[href="tests-book-visit.html"]');
-            } else if (blogPages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="blog.html"]');
-            } else if (aboutPages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="about-us.html"]');
-            } else if (servicePages.indexOf(page) !== -1) {
-              target = document.querySelector('.header .navbar-nav a[href="tests-services.html"]');
-            }
-
-            if (target) {
-              target.classList.add("active");
-            }
-          }
-          if (document.readyState === "loading") {
-            document.addEventListener("DOMContentLoaded", highlightActiveNav);
-          } else {
-            highlightActiveNav();
-          }
-        })();
-      </script>
-    </header><!-- /.Header -->
-<!-- ========================
-           Page Breadcrumb Hero (Recommended Banner Size: 1920x400)
-        =========================== -->
-    <section class="carex-page-hero" style="background-image: url('assets/images/page-titles/breadcrumb-banner.jpg');">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <h1>HOME SAMPLE COLLECTION</h1>
-            <div class="carex-breadcrumb-box">
-              <a href="index.html"><i class="fas fa-home mr-1"></i> Home</a>
-              <span class="sep">&gt;</span>
-              <a href="tests-services.html">Services</a>
-              <span class="sep">&gt;</span>
-              <span class="current">Home Sample Collection</span>
             </div>
           </div>
         </div>
+      </div><!-- /.metro-nav-left -->
+
+      <!-- Center: Search Bar & Core Navigation -->
+      <div class="metro-nav-center d-flex align-items-center">
+        <!-- Search Bar (Rounded pill with magnifying glass) -->
+        <div class="metro-search-wrapper position-relative">
+          <form class="metro-search-form" id="metroSearchForm" action="blood-tests.html" method="GET">
+            <input type="text" name="q" class="metro-search-input" id="metroSearchInput" placeholder="Search Tests &amp; Checkups" autocomplete="off">
+            <button type="submit" class="metro-search-btn" aria-label="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+          </form>
+          <!-- Autocomplete Suggestions -->
+          <div class="metro-search-suggestions" id="metroSearchSuggestions" style="display: none;">
+            <div class="suggestion-header">Popular Diagnostic Tests</div>
+            <a href="blood-tests.html?q=Complete+Blood+Count" class="suggestion-item"><i class="fas fa-flask"></i> Complete Blood Count (CBC)</a>
+            <a href="blood-tests.html?q=HbA1c" class="suggestion-item"><i class="fas fa-flask"></i> HbA1c (Glycated Hemoglobin)</a>
+            <a href="blood-tests.html?q=Thyroid" class="suggestion-item"><i class="fas fa-flask"></i> Thyroid Profile Total (T3, T4, TSH)</a>
+            <a href="blood-tests.html?q=Lipid" class="suggestion-item"><i class="fas fa-flask"></i> Lipid Profile (Cholesterol &amp; Triglycerides)</a>
+            <a href="blood-tests.html?q=Liver" class="suggestion-item"><i class="fas fa-flask"></i> Liver Function Test (LFT)</a>
+            <a href="blood-tests.html?q=Kidney" class="suggestion-item"><i class="fas fa-flask"></i> Kidney Function Test (KFT)</a>
+            <a href="health-packages.html" class="suggestion-item highlight-package"><i class="fas fa-user-check"></i> Full Body Health Checkup Packages</a>
+          </div>
+        </div><!-- /.metro-search-wrapper -->
+
+        <!-- Nav Items -->
+        <ul class="metro-nav-links list-unstyled mb-0 d-flex align-items-center">
+          <li class="metro-nav-item">
+            <a href="blood-tests.html" class="metro-nav-link" id="navBloodTests">
+              <span>Blood Tests</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="health-packages.html" class="metro-nav-link" id="navFullBody">
+              <span>Full Body Packages</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="home-sample-collection.html" class="metro-pill-btn" id="navHomeVisit">
+              <span>Home Visit</span>
+            </a>
+          </li>
+        </ul>
+      </div><!-- /.metro-nav-center -->
+
+            <!-- Right: WhatsApp, Phone, (No Login), Cart Button -->
+      <div class="metro-nav-right d-flex align-items-center">
+        <!-- WhatsApp Icon Button -->
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="metro-icon-btn metro-whatsapp-btn" title="Chat on WhatsApp" aria-label="WhatsApp">
+          <img src="assets/images/icons/whatsapp.svg" alt="WhatsApp" class="metro-whatsapp-img" width="36" height="36">
+        </a>
+
+        <!-- Call Phone Icon Button -->
+        <a href="tel:918884933339" class="metro-icon-btn metro-phone-btn" title="Call Us: +91 88849 33339" aria-label="Call Reception">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 3.99c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.61c0-.55-.45-1-1-1z"/></svg>
+        </a>
+
+        <!-- Add to Cart Button with Counter Badge (0) -->
+        <button type="button" class="metro-cart-btn position-relative" id="metroCartBtn" aria-label="Shopping Cart (0 items)">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span class="metro-cart-badge" id="metroCartCount">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button (Visible on mobile/tablet) -->
+        <button type="button" class="metro-mobile-toggle d-xl-none" id="metroMobileToggle" aria-label="Toggle Navigation">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div><!-- /.metro-nav-right -->
+
+    </div><!-- /.metro-container -->
+  </nav><!-- /.metro-navbar -->
+
+  <!-- Mobile Menu Drawer (Responsive for Mobile Screens) -->
+  <div class="metro-mobile-drawer" id="metroMobileDrawer">
+    <div class="metro-mobile-drawer-header d-flex align-items-center justify-content-between">
+      <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX" class="mobile-logo-img">
+      <button type="button" class="metro-drawer-close" id="metroCloseDrawer">&times;</button>
+    </div>
+    <div class="metro-mobile-drawer-body">
+      <!-- Mobile Search Form -->
+      <form class="metro-mobile-search mb-20" action="blood-tests.html" method="GET">
+        <input type="text" name="q" placeholder="Search Tests &amp; Checkups" class="form-control">
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+
+      <!-- Primary Metropolis Links -->
+      <ul class="metro-mobile-menu list-unstyled mb-20">
+        <li>
+          <a href="blood-tests.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-flask"></i> <strong>Blood Tests</strong>
+          </a>
+        </li>
+        <li>
+          <a href="health-packages.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-user-check"></i> <strong>Full Body Packages</strong>
+          </a>
+        </li>
+        <li>
+          <a href="home-sample-collection.html" class="mobile-menu-item highlight-pill">
+            <i class="fas fa-home"></i> <strong>Home Visit (Book Express Collection)</strong>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-menu-divider"></div>
+      <div class="mobile-menu-section-title">Explore DR CAREX</div>
+
+      <!-- Secondary Sections kept accessible in menu & footer -->
+      <ul class="metro-mobile-menu list-unstyled">
+        <li><a href="index.html" class="mobile-menu-item"><i class="fas fa-th-large"></i> Home</a></li>
+        <li><a href="tests-services.html" class="mobile-menu-item"><i class="fas fa-stethoscope"></i> Diagnostic Services Overview</a></li>
+        <li><a href="diagnostic-laboratory.html" class="mobile-menu-item sub-item"><i class="fas fa-microscope"></i> Diagnostic Laboratory</a></li>
+        <li><a href="general-opd.html" class="mobile-menu-item sub-item"><i class="fas fa-user-md"></i> General OPD Consultation</a></li>
+        <li><a href="ultrasound-scanning.html" class="mobile-menu-item sub-item"><i class="fas fa-wave-square"></i> Ultrasound &amp; Scanning</a></li>
+        <li><a href="ecg-cardiovascular.html" class="mobile-menu-item sub-item"><i class="fas fa-heartbeat"></i> ECG &amp; Cardiovascular</a></li>
+        <li><a href="team.html" class="mobile-menu-item"><i class="fas fa-user-nurse"></i> Our Doctors &amp; Specialists</a></li>
+        <li><a href="about-us.html" class="mobile-menu-item"><i class="fas fa-hospital"></i> About DR CAREX</a></li>
+        <li><a href="why-us.html" class="mobile-menu-item"><i class="fas fa-award"></i> Why Choose Us</a></li>
+        <li><a href="blog.html" class="mobile-menu-item"><i class="fas fa-newspaper"></i> Health Blog &amp; Tips</a></li>
+        <li><a href="contact-us.html" class="mobile-menu-item"><i class="fas fa-map-marker-alt"></i> Contact Clinic</a></li>
+      </ul>
+
+      <!-- Mobile CTA Contacts -->
+      <div class="mobile-drawer-cta mt-20">
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-success btn-block mb-10">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="tel:918884933339" class="btn btn-primary btn-block">
+          <i class="fas fa-phone-alt"></i> Call +91 88849 33339
+        </a>
       </div>
-    </section>
+    </div>
+  </div><!-- /.metro-mobile-drawer -->
+  <div class="metro-drawer-overlay" id="metroDrawerOverlay"></div>
 
-    <!-- ========================
-       Service Details
-    =========================== -->
-    <section class="pb-80 pt-80">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-4">
-            <aside class="sidebar has-marign-right sticky-top mb-50">
-              <div class="widget widget-categories">
-                <h5 class="widget-title">Our Distinct Services</h5>
-                <div class="widget-content">
-                  <ul class="list-unstyled mb-0">
-                    <li><a href="diagnostic-laboratory.html"><span class="cat-title"><i class="fas fa-microscope mr-2"></i> Diagnostic Laboratory</span></a></li>
-                    <li><a href="general-opd.html"><span class="cat-title"><i class="fas fa-user-md mr-2"></i> General OPD Consultation</span></a></li>
-                    <li><a href="ultrasound-scanning.html"><span class="cat-title"><i class="fas fa-wave-square mr-2"></i> Ultrasound &amp; Scanning</span></a></li>
-                    <li><a class="active" href="home-sample-collection.html"><span class="cat-title"><i class="fas fa-home mr-2 text-primary"></i> Home Sample Collection</span></a></li>
-                    <li><a href="ecg-cardiovascular.html"><span class="cat-title"><i class="fas fa-heartbeat mr-2"></i> ECG &amp; Cardiovascular</span></a></li>
-                    <li><a href="health-packages.html"><span class="cat-title"><i class="fas fa-shield-alt mr-2"></i> Health Checkup Packages</span></a></li>
-                  </ul>
-                </div><!-- /.widget-content -->
-              </div><!-- /.widget-categories -->
+  <!-- Cart Off-canvas Drawer / Modal -->
+  <div class="metro-cart-drawer" id="metroCartDrawer">
+    <div class="metro-cart-drawer-header d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <i class="fas fa-shopping-cart cart-header-icon mr-10"></i>
+        <h5 class="mb-0">My Cart (<span id="cartDrawerCount">0</span> items)</h5>
+      </div>
+      <button type="button" class="metro-drawer-close" id="metroCloseCart">&times;</button>
+    </div>
+    <div class="metro-cart-drawer-body">
+      <!-- Empty Cart State -->
+      <div class="metro-cart-empty text-center py-40">
+        <div class="cart-empty-icon mb-15">
+          <i class="fas fa-shopping-basket"></i>
+        </div>
+        <h6 class="cart-empty-title">Your Health Cart is Empty</h6>
+        <p class="cart-empty-desc">You have not added any blood tests or health checkup packages yet. Browse our diagnostic catalog to book tests.</p>
+        <div class="cart-empty-actions mt-20">
+          <a href="blood-tests.html" class="btn btn-primary btn-block mb-10">
+            <i class="fas fa-flask"></i> Browse Blood Tests
+          </a>
+          <a href="health-packages.html" class="btn btn-outline-primary btn-block">
+            <i class="fas fa-user-check"></i> Explore Full Body Packages
+          </a>
+        </div>
+      </div>
+    </div>
+  </div><!-- /.metro-cart-drawer -->
+  <div class="metro-cart-overlay" id="metroCartOverlay"></div>
+</header>
+<main>
 
-              <div class="widget widget-banner bg-overlay bg-overlay-secondary">
-                <div class="bg-img"><img src="assets/images/banners/4.jpg" alt="background"></div>
-                <div class="widget-content">
-                  <h4 class="widget-title">Book a Visit in 60 Seconds</h4>
-                  <p class="widget-desc">Simply share your name, test list, and address on WhatsApp. Our phlebotomist will arrive at your scheduled morning slot.</p>
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20home%20sample%20collection." target="_blank" class="btn btn-white btn-white-style2 btn-block mb-30">
-                    <span>WhatsApp Booking</span>
-                    <i class="icon-arrow-right"></i>
-                  </a>
-                  <a href="tel:+918884933339" class="phone-number d-flex align-items-center">
-                    <i class="icon-phone mr-20"></i> <span>+91 88849 33339</span>
-                  </a>
-                </div><!-- /.widget-content -->
-              </div><!-- /.widget-banner -->
-            </aside><!-- /.sidebar -->
-          </div><!-- /.col-lg-4 -->
+<style>
+  /* ========================================================
+     DR CAREX HOME SAMPLE COLLECTION - METROPOLIS REPLICA
+     Colors: Royal Navy (#161845), Medical Cyan (#0077b6 / #38bdf8), Coral (#f4572e)
+     ======================================================== */
+  :root {
+    --carex-navy: #161845;
+    --carex-navy-dark: #0f1131;
+    --carex-blue: #1e256b;
+    --carex-cyan: #0077b6;
+    --carex-cyan-light: #38bdf8;
+    --carex-coral: #f4572e;
+    --carex-green: #0077b6;
+    --carex-bg-soft: #f8fbfd;
+  }
 
-          <div class="col-sm-12 col-md-12 col-lg-8">
-            <div class="text-block mb-40">
-              <h3 class="text-block-title">Safe, Convenient &amp; Painless Testing At Home</h3>
-              <p class="text-block-desc mb-20">Getting tested no longer requires travelling in traffic or sitting in crowded clinic waiting rooms. DR CAREX brings the diagnostic laboratory straight to your doorstep. Perfect for senior citizens, busy professionals, expectant mothers, and young children.</p>
-              <p class="text-block-desc mb-20">Our phlebotomists follow strict aseptic protocol: fresh sterile single-use vacuum needles, barcode labelling at your presence, and temperature-regulated cold-chain transport to our main diagnostic laboratory.</p>
-            </div><!-- /.text-block -->
+  /* 1. Announcement Bar */
+  .metro-announcement-bar {
+    background: linear-gradient(90deg, #eef4ff 0%, #f0f9ff 100%);
+    border-bottom: 1px solid #dbeafe;
+    color: #161845;
+    text-align: center;
+    padding: 9px 16px;
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    font-family: 'Titillium Web', sans-serif;
+  }
+  .metro-announcement-bar i {
+    color: var(--carex-cyan);
+    margin-right: 6px;
+  }
+  .metro-announcement-bar span {
+    margin: 0 14px;
+    color: var(--carex-blue);
+  }
 
-            <div class="row mb-40">
-              <div class="col-sm-6 col-md-3 mb-20 text-center">
-                <div class="p-3 border rounded shadow-sm bg-white h-100">
-                  <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; font-weight: bold; font-size: 18px;">1</div>
-                  <h6 class="mb-1">Book Slot</h6>
-                  <p class="text-muted small mb-0">Select your date and morning slot via phone or WhatsApp.</p>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-3 mb-20 text-center">
-                <div class="p-3 border rounded shadow-sm bg-white h-100">
-                  <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; font-weight: bold; font-size: 18px;">2</div>
-                  <h6 class="mb-1">Home Arrival</h6>
-                  <p class="text-muted small mb-0">Phlebotomist arrives on time with sterile sampling gear.</p>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-3 mb-20 text-center">
-                <div class="p-3 border rounded shadow-sm bg-white h-100">
-                  <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; font-weight: bold; font-size: 18px;">3</div>
-                  <h6 class="mb-1">Safe Sampling</h6>
-                  <p class="text-muted small mb-0">Painless blood draw and barcoded sample labeling.</p>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-3 mb-20 text-center">
-                <div class="p-3 border rounded shadow-sm bg-white h-100">
-                  <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; font-weight: bold; font-size: 18px;">4</div>
-                  <h6 class="mb-1">Digital Report</h6>
-                  <p class="text-muted small mb-0">Direct PDF report delivered to your WhatsApp on the same day.</p>
-                </div>
-              </div>
+  /* 2. Hero Banner */
+  .metro-home-hero {
+    background: linear-gradient(135deg, #fbfdfe 0%, #f1f7fd 50%, #e9f2fa 100%);
+    padding: 44px 0 38px;
+    border-bottom: 1px solid #e2e8f0;
+    position: relative;
+    overflow: hidden;
+  }
+  .metro-home-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(0, 119, 182, 0.08) 1.2px, transparent 1.2px);
+    background-size: 20px 20px;
+    pointer-events: none;
+  }
+  .metro-home-hero-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+    position: relative;
+    z-index: 2;
+  }
+  .metro-home-hero-left {
+    flex: 1;
+    max-width: 680px;
+  }
+  .metro-pill-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #eef4fe;
+    border: 1px solid #c7ddfe;
+    color: #0369a1;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    padding: 5px 16px;
+    border-radius: 30px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 6px rgba(3, 105, 161, 0.08);
+  }
+  .pulse-green {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #0077b6;
+    box-shadow: 0 0 0 0 rgba(0, 119, 182, 0.7);
+    animation: pulseGreen 2s infinite;
+    display: inline-block;
+  }
+  @keyframes pulseGreen {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(0, 119, 182, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 119, 182, 0); }
+  }
+  .metro-home-heading {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    color: #161845;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    letter-spacing: -0.4px;
+  }
+  .metro-home-text {
+    font-size: 15.5px;
+    color: #475569;
+    margin-bottom: 22px;
+    line-height: 1.65;
+  }
+
+  /* Feature Pills in Hero */
+  .metro-home-features-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .metro-feature-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 119, 182, 0.06);
+    border: 1px solid rgba(0, 119, 182, 0.16);
+    border-radius: 30px;
+    padding: 7px 16px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #161845;
+    transition: all 0.2s ease;
+  }
+  .metro-feature-pill i {
+    color: #0077b6;
+    font-size: 13px;
+  }
+  .metro-feature-pill:hover {
+    background: #ffffff;
+    border-color: #0077b6;
+    box-shadow: 0 4px 12px rgba(0, 119, 182, 0.12);
+    transform: translateY(-1px);
+  }
+
+  .metro-home-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .btn-primary-gradient {
+    background: linear-gradient(135deg, #161845 0%, #1e256b 60%, #0077b6 100%);
+    color: #ffffff !important;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(22, 24, 69, 0.22);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+    border: none;
+  }
+  .btn-primary-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(22, 24, 69, 0.32);
+    color: #ffffff !important;
+  }
+  .btn-outline-whatsapp {
+    background: #ffffff;
+    border: 1.5px solid #25d366;
+    color: #25d366 !important;
+    padding: 11px 24px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.12);
+  }
+  .btn-outline-whatsapp:hover {
+    background: #25d366;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 211, 102, 0.28);
+  }
+
+  /* Right Badge Graphic (DR CAREX Orbit Badge) */
+  .metro-home-hero-right {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .brand-orbit-badge {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .orbit-ring {
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px dashed rgba(0, 119, 182, 0.35);
+    animation: orbitRotate 30s linear infinite;
+  }
+  @keyframes orbitRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  .orbit-core {
+    width: 216px;
+    height: 216px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #2b3990 0%, #161845 75%, #0d0f2b 100%);
+    box-shadow: 0 16px 36px rgba(22, 24, 69, 0.32), inset 0 2px 8px rgba(255, 255, 255, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+  }
+  .orbit-icon-circle {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #38bdf8;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  .orbit-title {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin: 0 0 4px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  .orbit-subtitle {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #38bdf8;
+    margin: 0;
+  }
+  .orbit-tag {
+    font-size: 9px;
+    font-weight: 600;
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-top: 6px;
+    display: inline-block;
+  }
+
+  /* 3. Appointment Booking Section (.cog-appt-section) */
+  .cog-appt-section {
+    background: #ffffff;
+    padding: 40px 0;
+    position: relative;
+    z-index: 10;
+    margin-top: -30px;
+  }
+  .cog-appt-card {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 32px 36px;
+    box-shadow: 0 12px 36px rgba(22, 24, 69, 0.08);
+  }
+  .cog-appt-title {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: #161845;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .cog-appt-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 22px;
+  }
+  .cog-appt-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 14px;
+    align-items: flex-end;
+  }
+  @media (max-width: 992px) {
+    .cog-appt-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 576px) {
+    .cog-appt-grid { grid-template-columns: 1fr; }
+  }
+  .cog-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .cog-form-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #161845;
+  }
+  .cog-form-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+    transition: all 0.2s ease;
+  }
+  .cog-form-input:focus {
+    border-color: #0077b6;
+    box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.15);
+  }
+  .cog-btn-submit {
+    background: #0077b6;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 22px;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 44px;
+  }
+  .cog-btn-submit:hover {
+    background: #026094;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 119, 182, 0.25);
+  }
+
+  /* 4. Process Cards (.process-section) */
+  .process-section {
+    background: #f8fbfd;
+    padding: 50px 0;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .compact-card-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+  @media (max-width: 992px) {
+    .compact-card-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 576px) {
+    .compact-card-grid { grid-template-columns: 1fr; }
+  }
+  .compact-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px 16px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .compact-card:hover {
+    border-color: #0077b6;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 119, 182, 0.1);
+  }
+  .compact-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(0, 119, 182, 0.1);
+    color: #0077b6;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+  .compact-card-text {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #161845;
+    margin: 0;
+    line-height: 1.35;
+  }
+
+  /* 5. How It Works Section */
+  .how-it-works-section {
+    background: #ffffff;
+    padding: 60px 0;
+  }
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+  }
+  @media (max-width: 992px) {
+    .steps-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 576px) {
+    .steps-grid { grid-template-columns: 1fr; }
+  }
+  .step-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .step-card:hover {
+    border-color: #0077b6;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 119, 182, 0.1);
+  }
+  .step-header {
+    background: linear-gradient(135deg, #161845 0%, #1e256b 100%);
+    color: #ffffff;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #0077b6;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step-card-title {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+  }
+  .step-card-body {
+    padding: 20px;
+    flex: 1;
+  }
+  .step-card-desc {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* 6. Popular Tests Section */
+  .popular-tests-section {
+    background: #f8fbfd;
+    padding: 60px 0;
+    border-top: 1px solid #e2e8f0;
+  }
+  .pop-tests-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 26px;
+  }
+  @media (max-width: 1200px) {
+    .pop-tests-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 900px) {
+    .pop-tests-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 576px) {
+    .pop-tests-grid { grid-template-columns: 1fr; }
+  }
+  .pop-test-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .pop-test-card:hover {
+    border-color: #0077b6;
+    box-shadow: 0 8px 24px rgba(0, 119, 182, 0.09);
+    transform: translateY(-3px);
+  }
+  .pop-test-name {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #161845;
+    margin-bottom: 6px;
+  }
+  .pop-test-meta {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 12px;
+  }
+  .pop-test-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #f1f5f9;
+  }
+  .pop-test-price {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    color: #0f172a;
+  }
+  .btn-book-test {
+    background: #0077b6;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .btn-book-test:hover {
+    background: #026094;
+  }
+
+  /* 7. Comprehensive Guide (.hv-content) */
+  .hv-content-section {
+    background: #ffffff;
+    padding: 60px 0;
+    border-top: 1px solid #e2e8f0;
+  }
+  .hv-content-section h2 {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    color: #161845;
+    margin-top: 36px;
+    margin-bottom: 14px;
+    position: relative;
+    padding-bottom: 8px;
+  }
+  .hv-content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 48px;
+    height: 3px;
+    background: #0077b6;
+    border-radius: 2px;
+  }
+  .hv-content-section p {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  /* 8. Care of Highest Order Banner */
+  .accred-banner {
+    background: linear-gradient(135deg, #161845 0%, #1e256b 60%, #0077b6 100%);
+    color: #ffffff;
+    padding: 50px 0;
+  }
+  .accred-card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+  }
+  @media (max-width: 992px) {
+    .accred-card-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 576px) {
+    .accred-card-grid { grid-template-columns: 1fr; }
+  }
+  .accred-card-box {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 14px;
+    padding: 22px 18px;
+    backdrop-filter: blur(8px);
+    text-align: center;
+  }
+  .accred-card-icon {
+    font-size: 28px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+  }
+  .accred-card-title {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 6px;
+  }
+  .accred-card-desc {
+    font-size: 13px;
+    color: #cbd5e1;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* 9. Reviews Section */
+  .reviews-section {
+    background: #f8fbfd;
+    padding: 60px 0;
+    border-top: 1px solid #e2e8f0;
+  }
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 28px;
+  }
+  @media (max-width: 992px) {
+    .reviews-grid { grid-template-columns: 1fr; }
+  }
+  .review-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  }
+  .review-stars {
+    color: #f59e0b;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  .review-text {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    font-style: italic;
+  }
+  .review-author {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #161845;
+  }
+  .review-meta {
+    font-size: 12px;
+    color: #64748b;
+  }
+
+  /* 10. FAQ Accordion (.faq-section) */
+  .home-faq-section {
+    background: #ffffff;
+    padding: 60px 0;
+    border-top: 1px solid #e2e8f0;
+  }
+  .faq-accordion-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: all 0.2s ease;
+  }
+  .faq-accordion-item:hover {
+    border-color: #cbd5e1;
+  }
+  .faq-accordion-item.active {
+    border-color: #0077b6;
+    box-shadow: 0 4px 14px rgba(0, 119, 182, 0.08);
+  }
+  .faq-accordion-header {
+    padding: 16px 20px;
+    background: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #161845;
+    user-select: none;
+  }
+  .faq-accordion-header i {
+    color: #0077b6;
+    font-size: 14px;
+    transition: transform 0.25s ease;
+  }
+  .faq-accordion-item.active .faq-accordion-header i {
+    transform: rotate(180deg);
+  }
+  .faq-accordion-body {
+    padding: 0 20px 18px;
+    font-size: 14.5px;
+    color: #475569;
+    line-height: 1.65;
+    display: none;
+    border-top: 1px solid #f1f5f9;
+    margin-top: 4px;
+    padding-top: 14px;
+  }
+  .faq-accordion-item.active .faq-accordion-body {
+    display: block;
+  }
+
+  /* 11. Bottom CTA Banner */
+  .bottom-cta-banner {
+    background: linear-gradient(135deg, #161845 0%, #1e256b 60%, #0077b6 100%);
+    color: #ffffff;
+    padding: 44px 0;
+    text-align: center;
+  }
+  .bottom-cta-banner h2 {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 12px;
+  }
+  .bottom-cta-banner p {
+    font-size: 16px;
+    color: #e2e8f0;
+    max-width: 640px;
+    margin: 0 auto 24px;
+  }
+
+  /* Toast Notification */
+  .toast-notification {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #161845;
+    color: #ffffff;
+    border-left: 4px solid #0077b6;
+    border-radius: 8px;
+    padding: 14px 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    display: none;
+    align-items: center;
+    gap: 12px;
+    z-index: 999999;
+    font-size: 14px;
+    animation: toastIn 0.3s ease;
+  }
+  @keyframes toastIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+
+<div class="metro-announcement-bar">
+  <i class="fas fa-motorcycle"></i> <strong>Home Collection in 60 Minutes*</strong> <span>|</span> <i class="far fa-clock"></i> <strong>Accurate Digital Reports on WhatsApp in 24 Hours*</strong> <span>|</span> <i class="fas fa-shield-alt"></i> <strong>NABL &amp; CAP Quality Standards</strong>
+</div>
+
+<section class="metro-home-hero">
+  <div class="container">
+    <div class="metro-home-hero-wrap">
+      
+      <!-- Hero Left Text -->
+      <div class="metro-home-hero-left">
+        <div class="metro-pill-tag">
+          <span class="pulse-green"></span>
+          NABL-ACCREDITED DOORSTEP PATHOLOGY SERVICE
+        </div>
+        <h1 class="metro-home-heading">Blood Test at Home Near Me with Doorstep Sample Collection</h1>
+        <p class="metro-home-text">
+          Getting a blood test or full body health checkup at home is simple, safe, and convenient with <strong>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</strong>. Vaccinated, certified phlebotomists collect your samples with sterile sealed vacutainer tubes right at your doorstep in Bengaluru.
+        </p>
+        
+        <div class="metro-home-features-row">
+          <div class="metro-feature-pill">
+            <i class="fas fa-check-circle"></i> <span>Slots from 6:30 AM Daily</span>
+          </div>
+          <div class="metro-feature-pill">
+            <i class="fas fa-check-circle"></i> <span>60-Min Express Home Visit</span>
+          </div>
+          <div class="metro-feature-pill">
+            <i class="fas fa-check-circle"></i> <span>100% Barcoded &amp; Sealed Tubes</span>
+          </div>
+          <div class="metro-feature-pill">
+            <i class="fas fa-check-circle"></i> <span>Doctor Review on WhatsApp</span>
+          </div>
+        </div>
+
+        <!-- <div class="metro-home-actions">
+          <a href="#book-appointment" class="btn-primary-gradient">
+            <i class="fas fa-calendar-check me-1"></i> Book Home Visit Now
+          </a>
+          <a href="https://wa.me/918884933339?text=Hi%20DR%20CAREX%2C%20I%20would%20like%20to%20book%20a%20Blood%20Test%20Home%20Sample%20Collection." target="_blank" class="btn-outline-whatsapp">
+            <i class="fab fa-whatsapp me-1"></i> Book via WhatsApp
+          </a>
+        </div> -->
+      </div>
+
+      <!-- Hero Right Orbit Badge -->
+      <div class="metro-home-hero-right">
+        <div class="brand-orbit-badge">
+          <div class="orbit-ring"></div>
+          <div class="orbit-core">
+            <div class="orbit-icon-circle">
+              <i class="fas fa-hand-holding-medical"></i>
             </div>
+            <h2 class="orbit-title">DR CAREX</h2>
+            <p class="orbit-subtitle">IT'S GOOD TO BE SURE</p>
+            <span class="orbit-tag"><i class="fas fa-shield-alt"></i> NABL Certified</span>
+          </div>
+        </div>
+      </div>
 
-            <div class="text-block mb-40">
-              <h4 class="text-block-title">Available Home Collection Services</h4>
-              <ul class="list-items list-unstyled mb-30">
-                <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> <strong>Routine Blood Tests:</strong> CBC, Blood Sugar (F/PP), HbA1c, Thyroid Panel, Lipid, LFT, KFT.</li>
-                <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> <strong>Full Health Packages:</strong> Super Man/Woman Care, Senior Care, Diabetes Platinum.</li>
-                <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> <strong>Specialized Tests:</strong> Vitamin D &amp; B12, Iron profile, Serum Electrolytes, Urine tests.</li>
-                <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> <strong>Flexible Morning Timings:</strong> Collection slots open from 7:00 AM onwards.</li>
-              </ul>
-            </div>
+    </div>
+  </div>
+</section>
 
-            <div class="p-4 bg-light rounded text-center border">
-              <h4 class="mb-2">Book Your Doorstep Sample Collection</h4>
-              <p class="mb-4">Send your prescription or required tests via WhatsApp to get scheduled instantly.</p>
-              <div class="d-flex justify-content-center flex-wrap">
-                <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20home%20sample%20collection." target="_blank" class="btn btn-primary mr-3 mb-2">
-                  <i class="fab fa-whatsapp mr-2"></i> Book via WhatsApp
-                </a>
-                <a href="tel:+918884933339" class="btn btn-secondary mb-2">
-                  <i class="fas fa-phone mr-2"></i> Call Reception: +91 88849 33339
-                </a>
-              </div>
-            </div>
-          </div><!-- /.col-lg-8 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section>
-<!-- ========================
-      Footer
-    ========================== -->
-    <footer class="footer">
+<!-- ========================================================
+     Book Your Appointment Today (Exact Metropolis Screenshot 1 Layout)
+     ======================================================== -->
+<section class="cog-appt-section py-4" id="book-appointment" style="position: relative; z-index: 10; margin-top: -24px;">
+  <div class="container">
+    <div class="cog-appt-card" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px; padding: 28px 32px; box-shadow: 0 10px 30px rgba(22, 24, 69, 0.08);">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+        <span class="cog-appt-title" style="font-family: 'Titillium Web', sans-serif; font-size: 22px; font-weight: 800; color: #161845; display: flex; align-items: center; gap: 8px;">
+          <i class="far fa-calendar-alt" style="color: #0077b6;"></i> Book your appointment today
+        </span>
+        <span class="badge text-white px-3 py-2" style="background: linear-gradient(135deg, #252775 0%, #0077b6 100%) !important; box-shadow: 0 2px 6px rgba(0, 119, 182, 0.25); font-size: 12px; border-radius: 20px; font-weight: 700; letter-spacing: 0.3px;">
+          <i class="fas fa-bolt me-1"></i> Quick 10-Min Confirmation
+        </span>
+      </div>
+      <p class="custom-text-grey mb-3" style="color: #64748b; font-size: 14px;">
+        Enter your contact details below. Our care coordinator will call or message you immediately to confirm your home visit slot.
+      </p>
+
+      <form id="homeVisitBookingForm" onsubmit="handleHomeBookingSubmit(event)">
+        <div class="row g-3 align-items-end">
+          
+          <!-- Full Name -->
+          <div class="col-12 col-md-4">
+            <label class="form-label fw-bold mb-2" style="font-size: 13.5px; color: #161845; display: block;">
+              Full Name <span class="text-danger">*</span>
+            </label>
+            <input type="text" class="form-control" id="hvName" placeholder="Enter your name" style="height: 48px; border-radius: 10px; border: 1.5px solid #cbd5e1; font-size: 14px; padding: 10px 14px;" required>
+          </div>
+
+          <!-- Phone Number -->
+          <div class="col-12 col-md-4">
+            <label class="form-label fw-bold mb-2" style="font-size: 13.5px; color: #161845; display: block;">
+              Phone Number <span class="text-danger">*</span>
+            </label>
+            <input type="tel" class="form-control" id="hvMobile" placeholder="Enter your phone number" pattern="[0-9]{10}" style="height: 48px; border-radius: 10px; border: 1.5px solid #cbd5e1; font-size: 14px; padding: 10px 14px;" required>
+          </div>
+
+          <!-- Button -->
+          <div class="col-12 col-md-4">
+            <label class="form-label d-none d-md-block mb-2" style="font-size: 13.5px; visibility: hidden;">Submit</label>
+            <button type="submit" class="btn btn-primary w-100 fw-bold d-flex align-items-center justify-content-center" style="height: 48px; border-radius: 10px; background: linear-gradient(135deg, #161845 0%, #1e256b 60%, #0077b6 100%); border: none; font-size: 15px; font-family: 'Titillium Web', sans-serif; box-shadow: 0 4px 14px rgba(22, 24, 69, 0.22); color: #ffffff;">
+              <i class="fas fa-paper-plane me-2"></i> Request a Call Back
+            </button>
+          </div>
+
+        </div>
+
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mt-3 pt-3 border-top" style="border-color: #f1f5f9 !important;">
+          <div class="form-check d-flex align-items-center gap-2 mb-0">
+            <input class="form-check-input" type="checkbox" id="hv_terms1" checked required style="cursor: pointer;">
+            <label class="form-check-label text-muted" for="hv_terms1" style="font-size: 12.5px; cursor: pointer;">
+              I agree to receive communication from DR CAREX via WhatsApp, SMS, and Email.
+            </label>
+          </div>
+          <div style="font-size: 13px;">
+            <span class="text-muted">Prefer instant booking?</span> 
+            <a href="https://wa.me/918884933339?text=Hi%20DR%20CAREX%2C%20I%20would%20like%20to%20book%20a%20home%20sample%20collection." target="_blank" class="text-success fw-bold ms-1 text-decoration-none">
+              <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="process-section">
+  <div class="container">
+    <div class="compact-card-grid">
+      
+      <div class="compact-card">
+        <div class="compact-card-icon"><i class="fas fa-user-nurse"></i></div>
+        <p class="compact-card-text">Expert Home Sample Collection</p>
+      </div>
+
+      <div class="compact-card">
+        <div class="compact-card-icon"><i class="far fa-clock"></i></div>
+        <p class="compact-card-text">Booking slots from as early as 6:30 AM</p>
+      </div>
+
+      <div class="compact-card">
+        <div class="compact-card-icon"><i class="fab fa-whatsapp"></i></div>
+        <p class="compact-card-text">Accurate Reports on WhatsApp in 24 hours</p>
+      </div>
+
+      <div class="compact-card">
+        <div class="compact-card-icon"><i class="fas fa-calendar-check"></i></div>
+        <p class="compact-card-text">Service available 7 days a week</p>
+      </div>
+
+      <div class="compact-card">
+        <div class="compact-card-icon"><i class="fas fa-barcode"></i></div>
+        <p class="compact-card-text">100% Barcoded &amp; Sealed Vacutainers</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="how-it-works-section" id="how-it-works">
+  <div class="container">
+    <div class="text-center max-w-700 mx-auto mb-4">
+      <h2 style="font-family: 'Titillium Web', sans-serif; font-size: 28px; font-weight: 800; color: #161845; margin-bottom: 8px;">
+        How It Works
+      </h2>
+      <p class="text-muted" style="font-size: 15px;">Simple steps to get accurate blood tests without leaving the comfort of your home.</p>
+    </div>
+
+    <div class="steps-grid">
+      
+      <!-- Step 1 -->
+      <div class="step-card">
+        <div class="step-header">
+          <h3 class="step-card-title">Book Online / WhatsApp</h3>
+          <span class="step-num">1</span>
+        </div>
+        <div class="step-card-body">
+          <p class="step-card-desc">Choose your required blood test or full body package and select your preferred morning or evening time slot.</p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-card">
+        <div class="step-header">
+          <h3 class="step-card-title">Doorstep Collection</h3>
+          <span class="step-num">2</span>
+        </div>
+        <div class="step-card-body">
+          <p class="step-card-desc">Our certified phlebotomist visits your address, unpacks fresh single-use vacutainer needles, and gently draws your blood sample.</p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-card">
+        <div class="step-header">
+          <h3 class="step-card-title">Robotic Lab Testing</h3>
+          <span class="step-num">3</span>
+        </div>
+        <div class="step-card-body">
+          <p class="step-card-desc">Barcoded samples are transported in temperature-regulated containers to our NABL-accredited laboratory for automated processing.</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="step-card">
+        <div class="step-header">
+          <h3 class="step-card-title">Digital Smart Reports</h3>
+          <span class="step-num">4</span>
+        </div>
+        <div class="step-card-body">
+          <p class="step-card-desc">Receive your password-protected Smart Color Report on WhatsApp &amp; Email within 24 hours with complimentary doctor review.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="popular-tests-section" id="popular-tests" style="background: #f8fbfd; padding: 40px 0 50px; border-top: 1px solid #e2e8f0;">
+  <div class="container">
+<!-- ========================================================
+         Popular Tests Available for Home Sample Collection Table
+         (Exact Replica of Metropolis Screenshot 2)
+         ======================================================== -->
+    <div class="card border-0 common-boxshadow rounded-4 p-4 my-4" style="background: #ffffff; border: 1.5px solid #e2e8f0 !important; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.04);">
+      <div class="d-flex align-items-center gap-3 mb-3">
+        <div class="hv-info-icon" style="width: 42px; height: 42px; border-radius: 50%; background: #eef7ff; color: #0077b6; display: inline-flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;">
+          <i class="fas fa-flask"></i>
+        </div>
+        <h2 class="fw-bold mb-0" style="font-family: 'Titillium Web', sans-serif; font-size: 20px; color: #161845;">
+          Popular Tests Available for Home Sample Collection
+        </h2>
+      </div>
+      <p class="custom-text-grey mb-3" style="color: #64748b; font-size: 14.5px; line-height: 1.6;">
+        DR CAREX DIAGNOSTICS &amp; POLYCLINIC offers a wide range of diagnostic tests and health checkup packages that may be booked with home sample collection. Some of the commonly booked tests are listed below.
+      </p>
+      
+      <div class="table-responsive">
+        <table class="table table-bordered hv-test-table mb-0" style="border-color: #e2e8f0; width: 100%;">
+          <thead>
+            <tr style="background: #eef7ff;">
+              <th scope="col" style="background: #eef7ff; color: #252775; font-weight: 700; font-size: 14px; padding: 12px 18px; border-color: #bfdbfe; width: 30%;">
+                Test Name
+              </th>
+              <th scope="col" style="background: #eef7ff; color: #252775; font-weight: 700; font-size: 14px; padding: 12px 18px; border-color: #bfdbfe; width: 70%;">
+                Purpose
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Full Body Health Checkup</a>
+                </td>
+                <td>Combines multiple diagnostic tests to assess important health parameters and identify potential health risks.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">CBC Test</a>
+                </td>
+                <td>Measures red blood cells, white blood cells, haemoglobin, and platelets.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">HbA1c Test</a>
+                </td>
+                <td>Measures average blood glucose levels over approximately 2 to 3 months.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Thyroid Profile Test</a>
+                </td>
+                <td>Evaluates thyroid hormone levels and supports thyroid health assessment.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Vitamin D Test</a>
+                </td>
+                <td>Measures Vitamin D levels to identify potential deficiencies.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Vitamin B12 Test</a>
+                </td>
+                <td>Assesses Vitamin B12 levels associated with red blood cell production and nerve health.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Liver Function Test</a>
+                </td>
+                <td>Measures liver-related enzymes, proteins, and bilirubin.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Kidney Function Test</a>
+                </td>
+                <td>Evaluates kidney health through markers such as creatinine and urea.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Lipid Profile Test</a>
+                </td>
+                <td>Measures cholesterol and triglyceride levels to help assess cardiovascular risk.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Fasting Blood Sugar Test</a>
+                </td>
+                <td>Measures blood glucose after the prescribed fasting period.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">CRP Test</a>
+                </td>
+                <td>Measures a marker associated with inflammation in the body.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">AMH Test</a>
+                </td>
+                <td>Helps evaluate ovarian reserve as part of fertility assessment.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Iron Studies Test</a>
+                </td>
+                <td>Measures iron-related parameters to help investigate iron deficiency and certain types of anaemia.</td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="health-packages.html" class="test-table-link">Urine Routine Examination Test</a>
+                </td>
+                <td>Evaluates urine parameters that may provide information about urinary tract and kidney health.</td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hv-content-section">
+  <div class="container">
+    
+    <h2>Book Blood Test at Home Now</h2>
+    <p>
+      Getting a blood test at home is simple, safe, and convenient with <strong>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</strong>. Whether you need routine blood investigations, preventive health screening, or ongoing monitoring for chronic health conditions, our home blood collection service brings accredited laboratory diagnostics straight to your doorstep across Bengaluru.
+    </p>
+
+    <h2>Why Choose Blood Test at Home with DR CAREX DIAGNOSTICS &amp; POLYCLINIC?</h2>
+    <p>
+      With DR CAREX's home blood collection service, trained phlebotomists visit your home at a scheduled time slot that suits your daily routine. This eliminates the need to travel through traffic, wait in crowded waiting rooms, or disturb your work and family commitments.
+    </p>
+    <ul style="color: #475569; font-size: 14.5px; line-height: 1.8; margin-bottom: 24px;">
+      <li><strong>Flexible Early Morning Appointments:</strong> Fasting blood tests can be completed as early as 6:30 AM before breakfast.</li>
+      <li><strong>Gentle Pediatric &amp; Geriatric Phlebotomy:</strong> Experienced technicians trained in gentle vein puncture for children and senior citizens.</li>
+      <li><strong>100% Sealed Sterile Disposables:</strong> Fresh needles, alcohol wipes, and vacutainer tubes opened directly in your presence.</li>
+      <li><strong>Digital Smart Reports within 24 Hours:</strong> View and download accredited test reports on WhatsApp and Email without paper hassle.</li>
+    </ul>
+
+    <h2>Benefits of Home Blood Sample Collection</h2>
+    <div class="row g-3 mb-4">
+      <div class="col-md-3 col-sm-6">
+        <div class="p-3 bg-light rounded-3 border">
+          <strong class="d-block text-primary mb-1"><i class="fas fa-user-clock me-1"></i> Zero Clinic Wait Times</strong>
+          <span class="text-muted fs-7">No waiting in long outpatient queues. Phlebotomist visits at your selected 30-minute window.</span>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="p-3 bg-light rounded-3 border">
+          <strong class="d-block text-primary mb-1"><i class="fas fa-wheelchair me-1"></i> Ideal for Elderly Patients</strong>
+          <span class="text-muted fs-7">Comfortable bedside collection for senior citizens, bedridden individuals, and post-surgery patients.</span>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="p-3 bg-light rounded-3 border">
+          <strong class="d-block text-primary mb-1"><i class="fas fa-shield-virus me-1"></i> Reduced Infection Risk</strong>
+          <span class="text-muted fs-7">Avoid exposure to hospital-acquired seasonal infections in public waiting rooms.</span>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="p-3 bg-light rounded-3 border">
+          <strong class="d-block text-primary mb-1"><i class="fas fa-temperature-low me-1"></i> Strict Cold Chain Transit</strong>
+          <span class="text-muted fs-7">Samples stored in temperature-monitored 2-8°C cooling containers during transport to the lab.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2>How to Prepare for a Blood Test at Home</h2>
+    <p>Proper preparation ensures precise diagnostic findings. Follow these simple recommendations before your phlebotomist arrives:</p>
+    <div class="row g-3 mb-4">
+      <div class="col-md-6">
+        <div class="p-3 border rounded-3 bg-white">
+          <h4 style="font-size: 15px; font-weight: 700; color: #161845; margin-bottom: 6px;"><i class="fas fa-utensils text-primary me-2"></i> Fasting Instructions (10-12 Hours)</h4>
+          <p class="text-muted fs-7 mb-0">For glucose, lipid profile, and full body checkups, avoid food and milk overnight. You may sip plain water to maintain normal hydration.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-3 border rounded-3 bg-white">
+          <h4 style="font-size: 15px; font-weight: 700; color: #161845; margin-bottom: 6px;"><i class="fas fa-tint text-primary me-2"></i> Drink Plenty of Water</h4>
+          <p class="text-muted fs-7 mb-0">Staying hydrated plump up veins, making venipuncture smooth, virtually painless, and prevents collapsed vein issues.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-3 border rounded-3 bg-white">
+          <h4 style="font-size: 15px; font-weight: 700; color: #161845; margin-bottom: 6px;"><i class="fas fa-pills text-primary me-2"></i> Routine Medications</h4>
+          <p class="text-muted fs-7 mb-0">Take routine blood pressure and thyroid medicines with water unless explicitly advised otherwise by your treating doctor.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-3 border rounded-3 bg-white">
+          <h4 style="font-size: 15px; font-weight: 700; color: #161845; margin-bottom: 6px;"><i class="fas fa-ban text-primary me-2"></i> Avoid Alcohol &amp; Strenuous Exercise</h4>
+          <p class="text-muted fs-7 mb-0">Refrain from alcoholic beverages and intense gym workouts for 24 hours prior to prevent misleading liver enzyme and creatinine surges.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Who Can Benefit from Home Blood Collection Services?</h2>
+    <p>
+      Home sample collection is especially helpful for working professionals managing tight schedules, parents arranging pediatric wellness checks, pregnant mothers avoiding travel fatigue, and chronic care patients managing diabetes, hypertension, and thyroid disorders.
+    </p>
+
+  </div>
+</section>
+
+<section class="accred-banner">
+  <div class="container">
+    <div class="text-center max-w-700 mx-auto">
+      <span style="font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #38bdf8;">Accredited Diagnostic Precision</span>
+      <h2 style="font-family: 'Titillium Web', sans-serif; font-size: 32px; font-weight: 800; color: #ffffff; margin-top: 6px; margin-bottom: 12px;">
+        Care of the Highest Order
+      </h2>
+      <p style="color: #e2e8f0; font-size: 15px; margin-bottom: 0;">
+        Our laboratory network holds the most rigorous international accreditations, ensuring every diagnostic result you receive adheres to world-class clinical precision.
+      </p>
+    </div>
+
+    <div class="accred-card-grid">
+      <div class="accred-card-box">
+        <div class="accred-card-icon"><i class="fas fa-certificate"></i></div>
+        <h4 class="accred-card-title">NABL Accredited</h4>
+        <p class="accred-card-desc">National Accreditation Board for Testing and Calibration Laboratories certified.</p>
+      </div>
+
+      <div class="accred-card-box">
+        <div class="accred-card-icon"><i class="fas fa-robot"></i></div>
+        <h4 class="accred-card-title">Robotic Analyzers</h4>
+        <p class="accred-card-desc">Fully automated closed-tube testing systems minimizing human error.</p>
+      </div>
+
+      <div class="accred-card-box">
+        <div class="accred-card-icon"><i class="fas fa-temperature-low"></i></div>
+        <h4 class="accred-card-title">Cold-Chain Transit</h4>
+        <p class="accred-card-desc">Specially calibrated cooling boxes preserve specimen viability throughout transport.</p>
+      </div>
+
+      <div class="accred-card-box">
+        <div class="accred-card-icon"><i class="fas fa-user-check"></i></div>
+        <h4 class="accred-card-title">Dual Sign-Off</h4>
+        <p class="accred-card-desc">Every report is reviewed and authenticated by senior consultant pathologists.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews-section">
+  <div class="container">
+    <div class="text-center max-w-700 mx-auto mb-4">
+      <h2 style="font-family: 'Titillium Web', sans-serif; font-size: 28px; font-weight: 800; color: #161845; margin-bottom: 8px;">
+        Customer Reviews
+      </h2>
+      <p class="text-muted" style="font-size: 15px;">Hear from patients who experienced our prompt doorstep sample collection service.</p>
+    </div>
+
+    <div class="reviews-grid">
+      
+      <div class="review-card">
+        <div class="review-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="review-text">
+          "The home sample collection was punctual and painless. Phlebotomist arrived exactly at 7:00 AM as requested for fasting sugar. Got reports by 2:00 PM on WhatsApp!"
+        </p>
+        <div class="review-author">Sunil Venkatesh</div>
+        <div class="review-meta">Chikkabanavara, Bengaluru</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="review-text">
+          "Very courteous and professional technician. He unpacked fresh sealed needles in front of my elderly mother and took samples very gently. Highly recommend DR CAREX."
+        </p>
+        <div class="review-author">Ananya Sharma</div>
+        <div class="review-meta">Hessarghatta Road, Bengaluru</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="review-text">
+          "Booked the TruHealth full body checkup for my father and myself. Seamless booking, quick WhatsApp confirmation, and detailed smart color reports. Outstanding service."
+        </p>
+        <div class="review-author">Pradeep Nair</div>
+        <div class="review-meta">Jalahalli, Bengaluru</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="home-faq-section" id="faqs">
+  <div class="container">
+    <div class="text-center max-w-700 mx-auto mb-4">
+      <h2 style="font-family: 'Titillium Web', sans-serif; font-size: 28px; font-weight: 800; color: #161845; margin-bottom: 8px;">
+        Frequently Asked Questions
+      </h2>
+      <p class="text-muted" style="font-size: 15px;">Find quick answers about home visit bookings, fasting, sample safety, and report delivery.</p>
+    </div>
+
+    <div class="max-w-900 mx-auto">
+      
+      <div class="faq-accordion-item active">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>Is blood sample collection at home safe?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Yes, completely safe. Home blood collection is performed by certified, vaccinated phlebotomists who strictly adhere to sterile hospital protocols. Fresh single-use vacutainer needles are unsealed in front of the patient, the puncture site is sterilized with medical alcohol swabs, and samples are barcoded immediately to avoid any identity mismatch.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-accordion-item">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>Do I need to fast before a blood test at home?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Fasting depends on the specific investigation being performed. Tests like Fasting Blood Glucose, Lipid Profile, and Full Body Checkups require 10 to 12 hours of overnight fasting. Routine tests like CBC, Thyroid Profile, and HbA1c do not require fasting. Drinking plain water is permitted and recommended during fasting.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-accordion-item">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>Can I book a full body checkup package at home?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Yes! All DR CAREX TruHealth preventive health packages (including Active, Proactive, Expert, and Elite) can be booked with home sample collection. Our phlebotomist will collect blood samples and provide a sterile urine container.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-accordion-item">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>How long does it take to receive blood test reports?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Most routine diagnostic reports (CBC, Blood Sugar, Liver, Kidney, Lipid) are delivered within 6 to 24 hours. Specialized tests like Vitamin D3 or hormone assays may take up to 24-48 hours. Digital reports are sent directly to your registered WhatsApp number and Email.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-accordion-item">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>Are there any extra home visit or travel charges?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Home sample collection is completely complimentary (FREE) for health checkup packages and diagnostic orders meeting our minimum order value in Bengaluru. For single routine tests, nominal travel fees may apply depending on distance.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-accordion-item">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>How are blood samples kept safe and viable during transport?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Collected samples are sealed in sterile vacutainers with appropriate anticoagulants and placed immediately into temperature-monitored cooler boxes maintained between 2°C and 8°C. This prevents sample degradation during transit to our central diagnostic laboratory.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-accordion-item">
+        <div class="faq-accordion-header" onclick="toggleHomeFaq(this)">
+          <span>Are reports from home sample collection accepted by all doctors and hospitals?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-accordion-body">
+          <p class="mb-0">
+            Yes. DR CAREX DIAGNOSTICS &amp; POLYCLINIC is a NABL-accredited diagnostic facility. All reports follow standardized clinical reference intervals and QR-coded authentication, making them 100% valid and accepted by consulting doctors, insurance providers, and major hospital networks across India.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bottom-cta-banner">
+  <div class="container">
+    <h2>Book Your Blood Test at Home in 60 Minutes</h2>
+    <p>Get certified diagnostic precision, painless sample draws, and 24-hour digital reports delivered straight to your phone.</p>
+    <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
+      <a href="#book-appointment" class="btn btn-light px-4 py-3 fw-bold text-primary" style="border-radius: 30px; font-size: 14.5px;">
+        <i class="fas fa-calendar-check me-1"></i> Book Home Visit
+      </a>
+      <a href="tel:+918884933339" class="btn btn-outline-light px-4 py-3 fw-bold" style="border-radius: 30px; font-size: 14.5px;">
+        <i class="fas fa-phone-alt me-1"></i> Call +91 8884933339
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="toast-notification" id="hvToast">
+  <i class="fas fa-check-circle text-success fs-5"></i>
+  <div>
+    <strong>Appointment Requested!</strong>
+    <div style="font-size: 12px; color: #cbd5e1;">Our medical team will contact you within 10 minutes.</div>
+  </div>
+</div>
+
+<script>
+  function toggleHomeFaq(el) {
+    var item = el.parentElement;
+    item.classList.toggle('active');
+  }
+
+  function selectTestForBooking(testName, price) {
+    var testInput = document.getElementById('hvTest');
+    if (testInput) {
+      testInput.value = testName + " (₹" + price + ")";
+    }
+    var apptSec = document.getElementById('book-appointment');
+    if (apptSec) {
+      apptSec.scrollIntoView({ behavior: 'smooth' });
+    }
+    var nameInput = document.getElementById('hvName');
+    if (nameInput) {
+      setTimeout(function() { nameInput.focus(); }, 400);
+    }
+  }
+
+  function handleHomeBookingSubmit(e) {
+    e.preventDefault();
+    var name = document.getElementById('hvName').value;
+    var mobile = document.getElementById('hvMobile').value;
+    var slot = document.getElementById('hvSlot').value;
+    var test = document.getElementById('hvTest').value || 'General Health Checkup';
+
+    // Show toast feedback
+    var toast = document.getElementById('hvToast');
+    if (toast) {
+      toast.style.display = 'flex';
+      setTimeout(function() { toast.style.display = 'none'; }, 4000);
+    }
+
+    // Direct user to WhatsApp with pre-filled appointment message
+    var waMsg = "Hello DR CAREX, I would like to book a Home Sample Collection.\nName: " + name + "\nMobile: " + mobile + "\nPreferred Slot: " + slot + "\nTest: " + test;
+    var waUrl = "https://wa.me/918884933339?text=" + encodeURIComponent(waMsg);
+    
+    setTimeout(function() {
+      window.open(waUrl, '_blank');
+    }, 1200);
+
+    // Reset form
+    e.target.reset();
+  }
+</script>
+
+</main>
+<footer class="footer footer-metropolis" id="footerSection">
       <div class="footer-primary">
         <div class="container">
           <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-3">
+            
+            <!-- Column 1: Brand Info & Accreditations -->
+            <div class="col-sm-12 col-md-6 col-lg-3 mb-30">
               <div class="footer-widget-contact">
-                <h6 class="footer-widget-title">DR CAREX DIAGNOSTICS</h6>
-                <p>A premier healthcare facility offering comprehensive diagnostic laboratory services, general OPD consultation, ultrasound scanning, and home sample collection in Chikkabanavara, Bengaluru.</p>
-                <ul class="contact-list list-unstyled">
-                  <li>
-                    <a href="mailto:drcarexdiagnostics@gmail.com">
-                      <i class="contact-icon icon-email"></i> <span>drcarexdiagnostics@gmail.com</span>
+                <div class="footer-brand mb-15">
+                  <img src="assets/images/logo/logo-light.png?v=carex-brand-1" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" width="210" height="52" style="max-height: 48px; width: auto;">
+                </div>
+                <p class="footer-desc" style="font-size: 13.5px; line-height: 1.6; color: #94a3b8; margin-bottom: 16px;">
+                  DR CAREX DIAGNOSTICS &amp; POLYCLINIC is Bengaluru's trusted center for precision pathology, advanced ultrasound, clinical consultations, and 60-minute express home sample collection.
+                </p>
+                <div class="footer-accreditation-badge mb-15" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.25); padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #38bdf8;">
+                  <i class="fas fa-certificate"></i>
+                  <span>NABH &amp; NABL Compliant Diagnostics</span>
+                </div>
+                <ul class="contact-list list-unstyled mb-0" style="font-size: 13.5px;">
+                  <li style="margin-bottom: 8px;">
+                    <a href="tel:918884933339" style="color: #ffffff; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;">
+                      <i class="fas fa-phone-alt" style="color: #38bdf8;"></i> +91 88849 33339
                     </a>
                   </li>
-                  <li>
-                    <a href="tel:918884933339">
-                      <i class="contact-icon icon-phone"></i> <span>+91 88849 33339</span>
+                  <li style="margin-bottom: 8px;">
+                    <a href="mailto:drcarexdiagnostics@gmail.com" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 8px;">
+                      <i class="fas fa-envelope" style="color: #38bdf8;"></i> drcarexdiagnostics@gmail.com
                     </a>
+                  </li>
+                  <li style="color: #cbd5e1; display: flex; align-items: flex-start; gap: 8px;">
+                    <i class="fas fa-map-marker-alt" style="color: #38bdf8; margin-top: 4px;"></i> 
+                    <span>Opp. Janapriya Apartments, Chikkabanavara, Bengaluru - 560090</span>
                   </li>
                 </ul>
-                <p>Chikkabanavara, Bengaluru, Karnataka, India</p>
-                <a href="https://maps.google.com/maps?q=DR+CAREX+DIAGNOSTICS+AND+POLYCLINIC,+Chikkabanavara,+Bengaluru" target="_blank" class="btn btn-white btn-link mr-30">
-                  <i class="fas fa-map-marker-alt"></i> <span>Get Directions</span>
-                </a>
               </div>
-            </div><!-- /.col-xl-3 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+            </div><!-- /.col-lg-3 -->
+
+            <!-- Column 2: About Us -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
-                <h6 class="footer-widget-title">Quick Links</h6>
+                <h6 class="footer-widget-title">About Us</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about-us.html">About Us</a></li>
-                    <li><a href="team.html">Our Doctors</a></li>
-                    <li><a href="why-us.html">Why Choose Us</a></li>
-                    <li><a href="testimonials.html">Patient Reviews</a></li>
-                    <li><a href="contact-us.html">Contact Clinic</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="about-us.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> About DR CAREX</a></li>
+                    <li><a href="why-us.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Why Choose Us</a></li>
+                    <li><a href="testimonials.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Patient Reviews</a></li>
+                    <li><a href="tests-accreditation.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Accreditations</a></li>
+                    <li><a href="faqs.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Help &amp; FAQs</a></li>
+                    <li><a href="careers.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Careers</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+
+            <!-- Column 3: Diagnostic Services -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
                 <h6 class="footer-widget-title">Our Services</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="tests-single-test.html">Diagnostic Laboratory</a></li>
-                    <li><a href="team.html">General OPD Consultation</a></li>
-                    <li><a href="tests-services.html">Ultrasound &amp; Scanning</a></li>
-                    <li><a href="tests-book-visit.html">Home Sample Collection</a></li>
-                    <li><a href="tests-services.html">Routine Blood Tests</a></li>
-                    <li><a href="tests-services.html">Preventive Screenings</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="tests-services.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> All Services</a></li>
+                    <li><a href="diagnostic-laboratory.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Diagnostic Lab</a></li>
+                    <li><a href="general-opd.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> General OPD</a></li>
+                    <li><a href="ultrasound-scanning.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Ultrasound &amp; Scan</a></li>
+                    <li><a href="ecg-cardiovascular.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> ECG &amp; Cardiology</a></li>
+                    <li><a href="home-sample-collection.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Home Sample Visit</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-2">
+
+            <!-- Column 4: Doctors & Clinical Team -->
+            <div class="col-sm-6 col-md-6 col-lg-2 mb-30">
               <div class="footer-widget-nav">
-                <h6 class="footer-widget-title">Health Packages</h6>
+                <h6 class="footer-widget-title">Our Doctors</h6>
                 <nav>
-                  <ul class="list-unstyled">
-                    <li><a href="tests-billing.html">Super Man/Woman Care</a></li>
-                    <li><a href="tests-billing.html">Basic Health Care</a></li>
-                    <li><a href="tests-billing.html">Senior Health Care</a></li>
-                    <li><a href="tests-billing.html">Diabetes Gold Package</a></li>
-                    <li><a href="tests-billing.html">Diabetes Platinum Package</a></li>
-                    <li><a href="tests-billing.html">Marriage Match Care</a></li>
+                  <ul class="list-unstyled mb-0">
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Doctor Profiles</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Senior Pathologist</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Consultant Radiologist</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> General Physician</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> OPD Consultation</a></li>
+                    <li><a href="team.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Second Opinion</a></li>
                   </ul>
                 </nav>
-              </div><!-- /.footer-widget-content -->
+              </div>
             </div><!-- /.col-lg-2 -->
-            <div class="col-sm-6 col-md-6 col-lg-3">
-              <div class="footer-widget-time">
-                <h6 class="footer-widget-title">Working Hours</h6>
-                <ul class="time-list list-unstyled">
-                  <li>
-                    <span class="day">Mon – Sat</span><span class="time">07:00 AM - 09:00 PM</span>
-                  </li>
-                  <li>
-                    <span class="day">Sunday</span><span class="time">07:00 AM - 09:00 PM</span>
-                  </li>
-                  <li>
-                    <span class="day">Home Collection</span><span class="time">Daily Available</span>
-                  </li>
-                </ul>
-                <div class="d-flex align-items-center">
-                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="btn btn-primary btn-block">
-                    <span>Book Appointment</span> <i class="icon-arrow-right"></i>
+
+            <!-- Column 5: Tests, Packages & Blog -->
+            <div class="col-sm-6 col-md-6 col-lg-3 mb-30">
+              <div class="footer-widget-nav">
+                <h6 class="footer-widget-title">Tests, Packages &amp; Blog</h6>
+                <nav>
+                  <ul class="list-unstyled mb-15">
+                    <li><a href="blood-tests.html"><i class="fas fa-flask" style="color: #38bdf8;"></i> <strong>Blood Tests Directory</strong></a></li>
+                    <li><a href="health-packages.html"><i class="fas fa-user-check" style="color: #38bdf8;"></i> <strong>Full Body Health Packages</strong></a></li>
+                    <li><a href="tests-prepare-test.html"><i class="fas fa-chevron-right" style="font-size: 10px;"></i> Test Preparation Guide</a></li>
+                    <li><a href="blog.html"><i class="fas fa-newspaper" style="color: #38bdf8;"></i> <strong>Health Articles &amp; Blog</strong></a></li>
+                    <li><a href="contact-us.html"><i class="fas fa-map-pin" style="color: #38bdf8;"></i> <strong>Contact Clinic</strong></a></li>
+                  </ul>
+                </nav>
+                <div class="footer-cta-box" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 12px; margin-top: 10px;">
+                  <div style="font-size: 12px; color: #94a3b8; margin-bottom: 6px;">Need Instant Test Booking?</div>
+                  <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-sm btn-block" style="background: #25d366; color: #ffffff; font-weight: 600; border-radius: 6px; padding: 7px 12px; font-size: 13px;">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Booking
                   </a>
                 </div>
-              </div><!-- /.footer-widget-time -->
+              </div>
             </div><!-- /.col-lg-3 -->
+
           </div><!-- /.row -->
         </div><!-- /.container -->
       </div><!-- /.footer-primary -->
+
       <div class="footer-secondary">
         <div class="container">
           <div class="row align-items-center">
             <div class="col-12 d-flex flex-wrap align-items-center justify-content-between">
-              <ul class="social-icons list-unstyled mb-0 mr-50">
-                <li><a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
-                <li><a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                <li><a href="#" title="Instagram"><i class="fab fa-instagram"></i></a></li>
-              </ul><!-- /.social-icons -->
-              <div>
-                <nav>
-                  <ul class="list-unstyled footer-copyright-links d-flex flex-wrap mb-0">
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms of Use</a></li>
-                    <li><a href="#">Accreditation</a></li>
-                    <li><a href="contact-us.html">Contact Us</a></li>
-                  </ul>
-                </nav>
-                <div class="mt-1">
-                  <span>&copy; 2024 - 2026 DR CAREX DIAGNOSTICS &amp; POLYCLINIC. All Rights Reserved.</span>
-                </div>
+              <div class="footer-copyright-text" style="color: #94a3b8;">
+                <span>&copy; 2024 - 2026 DR CAREX DIAGNOSTICS &amp; POLYCLINIC. All Rights Reserved.</span>
               </div>
-            </div><!-- /.col-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container -->
+              <ul class="social-icons list-unstyled mb-0 d-flex align-items-center" style="gap: 12px;">
+                <li><a href="https://wa.me/918884933339" target="_blank" title="WhatsApp" style="color: #25d366;"><i class="fab fa-whatsapp"></i></a></li>
+                <li><a href="#" title="Facebook" style="color: #ffffff;"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#" title="Instagram" style="color: #ffffff;"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="contact-us.html" title="Location" style="color: #38bdf8;"><i class="fas fa-map-marker-alt"></i></a></li>
+              </ul>
+              <div>
+                <ul class="list-unstyled footer-copyright-links d-flex flex-wrap mb-0" style="gap: 16px; font-size: 13px;">
+                  <li><a href="about-us.html" style="color: #94a3b8;">About</a></li>
+                  <li><a href="tests-services.html" style="color: #94a3b8;">Services</a></li>
+                  <li><a href="team.html" style="color: #94a3b8;">Doctors</a></li>
+                  <li><a href="blog.html" style="color: #94a3b8;">Blog</a></li>
+                  <li><a href="contact-us.html" style="color: #94a3b8;">Contact</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
       </div><!-- /.footer-secondary -->
-    </footer><!-- /.Footer -->
+    </footer><!-- /.Footer --><!-- /.Footer -->
     <button id="scrollTopBtn"><i class="fas fa-long-arrow-alt-up"></i></button>
 
     <svg class="svg-pathes" width="0" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1">
@@ -1668,6 +3121,8 @@
   <script src="assets/js/plugins.js"></script>
   <script src="assets/js/main.js"></script>
   
+  <script src="assets/js/metropolis-header.js?v=search-modal-v3"></script>
 </body>
 
 </html>
+

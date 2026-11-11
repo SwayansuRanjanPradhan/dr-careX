@@ -13,6 +13,8 @@ This document provides the exact standard dimensions, aspect ratios, file format
 | **Brand Icon / Mark** | **44 × 44 px** (Retina: 88×88) | 1:1 (Square) | Transparent PNG / SVG | Square logo emblem icon (`assets/images/logo/logo-icon.png`) |
 | **Doctor / Team Profiles** | **400 × 520 px** | 400:520 (~3:4 portrait) | JPG / WebP | Doctors, specialists, and staff cards (`assets/images/team/`) |
 | **Hero Sliders** | **1600 × 900 px** (or 1920×1080) | 16:9 (Widescreen) | JPG / WebP | Homepage main carousel sliders (`assets/images/sliders/`) |
+| **Slider 1 — Clinic Reception** | **1920 × 1080 px** (or 1600×900) | 16:9 (Widescreen) | JPG / WebP | Slide 1 background — DR CAREX clinic reception (`assets/images/sliders/carex-clinic.jpg`) ⚠️ **Branding on the RIGHT side. Logo emblem in upper zone (Y: 80–350px). System locks `background-position: right top !important`** |
+| **Slider 2 — Diagnostic Lab** | **1920 × 1080 px** (or 1600×900) | 16:9 (Widescreen) | JPG / WebP | Slide 2 background — DR CAREX testing laboratory (`assets/images/sliders/carex-lab.jpg`) ⚠️ **Microscope & equipment on RIGHT side. Left 50% dark vignette. System locks `background-position: right center !important`** |
 | **Breadcrumb Header Banners**| **1920 × 400 px** | 24:5 (~4.8:1) | JPG / WebP | Top banner background on all inner pages (`assets/images/page-titles/breadcrumb-banner.jpg`) |
 | **Diagnostic Services** | **400 × 270 px** | ~3:2 | JPG / WebP | Service cards and offerings (`assets/images/services/`) |
 | **Blog Cards (Grid)** | **400 × 267 px** | 3:2 | JPG / WebP | Health articles and blog listing (`assets/images/blog/grid/`) |
@@ -73,9 +75,17 @@ This document provides the exact standard dimensions, aspect ratios, file format
 
 ### 3. Hero Sliders & Page Title Banners
 - **Homepage Hero Sliders**:
-  - **Exact Size**: **`1600 × 900 px`** (16:9 widescreen) or **`1920 × 1080 px`** (Full HD)
+  - **Exact Size**: **`1920 × 1080 px`** (Full HD, 16:9 widescreen) or **`1600 × 900 px`**
   - **Path**: `assets/images/sliders/`
   - **Subject Placement**: Focus elements should be centered or right-aligned so they do not clash with slide headlines.
+- **Slide 2 Clinic Photo (`assets/images/sliders/carex-clinic.jpg`) Specific Rules**:
+  - **Canvas Size**: **`1920 × 1080 px`** (16:9 widescreen)
+  - **Left 50% (X: 0 to 960px)**: Dark navy / blue gradient overlay zone. This is where the white slide headline ("Convenient Home Sample Collection!") and CTA buttons live.
+  - **Right 50% (X: 960 to 1920px)**: Clinic reception, receptionist desk, and wall branding.
+  - **Hospital Logo Emblem & Sign Safe Zone**:
+    - **Horizontal**: Place the logo and text between **X: 1400px and 1850px** (leave at least 70px from the right screen edge).
+    - **Vertical**: Place the blue emblem icon between **Y: 100px and 320px** from the top edge. This ensures that even on wide/short laptop displays (where the bottom floor gets cropped), the emblem and entire hospital sign remain 100% in view.
+  - **System CSS**: Locked with `background-position: right top !important; background-size: cover !important;` so the top ceiling and logo emblem never get cut off.
 - **Breadcrumb Header Banners (All Inner Header Pages)**:
   - **Exact Size**: **`1920 × 400 px`**
   - **Aspect Ratio**: **24:5 (approx 4.8 : 1)**
