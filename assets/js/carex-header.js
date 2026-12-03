@@ -496,6 +496,16 @@
 
   // 6. Wire Header Search Inputs & Events
   function initMetropolisHeader() {
+    var headerEl = document.getElementById('mainHeader');
+    if (!headerEl) {
+      // Wait for common-layout.js to mount common-header.html
+      return;
+    }
+    if (headerEl.getAttribute('data-metro-bound') === '1') {
+      return;
+    }
+    headerEl.setAttribute('data-metro-bound', '1');
+
     injectSearchModal();
 
     // Intercept search form submission to open search modal ONLY when user submits
@@ -715,6 +725,57 @@
     if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeMobileDrawer);
     if (drawerOverlay) drawerOverlay.addEventListener('click', closeMobileDrawer);
 
+    // Desktop Quick Sidebar Drawer Toggle
+    var sidebarToggle = document.getElementById('carexSidebarToggle');
+    var sidebarDrawer = document.getElementById('carexSidebarDrawer');
+    var closeSidebarBtn = document.getElementById('carexCloseSidebar');
+    var sidebarOverlay = document.getElementById('carexSidebarOverlay');
+
+    function openSidebarDrawer() {
+      if (cartDrawer && cartDrawer.classList.contains('open')) closeCart();
+      if (mobileDrawer && mobileDrawer.classList.contains('open')) closeMobileDrawer();
+      if (locationMenu) locationMenu.classList.remove('show');
+      if (locationBtn) locationBtn.classList.remove('open');
+      if (sidebarDrawer && sidebarOverlay) {
+        sidebarDrawer.classList.add('open');
+        sidebarDrawer.setAttribute('aria-hidden', 'false');
+        sidebarOverlay.classList.add('show');
+        if (sidebarToggle) sidebarToggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeSidebarDrawer() {
+      if (sidebarDrawer && sidebarOverlay) {
+        sidebarDrawer.classList.remove('open');
+        sidebarDrawer.setAttribute('aria-hidden', 'true');
+        sidebarOverlay.classList.remove('show');
+        if (sidebarToggle) sidebarToggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+    }
+
+    if (sidebarToggle) {
+      sidebarToggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        if (sidebarDrawer && sidebarDrawer.classList.contains('open')) {
+          closeSidebarDrawer();
+        } else {
+          openSidebarDrawer();
+        }
+      });
+    }
+    if (closeSidebarBtn) closeSidebarBtn.addEventListener('click', closeSidebarDrawer);
+    if (sidebarOverlay) sidebarOverlay.addEventListener('click', closeSidebarDrawer);
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' || e.keyCode === 27) {
+        if (sidebarDrawer && sidebarDrawer.classList.contains('open')) {
+          closeSidebarDrawer();
+        }
+      }
+    });
+
     // Active Link Highlighting
     var path = window.location.pathname.toLowerCase();
     var page = path.split('/').pop() || 'index.html';
@@ -732,8 +793,15 @@
       homeVisitLink.classList.add('active');
     }
 
+    var sidebarCards = document.querySelectorAll('.carex-sidebar-card');
+    sidebarCards.forEach(function(card) {
+      var targetPage = (card.getAttribute('data-sidebar-page') || '').toLowerCase();
+      if (targetPage && (page === targetPage || (targetPage === 'blog.html' && page === 'blog-single-post.html'))) {
+        card.classList.add('active');
+      }
+    });
+
     // Sticky Header on Scroll
-    var headerEl = document.getElementById('mainHeader');
     if (headerEl) {
       window.addEventListener('scroll', function() {
         if (window.scrollY > 80) {
@@ -744,6 +812,8 @@
       }, { passive: true });
     }
   }
+
+  window.initMetropolisHeader = initMetropolisHeader;
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initMetropolisHeader);

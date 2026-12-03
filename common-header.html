@@ -1,0 +1,343 @@
+<!-- Common Header (DR CAREX DIAGNOSTICS & POLYCLINIC) -->
+<header class="header header-metropolis" id="mainHeader">
+  <!-- Top Announcement Bar -->
+  <div class="carex-metro-topbar" id="metroAnnouncementBar">
+    <div class="metro-container d-flex align-items-center justify-content-center position-relative">
+      <div class="metro-announcement-content">
+        <span class="announcement-highlight"><i class="fas fa-motorcycle mr-1" style="color: #252775;"></i> Home Collection in 60 Minutes*</span>
+        <span class="announcement-pipe">|</span>
+        <span class="announcement-highlight"><i class="fas fa-file-medical-alt mr-1" style="color: #252775;"></i> Reports in 6 Hours*</span>
+      </div>
+      <button type="button" class="metro-announcement-close" id="metroCloseAnnouncement" aria-label="Dismiss Announcement">&times;</button>
+    </div>
+  </div><!-- /.carex-metro-topbar -->
+
+  <!-- Main Navbar -->
+  <nav class="metro-navbar">
+    <div class="metro-container d-flex align-items-center justify-content-between">
+      
+      <!-- Left: Logo & Location Dropdown -->
+      <div class="metro-nav-left d-flex align-items-center">
+        <!-- Brand Logo -->
+        <a class="metro-brand" href="index.html" title="DR CAREX DIAGNOSTICS &amp; POLYCLINIC">
+          <img src="assets/images/logo/logo-dark.png" alt="DR CAREX DIAGNOSTICS &amp; POLYCLINIC" class="metro-logo-img">
+        </a>
+
+        <!-- Location Pill & Center Info (Bengaluru, Chikkabanavara Main Center) -->
+        <div class="metro-location-wrapper position-relative">
+          <button type="button" class="metro-location-pill" id="metroLocationBtn" aria-expanded="false" aria-haspopup="true" title="DR CAREX Diagnostics Main Center Location">
+            <div class="loc-pin-wrap">
+              <svg viewBox="0 0 24 24" class="location-pin-svg" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+            </div>
+            <div class="metro-loc-text-wrap">
+              <div class="location-city-line">
+                <span class="location-name" id="metroCurrentCity">Bengaluru</span>
+                <span class="loc-badge-dot" title="Open Today"></span>
+              </div>
+              <span class="location-center-sub">Chikkabanavara (Main Center)</span>
+            </div>
+            <i class="fas fa-chevron-down location-arrow-icon"></i>
+          </button>
+          <div class="metro-location-dropdown" id="metroLocationMenu">
+            <div class="metro-loc-card-header">
+              <div class="d-flex align-items-center justify-content-between">
+                <span class="metro-loc-card-tag"><i class="fas fa-hospital mr-5"></i> Primary Facility</span>
+                <span class="metro-loc-status-badge"><span class="loc-live-dot"></span> Open 7 AM – 9 PM</span>
+              </div>
+            </div>
+            <div class="metro-loc-card-body">
+              <ul class="metro-location-list list-unstyled mb-0">
+                <li class="location-item active" data-city="Bengaluru (Chikkabanavara)">
+                  <div class="loc-main-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                  </div>
+                  <div class="loc-text">
+                    <strong>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</strong>
+                    <div class="loc-address"><i class="fas fa-check-circle mr-5 text-success"></i> Chikkabanavara (Main Center)</div>
+                    <div class="loc-sub">Bengaluru, Karnataka - 560090</div>
+                  </div>
+                </li>
+              </ul>
+              <div class="metro-loc-card-meta">
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-clock"></i>
+                  <span><strong>Timings:</strong> 7:00 AM – 9:00 PM (Daily)</span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-phone-alt"></i>
+                  <span><strong>Helpline:</strong> <a href="tel:918884933339">+91 88849 33339</a></span>
+                </div>
+                <div class="metro-loc-meta-row">
+                  <i class="fas fa-motorcycle"></i>
+                  <span><strong>Home Visit:</strong> Free Sample Pickup in 60 Mins</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- /.metro-nav-left -->
+
+      <!-- Center: Search Bar & Core Navigation -->
+      <div class="metro-nav-center d-flex align-items-center">
+        <!-- Search Bar (Rounded pill with magnifying glass) -->
+        <div class="metro-search-wrapper position-relative">
+          <form class="metro-search-form" id="metroSearchForm" action="blood-tests.html" method="GET">
+            <input type="text" name="q" class="metro-search-input" id="metroSearchInput" placeholder="Search Tests &amp; Checkups" autocomplete="off">
+            <button type="submit" class="metro-search-btn" aria-label="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+          </form>
+          <!-- Autocomplete Suggestions -->
+          <div class="metro-search-suggestions" id="metroSearchSuggestions" style="display: none;">
+            <div class="suggestion-header">Popular Diagnostic Tests</div>
+            <a href="blood-tests.html?q=Complete+Blood+Count" class="suggestion-item"><i class="fas fa-flask"></i> Complete Blood Count (CBC)</a>
+            <a href="blood-tests.html?q=HbA1c" class="suggestion-item"><i class="fas fa-flask"></i> HbA1c (Glycated Hemoglobin)</a>
+            <a href="blood-tests.html?q=Thyroid" class="suggestion-item"><i class="fas fa-flask"></i> Thyroid Profile Total (T3, T4, TSH)</a>
+            <a href="blood-tests.html?q=Lipid" class="suggestion-item"><i class="fas fa-flask"></i> Lipid Profile (Cholesterol &amp; Triglycerides)</a>
+            <a href="blood-tests.html?q=Liver" class="suggestion-item"><i class="fas fa-flask"></i> Liver Function Test (LFT)</a>
+            <a href="blood-tests.html?q=Kidney" class="suggestion-item"><i class="fas fa-flask"></i> Kidney Function Test (KFT)</a>
+            <a href="health-packages.html" class="suggestion-item highlight-package"><i class="fas fa-user-check"></i> Full Body Health Checkup Packages</a>
+          </div>
+        </div><!-- /.metro-search-wrapper -->
+
+        <!-- Nav Items -->
+        <ul class="metro-nav-links list-unstyled mb-0 d-flex align-items-center">
+          <li class="metro-nav-item">
+            <a href="blood-tests.html" class="metro-nav-link" id="navBloodTests">
+              <span>Blood Tests</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="health-packages.html" class="metro-nav-link" id="navFullBody">
+              <span>Full Body Packages</span>
+            </a>
+          </li>
+          <li class="metro-nav-item">
+            <a href="home-sample-collection.html" class="metro-pill-btn" id="navHomeVisit">
+              <span>Home Visit</span>
+            </a>
+          </li>
+        </ul>
+      </div><!-- /.metro-nav-center -->
+
+            <!-- Right: WhatsApp, Phone, (No Login), Cart Button -->
+      <div class="metro-nav-right d-flex align-items-center">
+        <!-- WhatsApp Icon Button -->
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX%20Diagnostics." target="_blank" class="metro-icon-btn metro-whatsapp-btn" title="Chat on WhatsApp" aria-label="WhatsApp">
+          <img src="assets/images/icons/whatsapp.svg" alt="WhatsApp" class="metro-whatsapp-img" width="36" height="36">
+        </a>
+
+        <!-- Call Phone Icon Button -->
+        <a href="tel:918884933339" class="metro-icon-btn metro-phone-btn" title="Call Us: +91 88849 33339" aria-label="Call Reception">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 3.99c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.61c0-.55-.45-1-1-1z"/></svg>
+        </a>
+
+        <!-- Add to Cart Button with Counter Badge (0) -->
+        <button type="button" class="metro-cart-btn position-relative" id="metroCartBtn" aria-label="Shopping Cart (0 items)">
+          <svg viewBox="0 0 24 24" class="metro-btn-svg" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span class="metro-cart-badge" id="metroCartCount">0</span>
+        </button>
+
+        <!-- Desktop Quick Sidebar Toggle Button (Desktop >= 992px) -->
+        <button type="button" class="carex-sidebar-toggle" id="carexSidebarToggle" aria-label="Open Quick Menu Sidebar" aria-expanded="false" aria-controls="carexSidebarDrawer" title="About, Contact, Team &amp; Blog">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button (Visible on mobile/tablet <= 991px) -->
+        <button type="button" class="metro-mobile-toggle d-xl-none" id="metroMobileToggle" aria-label="Toggle Navigation">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div><!-- /.metro-nav-right -->
+
+    </div><!-- /.metro-container -->
+  </nav><!-- /.metro-navbar -->
+
+  <!-- Mobile Menu Drawer (Responsive for Mobile Screens) -->
+  <div class="metro-mobile-drawer" id="metroMobileDrawer">
+    <div class="metro-mobile-drawer-header d-flex align-items-center justify-content-between">
+      <img src="assets/images/logo/logo-dark.png?v=carex-brand-1" alt="DR CAREX" class="mobile-logo-img">
+      <button type="button" class="metro-drawer-close" id="metroCloseDrawer">&times;</button>
+    </div>
+    <div class="metro-mobile-drawer-body">
+      <!-- Mobile Search Form -->
+      <form class="metro-mobile-search mb-20" action="blood-tests.html" method="GET">
+        <input type="text" name="q" placeholder="Search Tests &amp; Checkups" class="form-control">
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+
+      <!-- Primary Metropolis Links -->
+      <ul class="metro-mobile-menu list-unstyled mb-20">
+        <li>
+          <a href="blood-tests.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-flask"></i> <strong>Blood Tests</strong>
+          </a>
+        </li>
+        <li>
+          <a href="health-packages.html" class="mobile-menu-item highlight-link">
+            <i class="fas fa-user-check"></i> <strong>Full Body Packages</strong>
+          </a>
+        </li>
+        <li>
+          <a href="home-sample-collection.html" class="mobile-menu-item highlight-pill">
+            <i class="fas fa-home"></i> <strong>Home Visit (Book Express Collection)</strong>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-menu-divider"></div>
+
+      <!-- 4 Core Sidebar Cards Inside Mobile Menu Drawer -->
+      <nav class="carex-mobile-cards" aria-label="Mobile Quick Navigation">
+        <a href="about-us.html" class="carex-sidebar-card" data-sidebar-page="about-us.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-hospital"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>About Us</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+
+        <a href="contact-us.html" class="carex-sidebar-card" data-sidebar-page="contact-us.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>Contact Us</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+
+        <a href="team.html" class="carex-sidebar-card" data-sidebar-page="team.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>Our Team</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+
+        <a href="blog.html" class="carex-sidebar-card" data-sidebar-page="blog.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-newspaper"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>Blog</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+      </nav>
+
+      <div class="mobile-menu-divider"></div>
+      <div class="mobile-menu-section-title">Explore DR CAREX</div>
+
+      <!-- Secondary Sections kept accessible in menu & footer -->
+      <ul class="metro-mobile-menu list-unstyled">
+        <li><a href="index.html" class="mobile-menu-item"><i class="fas fa-th-large"></i> Home</a></li>
+        <li><a href="tests-services.html" class="mobile-menu-item"><i class="fas fa-stethoscope"></i> Diagnostic Services Overview</a></li>
+        <li><a href="diagnostic-laboratory.html" class="mobile-menu-item sub-item"><i class="fas fa-microscope"></i> Diagnostic Laboratory</a></li>
+        <li><a href="general-opd.html" class="mobile-menu-item sub-item"><i class="fas fa-user-md"></i> General OPD Consultation</a></li>
+        <li><a href="ultrasound-scanning.html" class="mobile-menu-item sub-item"><i class="fas fa-wave-square"></i> Ultrasound &amp; Scanning</a></li>
+        <li><a href="ecg-cardiovascular.html" class="mobile-menu-item sub-item"><i class="fas fa-heartbeat"></i> ECG &amp; Cardiovascular</a></li>
+        <li><a href="why-us.html" class="mobile-menu-item"><i class="fas fa-award"></i> Why Choose Us</a></li>
+      </ul>
+
+      <!-- Mobile CTA Contacts -->
+      <div class="mobile-drawer-cta mt-20">
+        <a href="https://wa.me/918884933339?text=Hi%2C%20I%20would%20like%20to%20book%20a%20test%20at%20DR%20CAREX." target="_blank" class="btn btn-success btn-block mb-10">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="tel:918884933339" class="btn btn-primary btn-block">
+          <i class="fas fa-phone-alt"></i> Call +91 88849 33339
+        </a>
+      </div>
+    </div>
+  </div><!-- /.metro-mobile-drawer -->
+  <div class="metro-drawer-overlay" id="metroDrawerOverlay"></div>
+
+  <!-- Cart Off-canvas Drawer / Modal -->
+  <div class="metro-cart-drawer" id="metroCartDrawer">
+    <div class="metro-cart-drawer-header d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <i class="fas fa-shopping-cart cart-header-icon mr-10"></i>
+        <h5 class="mb-0">My Cart (<span id="cartDrawerCount">0</span> items)</h5>
+      </div>
+      <button type="button" class="metro-drawer-close" id="metroCloseCart">&times;</button>
+    </div>
+    <div class="metro-cart-drawer-body">
+      <!-- Empty Cart State -->
+      <div class="metro-cart-empty text-center py-40">
+        <div class="cart-empty-icon mb-15">
+          <i class="fas fa-shopping-basket"></i>
+        </div>
+        <h6 class="cart-empty-title">Your Health Cart is Empty</h6>
+        <p class="cart-empty-desc">You have not added any blood tests or health checkup packages yet. Browse our diagnostic catalog to book tests.</p>
+        <div class="cart-empty-actions mt-20">
+          <a href="blood-tests.html" class="btn btn-primary btn-block mb-10">
+            <i class="fas fa-flask"></i> Browse Blood Tests
+          </a>
+          <a href="health-packages.html" class="btn btn-outline-primary btn-block">
+            <i class="fas fa-user-check"></i> Explore Full Body Packages
+          </a>
+        </div>
+      </div>
+    </div>
+  </div><!-- /.metro-cart-drawer -->
+  <div class="metro-cart-overlay" id="metroCartOverlay"></div>
+
+  <!-- Desktop Quick Sidebar Drawer (4 Core Sections: About Us, Contact Us, Team, Blog) -->
+  <aside class="carex-sidebar-drawer" id="carexSidebarDrawer" aria-label="Quick Navigation Sidebar" aria-hidden="true">
+    <div class="carex-sidebar-header d-flex align-items-center justify-content-between">
+      <div class="carex-sidebar-brand-wrap">
+        <img src="assets/images/logo/logo-dark.png" alt="DR CAREX DIAGNOSTICS" class="carex-sidebar-logo">
+      </div>
+      <button type="button" class="carex-sidebar-close" id="carexCloseSidebar" aria-label="Close Sidebar">&times;</button>
+    </div>
+
+    <div class="carex-sidebar-body">
+      <nav class="carex-sidebar-nav" aria-label="Sidebar Sections">
+        <a href="about-us.html" class="carex-sidebar-card" data-sidebar-page="about-us.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-hospital"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>About Us</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+
+        <a href="contact-us.html" class="carex-sidebar-card" data-sidebar-page="contact-us.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>Contact Us</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+
+        <a href="team.html" class="carex-sidebar-card" data-sidebar-page="team.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>Our Team</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+
+        <a href="blog.html" class="carex-sidebar-card" data-sidebar-page="blog.html">
+          <div class="carex-sidebar-card-icon">
+            <i class="fas fa-newspaper"></i>
+          </div>
+          <div class="carex-sidebar-card-text">
+            <strong>Blog</strong>
+          </div>
+          <i class="fas fa-chevron-right carex-sidebar-card-arrow"></i>
+        </a>
+      </nav>
+    </div>
+  </aside><!-- /.carex-sidebar-drawer -->
+  <div class="carex-sidebar-overlay" id="carexSidebarOverlay"></div>
+</header>

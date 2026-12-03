@@ -747,7 +747,7 @@ body {
 }
 
 .color-primary {
-  color: #2e3192 !important;
+  color: #73C2FB !important;
 }
 
 .color-secondary {
@@ -3960,23 +3960,15 @@ input[type=radio] {
   position: relative;
   padding-top: 88px;
   padding-bottom: 50px;
-  background-color: #0d0e43;
+  background-color: #73C2FB;
 }
 .footer .footer-primary:after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  height: 200px;
-  z-index: 1;
-  background-image: url(../images/backgrounds/pattern.png);
+  display: none;
 }
 .footer .footer-secondary {
   position: relative;
   padding: 46px 0;
-  background-color: #ffffff;
+  background-color: #5eb5f7;
 }
 .footer .footer-secondary:after {
   content: "";
@@ -3993,7 +3985,7 @@ input[type=radio] {
   margin-bottom: 30px;
 }
 .footer .footer-widget-title {
-  color: #ffffff;
+  color: #0c2340;
   font-size: 16px;
   text-transform: capitalize;
   margin-bottom: 30px;
@@ -4004,9 +3996,10 @@ input[type=radio] {
   font-weight: 600;
   margin-bottom: 0;
   line-height: 2;
+  color: #0c2340;
 }
 .footer .contact-list li a {
-  color: #0077b6;
+  color: #0c2340;
   display: flex;
   align-items: center;
 }
@@ -4014,12 +4007,12 @@ input[type=radio] {
   margin-right: 7px;
 }
 .footer .footer-widget-contact p {
-  color: #f9f9f9;
+  color: #0f172a;
 }
 .footer .footer-widget-nav li a {
   display: block;
   position: relative;
-  color: #f9f9f9;
+  color: #0c2340;
   font-size: 14px;
   margin-bottom: 11px;
 }
@@ -4708,7 +4701,7 @@ input[type=radio] {
   width: 26px;
   height: 30px;
   margin-right: 10px;
-  background-color: #2e3192;
+  background-color: #73C2FB;
   -webkit-clip-path: url(#hexagon-clippath);
           clip-path: url(#hexagon-clippath);
 }
@@ -8526,10 +8519,10 @@ input[type=radio] {
 }
 
 .truhealth-tab-btn.active {
-  background: #2e3192 !important;
-  color: #ffffff !important;
-  font-weight: 600 !important;
-  box-shadow: 0 3px 12px rgba(46, 49, 146, 0.35) !important;
+  background: #73C2FB !important;
+  color: #0c2340 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 3px 12px rgba(115, 194, 251, 0.45) !important;
 }
 
 /* Header Navigation Arrows */
@@ -8612,15 +8605,15 @@ input[type=radio] {
   border-color: #93c5fd !important;
 }
 
-/* Card Header - DR CAREX Brand Blue Theme */
+/* Card Header - Light Blue (#73C2FB) Theme */
 .truhealth-card-header {
-  background: linear-gradient(135deg, #1b2668 0%, #2e3192 65%, #0077b6 100%) !important;
+  background: #73C2FB !important;
   padding: 16px 20px 14px !important;
-  color: #ffffff !important;
+  color: #0c2340 !important;
 }
 
 .truhealth-card-title {
-  color: #ffffff !important;
+  color: #0c2340 !important;
   font-family: 'Titillium Web', 'Roboto', sans-serif !important;
   font-size: 16px !important;
   font-weight: 700 !important;
@@ -8762,11 +8755,11 @@ input[type=radio] {
   flex: 1 !important;
   text-align: center !important;
   padding: 9px 0 !important;
-  background: #2e3192 !important;
-  border: 1.5px solid #2e3192 !important;
+  background: #73C2FB !important;
+  border: 1.5px solid #73C2FB !important;
   border-radius: 8px !important;
-  color: #ffffff !important;
-  font-weight: 600 !important;
+  color: #0c2340 !important;
+  font-weight: 700 !important;
   font-size: 13.5px !important;
   text-decoration: none !important;
   transition: all 0.2s ease !important;
@@ -8882,7 +8875,7 @@ input[type=radio] {
   position: relative !important;
   z-index: 1030 !important;
   width: 100% !important;
-  background: #161845 !important;
+  background: #73C2FB !important;
 }
 
 .header-metropolis.sticky-header {
@@ -8890,7 +8883,7 @@ input[type=radio] {
   top: 0 !important;
   left: 0 !important;
   right: 0 !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.14) !important;
   animation: slideDownHeader 0.35s ease-out !important;
 }
 
@@ -8904,13 +8897,13 @@ input[type=radio] {
 }
 
 .metro-navbar {
-  background: linear-gradient(90deg, #12143b 0%, #161845 35%, #1a1e54 70%, #131644 100%) !important;
+  background: #73C2FB !important;
   min-height: 68px !important;
   display: flex !important;
   align-items: center !important;
   padding: 8px 0 !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08) !important;
 }
 
 .metro-navbar .metro-container {
@@ -9918,18 +9911,20 @@ input[type=radio] {
    10. ENHANCED FOOTER (SERVICES, DOCTORS, ABOUT, BLOG, CONTACT)
    ------------------------------------------------------------- */
 .footer-metropolis {
-  background: #0f1131 !important;
-  color: #cbd5e1 !important;
+  background: linear-gradient(180deg, #73C2FB 0%, #5AB5F7 100%) !important;
+  color: #0c2340 !important;
   font-family: 'Titillium Web', sans-serif !important;
-  border-top: 4px solid #252775 !important;
+  border-top: 4px solid #005b94 !important;
+  box-shadow: 0 -8px 26px rgba(12, 35, 64, 0.14) !important;
 }
 
 .footer-metropolis .footer-primary {
-  padding: 60px 0 40px !important;
+  background: transparent !important;
+  padding: 58px 0 40px !important;
 }
 
 .footer-metropolis .footer-widget-title {
-  color: #ffffff !important;
+  color: #0c2340 !important;
   font-size: 16px !important;
   font-weight: 700 !important;
   letter-spacing: 0.4px !important;
@@ -9945,7 +9940,7 @@ input[type=radio] {
   left: 0 !important;
   width: 36px !important;
   height: 2.5px !important;
-  background: #38bdf8 !important;
+  background: #005b94 !important;
   border-radius: 2px !important;
 }
 
@@ -9954,7 +9949,7 @@ input[type=radio] {
 }
 
 .footer-metropolis .footer-widget-nav ul li a {
-  color: #cbd5e1 !important;
+  color: #0c2340 !important;
   text-decoration: none !important;
   font-size: 14px !important;
   transition: all 0.2s ease !important;
@@ -9964,13 +9959,13 @@ input[type=radio] {
 }
 
 .footer-metropolis .footer-widget-nav ul li a:hover {
-  color: #38bdf8 !important;
+  color: #004e82 !important;
   padding-left: 4px !important;
 }
 
 .footer-metropolis .footer-secondary {
-  background: #090b21 !important;
-  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: #48A4EE !important;
+  border-top: 1px solid rgba(12, 35, 64, 0.16) !important;
   padding: 20px 0 !important;
   font-size: 13.5px !important;
 }
