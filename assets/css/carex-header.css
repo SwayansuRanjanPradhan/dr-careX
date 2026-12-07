@@ -2812,26 +2812,33 @@ body .cta-layout1 .carex-trust-badge {
   border-color: rgba(0, 119, 182, 0.25) !important;
 }
 
-/* Luminous Sky-Blue Gradient & Depth for Page Hero Banners (Distinct from #73C2FB Navbar) */
+/* Breadcrumb Hero Banner: Preserve Crisp Original Clinic Photo (No Faded Overlay) */
 body .carex-page-hero,
 body .carex-blog-hero {
-  background-color: #CBE9FE !important;
+  background-color: transparent !important;
   color: #0c2340 !important;
   border-bottom: 2px solid rgba(0, 119, 182, 0.18) !important;
-  box-shadow: inset 0 12px 24px -10px rgba(12, 35, 64, 0.18), 0 4px 14px rgba(12, 35, 64, 0.06) !important;
+  box-shadow: inset 0 10px 22px -12px rgba(12, 35, 64, 0.22), 0 4px 14px rgba(12, 35, 64, 0.06) !important;
 }
 body .carex-page-hero::before,
 body .carex-blog-hero::before {
-  background: linear-gradient(135deg, rgba(229, 245, 255, 0.92) 0%, rgba(182, 225, 254, 0.88) 52%, rgba(115, 194, 251, 0.90) 100%) !important;
-  box-shadow: inset 0 10px 24px -12px rgba(12, 35, 64, 0.22) !important;
+  background: transparent !important;
+  box-shadow: inset 0 10px 22px -12px rgba(12, 35, 64, 0.22) !important;
 }
 body .carex-page-hero h1,
 body .carex-page-hero h2,
 body .carex-page-hero p,
+body .carex-blog-hero h1,
+body .carex-blog-hero p {
+  color: #0c2340 !important;
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.96), 0 2px 8px rgba(255, 255, 255, 0.9) !important;
+}
+body .carex-breadcrumb-box,
+body .carex-blog-breadcrumb-box {
+  background: rgba(255, 255, 255, 0.88) !important;
+}
 body .carex-page-hero .breadcrumb-item,
 body .carex-page-hero .breadcrumb-item a,
-body .carex-blog-hero h1,
-body .carex-blog-hero p,
 body .carex-blog-hero a {
   color: #0c2340 !important;
 }
