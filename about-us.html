@@ -1145,6 +1145,357 @@
         padding: 50px 0 42px !important;
       }
     }
+
+    /* ========================================================
+       ABOUT US — EXECUTIVE FOUNDER & VISION / MISSION DESIGN
+       ======================================================== */
+    .carex-founder-section {
+      position: relative;
+      background-color: #ffffff;
+      background-image:
+        radial-gradient(circle at 8% 18%, rgba(115, 194, 251, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 92% 88%, rgba(0, 119, 182, 0.08) 0%, transparent 40%);
+      padding: 78px 0 74px;
+      overflow: hidden;
+    }
+    .carex-founder-frame-outer {
+      position: relative;
+      z-index: 1;
+    }
+    .carex-founder-dots {
+      position: absolute;
+      top: -18px;
+      left: -18px;
+      width: 120px;
+      height: 120px;
+      background-image: radial-gradient(rgba(0, 119, 182, 0.22) 2px, transparent 2px);
+      background-size: 14px 14px;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .carex-founder-portrait-card {
+      position: relative;
+      border-radius: 22px;
+      padding: 10px;
+      background: linear-gradient(155deg, #ffffff 0%, #dff1fe 48%, #73C2FB 100%);
+      border: 1px solid rgba(115, 194, 251, 0.55);
+      box-shadow: 0 22px 48px rgba(12, 35, 64, 0.13);
+    }
+    .carex-founder-img-wrap {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      background: #f1f7fd;
+      aspect-ratio: 4 / 5;
+    }
+    .carex-founder-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .carex-founder-portrait-card:hover .carex-founder-img-wrap img {
+      transform: scale(1.02);
+    }
+    .carex-founder-nameplate {
+      position: relative;
+      margin: -36px 18px 8px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(115, 194, 251, 0.65);
+      border-top: 3px solid #73C2FB;
+      border-radius: 14px;
+      padding: 15px 18px;
+      box-shadow: 0 12px 28px rgba(12, 35, 64, 0.12);
+      text-align: center;
+      z-index: 2;
+    }
+    .carex-founder-nameplate h4 {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #0c2340;
+      margin: 0 0 2px;
+    }
+    .carex-founder-nameplate span {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #0077b6;
+    }
+    .carex-founder-nameplate small {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.75px;
+      text-transform: uppercase;
+      color: #475569;
+      margin-top: 3px;
+    }
+
+    .carex-founder-content {
+      padding-left: 24px;
+    }
+    .carex-eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #eaf5fe;
+      border: 1px solid #bae6fd;
+      color: #005b94;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 6px 15px;
+      border-radius: 30px;
+      margin-bottom: 14px;
+    }
+    .carex-founder-heading {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      color: #0c2340;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
+    }
+    .carex-founder-role-line {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #0077b6;
+      background: #f4f9fe;
+      border: 1px solid #d8ecfc;
+      border-left: 4px solid #73C2FB;
+      padding: 8px 16px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 24px;
+    }
+    .carex-founder-role-line span.clinic-sub {
+      color: #0c2340;
+      font-weight: 700;
+    }
+    .carex-founder-lead-quote {
+      position: relative;
+      background: linear-gradient(135deg, #f4faff 0%, #e7f4fe 100%);
+      border: 1px solid #cce6fc;
+      border-left: 4px solid #0077b6;
+      border-radius: 0 14px 14px 0;
+      padding: 18px 22px 18px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 18px rgba(12, 35, 64, 0.04);
+    }
+    .carex-founder-lead-quote p {
+      font-size: 16.5px;
+      font-weight: 600;
+      line-height: 1.7;
+      color: #0c2340;
+      margin: 0;
+    }
+    .carex-founder-bio p.bio-body-text {
+      font-size: 15.8px;
+      line-height: 1.8;
+      color: #334155;
+      margin-bottom: 16px;
+    }
+    .carex-founder-pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid #e2ecf6;
+    }
+    .carex-pillar-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #dcebfa;
+      border-radius: 12px;
+      padding: 12px 15px;
+      box-shadow: 0 4px 12px rgba(12, 35, 64, 0.04);
+      transition: all 0.22s ease;
+    }
+    .carex-pillar-card:hover {
+      border-color: #73C2FB;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(115, 194, 251, 0.24);
+    }
+    .carex-pillar-icon {
+      width: 38px;
+      height: 38px;
+      min-width: 38px;
+      border-radius: 10px;
+      background: #e8f5fe;
+      color: #0077b6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      transition: all 0.22s ease;
+    }
+    .carex-pillar-card:hover .carex-pillar-icon {
+      background: #73C2FB;
+      color: #0c2340;
+    }
+    .carex-pillar-card span {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #0c2340;
+    }
+
+    /* Vision & Mission Section */
+    .carex-vm-section {
+      position: relative;
+      background: linear-gradient(180deg, #f3f9fe 0%, #e5f3fe 100%);
+      border-top: 1px solid #d5eafb;
+      border-bottom: 1.5px solid rgba(0, 119, 182, 0.18);
+      padding: 68px 0 76px;
+      margin-bottom: 22px;
+      overflow: hidden;
+    }
+    .carex-vm-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(0, 119, 182, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+    }
+    .carex-vm-section .container {
+      position: relative;
+      z-index: 2;
+    }
+    .carex-vm-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .carex-vm-header h2 {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: #0c2340;
+      margin: 8px 0 10px;
+    }
+    .carex-vm-accent-bar {
+      width: 58px;
+      height: 4px;
+      background: linear-gradient(90deg, #73C2FB 0%, #0077b6 100%);
+      border-radius: 4px;
+      margin: 0 auto;
+    }
+    .carex-vm-card {
+      position: relative;
+      background: #ffffff;
+      border-radius: 20px;
+      border: 1px solid #dcebfa;
+      border-top: 5px solid #73C2FB;
+      padding: 38px 36px 34px;
+      height: 100%;
+      box-shadow: 0 14px 36px rgba(12, 35, 64, 0.07);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .carex-vm-card.mission-card {
+      border-top-color: #0077b6;
+    }
+    .carex-vm-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 22px 46px rgba(12, 35, 64, 0.12);
+      border-color: #73C2FB;
+    }
+    .carex-vm-watermark {
+      position: absolute;
+      right: 20px;
+      bottom: 14px;
+      font-size: 86px;
+      color: #73C2FB;
+      opacity: 0.11;
+      line-height: 1;
+      pointer-events: none;
+    }
+    .carex-vm-card.mission-card .carex-vm-watermark {
+      color: #0077b6;
+      opacity: 0.08;
+    }
+    .carex-vm-head-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .carex-vm-icon {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #73C2FB 0%, #3aa3f2 100%);
+      color: #0c2340;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      box-shadow: 0 8px 20px rgba(115, 194, 251, 0.38);
+    }
+    .carex-vm-card.mission-card .carex-vm-icon {
+      background: linear-gradient(135deg, #0077b6 0%, #005b94 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(0, 119, 182, 0.28);
+    }
+    .carex-vm-card h3 {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #0c2340;
+      margin: 0;
+    }
+    .carex-vm-card p {
+      position: relative;
+      z-index: 2;
+      font-size: 16.5px;
+      line-height: 1.8;
+      color: #334155;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 991px) {
+      .carex-founder-content {
+        padding-left: 0;
+        margin-top: 38px;
+      }
+      .carex-founder-section {
+        padding: 50px 0 46px;
+      }
+      .carex-founder-heading {
+        font-size: 31px;
+      }
+      .carex-vm-section {
+        padding: 48px 0 54px;
+      }
+      .carex-vm-card {
+        padding: 30px 24px;
+      }
+    }
+    @media (max-width: 575px) {
+      .carex-founder-pillars-grid {
+        grid-template-columns: 1fr;
+      }
+      .carex-founder-dots {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -1175,92 +1526,109 @@
     </section>
 
     <!-- ========================
-      About Layout 1
+      Founder & Leadership Profile
     =========================== -->
-    <section class="about-layout1 pt-100 pb-100">
+    <section class="carex-founder-section">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-10 col-lg-10 col-xl-7">
-            <div class="heading-layout2">
-              <h2 class="heading-subtitle color-body">Accurate Results. Trusted Care.</h2>
-              <h3 class="heading-title mb-40">Your Trusted Healthcare Partner Delivering Precision Diagnostics in Bengaluru</h3>
-            </div>
-            <div class="about-img">
-              <div class="about-badge">
-                <div class="about-icon"><i class="icon-beaker"></i></div>
+        <div class="row align-items-center">
+          <div class="col-12 col-md-8 offset-md-2 col-lg-5 offset-lg-0">
+            <div class="carex-founder-frame-outer">
+              <div class="carex-founder-dots" aria-hidden="true"></div>
+              <div class="carex-founder-portrait-card">
+                <div class="carex-founder-img-wrap">
+                  <img src="assets/images/about/founder_img.png" alt="Dr. Sopnil Jagtap - Founder &amp; CEO, DR CAREX DIAGNOSTICS &amp; POLYCLINIC" loading="lazy">
+                </div>
+                <div class="carex-founder-nameplate">
+                  <h4>Dr. Sopnil Jagtap</h4>
+                  <span>Founder &amp; CEO</span>
+                  <small>DR CAREX DIAGNOSTICS &amp; POLYCLINIC</small>
+                </div>
               </div>
-              <img src="assets/images/about/your-trusted-healthcare-partner-delivering-precision-diagnostics.png" alt="about" class="w-100">
             </div>
-          </div><!-- /.col-7 -->
-          <div class="col-sm-12 col-md-10 col-lg-10 col-xl-5">
-            <div class="about-Text">
-              <p class="mb-20">At DR CAREX DIAGNOSTICS &amp; POLYCLINIC, our mission is to deliver accurate, reliable, and timely medical diagnostic reports to empower both patients and doctors in making critical health decisions.</p>
-              <p class="mb-30">Our state-of-the-art facility in Chikkabanavara features fully automated analyzers, certified technicians, qualified general physicians, and trained phlebotomists who handle routine and specialized tests with the utmost precision and care.</p>
-              <div class="d-flex flex-wrap align-items-center mb-30">
-                <a href="tests-book-visit.html" class="btn btn-secondary btn-xl mr-30">
-                  <span>Book a Home Visit</span>
-                  <i class="icon-arrow-right"></i>
-                </a>
+          </div><!-- /.col-lg-5 -->
+
+          <div class="col-12 col-lg-7">
+            <div class="carex-founder-content">
+              <span class="carex-eyebrow-pill"><i class="fas fa-user-tie"></i> About Us</span>
+              <h2 class="carex-founder-heading">Dr. Sopnil Jagtap</h2>
+              <div class="carex-founder-role-line">
+                <span>Founder &amp; CEO</span>
+                <span aria-hidden="true">&bull;</span>
+                <span class="clinic-sub">DR CAREX DIAGNOSTICS &amp; POLYCLINIC</span>
               </div>
-              <ul class="features-list list-unstyled mb-0">
-                <li class="feature-item">
-                  <i class="feature-icon"></i>
-                  <h4 class="feature-title mb-0">10k+ Patients Served Across Bengaluru</h4>
-                </li>
-                <li class="feature-item">
-                  <i class="feature-icon"></i>
-                  <h4 class="feature-title mb-0">99.8% Test Accuracy with Automated Analyzers</h4>
-                </li>
-                <li class="feature-item">
-                  <i class="feature-icon"></i>
-                  <h4 class="feature-title mb-0">Fast 6-12 Hour Turnaround Time</h4>
-                </li>
-                <li class="feature-item">
-                  <i class="feature-icon"></i>
-                  <h4 class="feature-title mb-0">5.0 / 5.0 Google Rating from Happy Patients</h4>
-                </li>
-              </ul>
+
+              <div class="carex-founder-bio">
+                <div class="carex-founder-lead-quote">
+                  <p>Dr. Sopnil Jagtap is the Founder, Owner and Director of DR CAREX DIAGNOSTICS &amp; POLYCLINIC, dedicated to providing reliable diagnostic services and quality healthcare under one roof.</p>
+                </div>
+                <p class="bio-body-text">With a commitment to patient care, accuracy, transparency and professional excellence, Dr. Sopnil Jagtap strives to build a healthcare facility where patients receive dependable diagnostic services and compassionate medical care.</p>
+                <p class="bio-body-text mb-0">Under Dr. Sopnil Jagtap&rsquo;s leadership, DR CAREX DIAGNOSTICS &amp; POLYCLINIC aims to provide accessible, patient-focused healthcare while maintaining high standards of quality and professionalism.</p>
+              </div>
+
+              <div class="carex-founder-pillars-grid">
+                <div class="carex-pillar-card">
+                  <div class="carex-pillar-icon"><i class="fas fa-heart"></i></div>
+                  <span>Patient Care</span>
+                </div>
+                <div class="carex-pillar-card">
+                  <div class="carex-pillar-icon"><i class="fas fa-check-double"></i></div>
+                  <span>Accuracy</span>
+                </div>
+                <div class="carex-pillar-card">
+                  <div class="carex-pillar-icon"><i class="fas fa-shield-alt"></i></div>
+                  <span>Transparency</span>
+                </div>
+                <div class="carex-pillar-card">
+                  <div class="carex-pillar-icon"><i class="fas fa-award"></i></div>
+                  <span>Professional Excellence</span>
+                </div>
+              </div>
             </div>
-          </div><!-- /.col-5 -->
+          </div><!-- /.col-lg-7 -->
         </div><!-- /.row -->
       </div><!-- /.container -->
-    </section><!-- /.About Layout 1 -->
+    </section><!-- /.carex-founder-section -->
 
     <!-- ======================
-     Why Choose Us
+      Our Vision & Our Mission
     ========================= -->
-    <section class="fancybox-layout1 pb-80 pt-60 bg-gray">
+    <section class="carex-vm-section">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 offset-lg-3">
-            <div class="heading text-center mb-50">
-              <h2 class="heading-subtitle">Our Values</h2>
-              <h3 class="heading-title">Why Patients Choose DR CAREX</h3>
-            </div>
-          </div><!-- /.col-lg-6 -->
-        </div><!-- /.row -->
-        <div class="row">
-          <div class="col-sm-6 col-md-4 col-lg-4 mb-30">
-            <div class="p-4 bg-white rounded shadow-sm h-100">
-              <h4 class="font-weight-bold mb-2"><i class="fa fa-microscope color-primary mr-2"></i> Modern Equipment</h4>
-              <p class="text-muted" style="font-size: 14px;">Equipped with cutting-edge automated biochemistry, hematology, and ultrasound instruments ensuring high diagnostic reliability.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-md-4 col-lg-4 mb-30">
-            <div class="p-4 bg-white rounded shadow-sm h-100">
-              <h4 class="font-weight-bold mb-2"><i class="fa fa-user-md color-primary mr-2"></i> Qualified Physicians</h4>
-              <p class="text-muted" style="font-size: 14px;">Experienced general OPD doctors available for consultations, preventive health assessments, and review of diagnostic findings.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-md-4 col-lg-4 mb-30">
-            <div class="p-4 bg-white rounded shadow-sm h-100">
-              <h4 class="font-weight-bold mb-2"><i class="fa fa-home color-primary mr-2"></i> Doorstep Collection</h4>
-              <p class="text-muted" style="font-size: 14px;">Hygienic, single-use sterile collection by trained phlebotomists at your convenience, with digital reports sent on WhatsApp.</p>
-            </div>
-          </div>
+        <div class="carex-vm-header">
+          <span class="carex-eyebrow-pill mb-2"><i class="fas fa-compass"></i> Purpose &amp; Direction</span>
+          <h2>Our Vision &amp; Mission</h2>
+          <div class="carex-vm-accent-bar"></div>
         </div>
-      </div>
-    </section>
+
+        <div class="row">
+          <div class="col-12 col-md-6 mb-4 mb-md-0">
+            <div class="carex-vm-card">
+              <div class="carex-vm-head-row">
+                <div class="carex-vm-icon">
+                  <i class="fas fa-eye"></i>
+                </div>
+                <h3>Our Vision</h3>
+              </div>
+              <p>To create a trusted healthcare destination that combines accurate diagnostics, quality medical care and a patient-first approach.</p>
+              <div class="carex-vm-watermark" aria-hidden="true"><i class="fas fa-eye"></i></div>
+            </div>
+          </div><!-- /.col-md-6 -->
+
+          <div class="col-12 col-md-6">
+            <div class="carex-vm-card mission-card">
+              <div class="carex-vm-head-row">
+                <div class="carex-vm-icon">
+                  <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>Our Mission</h3>
+              </div>
+              <p>To serve the community with dependable diagnostic and healthcare services while continuously working toward excellence in patient care.</p>
+              <div class="carex-vm-watermark" aria-hidden="true"><i class="fas fa-bullseye"></i></div>
+            </div>
+          </div><!-- /.col-md-6 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.carex-vm-section -->
 <!-- Common Footer Loaded From common-footer.html -->
     <div id="common-footer"></div>
 
@@ -1335,7 +1703,7 @@
   <script src="assets/js/plugins.js"></script>
   <script src="assets/js/main.js"></script>
   
-  <script src="assets/js/carex-header.js?v=sidebar-v2"></script>
+  <script src="assets/js/carex-header.js?v=pkg-v6"></script>
 </body>
 
 </html>
