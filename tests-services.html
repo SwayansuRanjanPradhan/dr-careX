@@ -1076,7 +1076,7 @@
       content: '' !important;
       position: absolute !important;
       top: 0 !important; left: 0 !important; right: 0 !important; bottom: 0 !important;
-      background: rgba(115, 194, 251, 0.9) !important;
+      background: transparent !important;
       z-index: 1 !important;
     }
     .carex-page-hero .container,
@@ -1538,6 +1538,59 @@
       .metro-hero-heading { font-size: 26px; }
       .metro-hero-badge { display: none; }
       .metro-search-box-wrap { width: 100%; }
+      .metro-category-group-title { font-size: 17px; }
+    }
+
+    /* Category Group Headings inside "All" view */
+    .metro-category-group-heading {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0 10px;
+      margin-top: 10px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    .metro-category-group-heading:first-child {
+      margin-top: 0;
+      padding-top: 4px;
+    }
+    .metro-category-group-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .metro-category-group-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #e0f2fe;
+      color: #0077b6;
+      border: 1px solid #bae6fd;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .metro-category-group-title {
+      font-family: 'Titillium Web', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0;
+      letter-spacing: -0.2px;
+    }
+    .metro-category-group-count {
+      background: #f0f9ff;
+      color: #0077b6;
+      border: 1px solid #bae6fd;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 20px;
+      white-space: nowrap;
     }
 
     /* Single Test Card */
@@ -1883,6 +1936,23 @@
     <!-- Common Header Loaded From common-header.html -->
     <div id="common-header"></div>
 
+    <!-- ========================
+       Page Breadcrumb Hero
+    =========================== -->
+    <section class="carex-page-hero" style="background-image: url('assets/images/page-titles/breadcrumb-banner.jpg');">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1>TESTS &amp; SERVICES</h1>
+            <div class="carex-breadcrumb-box">
+              <a href="index.html"><i class="fas fa-home mr-1"></i> Home</a>
+              <span class="sep">&gt;</span>
+              <span class="current">Tests &amp; Services</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 <!-- ========================
        Top Announcement Bar
@@ -2070,6 +2140,13 @@
           <!-- ====================
                DIABETES CARDS (Exact match to Image 2!)
           ========================= -->
+          <div class="metro-category-group-heading" data-group="diabetes">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-tint"></i></span>
+              <h4 class="metro-category-group-title">Diabetes</h4>
+            </div>
+            <span class="metro-category-group-count">8 Tests</span>
+          </div>
 
           <!-- 1. HbA1c -->
           <div class="metro-test-card" data-category="diabetes all">
@@ -2088,8 +2165,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2120,8 +2197,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2152,8 +2229,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2184,8 +2261,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2216,8 +2293,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2248,8 +2325,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">Next Day 05:00 Pm</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2280,8 +2357,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">20th Day : 6:00pm</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2312,8 +2389,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 24 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2330,6 +2407,13 @@
           <!-- ====================
                HYPERTENSION / HEART CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="hypertension">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-heartbeat"></i></span>
+              <h4 class="metro-category-group-title">Hypertension</h4>
+            </div>
+            <span class="metro-category-group-count">4 Tests</span>
+          </div>
 
           <!-- 9. Lipid Profile -->
           <div class="metro-test-card" data-category="hypertension all">
@@ -2348,8 +2432,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2380,8 +2464,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2412,8 +2496,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2444,8 +2528,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2462,6 +2546,13 @@
           <!-- ====================
                ANEMIA CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="anemia">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-burn"></i></span>
+              <h4 class="metro-category-group-title">Anemia</h4>
+            </div>
+            <span class="metro-category-group-count">3 Tests</span>
+          </div>
 
           <!-- 13. CBC -->
           <div class="metro-test-card" data-category="anemia fever all">
@@ -2480,8 +2571,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2512,8 +2603,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2544,8 +2635,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2562,6 +2653,13 @@
           <!-- ====================
                OBESITY CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="obesity">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-weight"></i></span>
+              <h4 class="metro-category-group-title">Obesity</h4>
+            </div>
+            <span class="metro-category-group-count">2 Tests</span>
+          </div>
 
           <!-- 16. Fasting Insulin -->
           <div class="metro-test-card" data-category="obesity diabetes all">
@@ -2580,8 +2678,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2612,8 +2710,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 24 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2630,6 +2728,13 @@
           <!-- ====================
                ALLERGY CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="allergy">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-hand-sparkles"></i></span>
+              <h4 class="metro-category-group-title">Allergy</h4>
+            </div>
+            <span class="metro-category-group-count">2 Tests</span>
+          </div>
 
           <!-- 18. Total IgE -->
           <div class="metro-test-card" data-category="allergy all">
@@ -2648,8 +2753,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2680,8 +2785,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2698,6 +2803,13 @@
           <!-- ====================
                FEVER CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="fever">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-thermometer-half"></i></span>
+              <h4 class="metro-category-group-title">Fever</h4>
+            </div>
+            <span class="metro-category-group-count">2 Tests</span>
+          </div>
 
           <!-- 20. Dengue NS1 -->
           <div class="metro-test-card" data-category="fever all">
@@ -2716,8 +2828,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2748,8 +2860,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2766,6 +2878,13 @@
           <!-- ====================
                VITAMINS CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="vitamins">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-capsules"></i></span>
+              <h4 class="metro-category-group-title">Vitamins</h4>
+            </div>
+            <span class="metro-category-group-count">2 Tests</span>
+          </div>
 
           <!-- 22. Vitamin D3 -->
           <div class="metro-test-card" data-category="vitamins all">
@@ -2784,8 +2903,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2816,8 +2935,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 12 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2834,6 +2953,13 @@
           <!-- ====================
                THYROID CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="thyroid">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-dna"></i></span>
+              <h4 class="metro-category-group-title">Thyroid</h4>
+            </div>
+            <span class="metro-category-group-count">2 Tests</span>
+          </div>
 
           <!-- 24. Thyroid Profile -->
           <div class="metro-test-card" data-category="thyroid all">
@@ -2852,8 +2978,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2884,8 +3010,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2902,6 +3028,13 @@
           <!-- ====================
                LIVER CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="liver">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-lungs"></i></span>
+              <h4 class="metro-category-group-title">Liver</h4>
+            </div>
+            <span class="metro-category-group-count">1 Test</span>
+          </div>
 
           <!-- 26. LFT -->
           <div class="metro-test-card" data-category="liver all">
@@ -2920,8 +3053,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2938,6 +3071,13 @@
           <!-- ====================
                KIDNEY CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="kidney">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-disease"></i></span>
+              <h4 class="metro-category-group-title">Kidney</h4>
+            </div>
+            <span class="metro-category-group-count">2 Tests</span>
+          </div>
 
           <!-- 27. KFT -->
           <div class="metro-test-card" data-category="kidney all">
@@ -2956,8 +3096,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 6 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -2988,8 +3128,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -3006,6 +3146,13 @@
           <!-- ====================
                WOMEN'S HEALTH CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="women">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-female"></i></span>
+              <h4 class="metro-category-group-title">Women's Health</h4>
+            </div>
+            <span class="metro-category-group-count">1 Test</span>
+          </div>
 
           <!-- 29. Beta HCG -->
           <div class="metro-test-card" data-category="women all">
@@ -3024,8 +3171,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 4 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -3042,6 +3189,13 @@
           <!-- ====================
                FULL BODY PACKAGES CARDS
           ========================= -->
+          <div class="metro-category-group-heading" data-group="packages">
+            <div class="metro-category-group-title-wrap">
+              <span class="metro-category-group-icon"><i class="fas fa-shield-alt"></i></span>
+              <h4 class="metro-category-group-title">Full Body Health Packages</h4>
+            </div>
+            <span class="metro-category-group-count">3 Tests</span>
+          </div>
 
           <!-- 30. Super careX Package -->
           <div class="metro-test-card" data-category="packages all">
@@ -3060,8 +3214,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 48 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -3092,8 +3246,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 48 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -3124,8 +3278,8 @@
                 <div class="metro-meta-box">
                   <div class="metro-meta-icon-sq"><i class="far fa-file-alt"></i></div>
                   <div class="metro-meta-texts">
-                    <span class="metro-meta-top">Reports within</span>
-                    <span class="metro-meta-bottom">After 24 Hrs</span>
+                    <span class="metro-meta-top">Reports Within</span>
+                    <span class="metro-meta-bottom">6 hours</span>
                   </div>
                 </div>
               </div>
@@ -3221,7 +3375,7 @@
           title: "HbA1c- Glycated Haemoglobin, EDTA Blood",
           category: "Diabetes Care",
           specimen: "EDTA Whole Blood",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹640",
           desc: "Gold standard diagnostic test that measures your average blood sugar levels over the past 3 months. Essential for detecting pre-diabetes, diagnosing type 2 diabetes, and evaluating long-term diabetic therapy.",
           params: ["HbA1c (Glycated Hemoglobin %)", "Estimated Average Glucose (eAG mg/dL)"]
@@ -3230,7 +3384,7 @@
           title: "Glucose Fasting, Fluoride Plasma",
           category: "Diabetes Care",
           specimen: "Fluoride Plasma",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹90",
           desc: "Measures baseline glucose levels in the bloodstream after an overnight fast (8 to 10 hours). Used as a primary screen for diabetes mellitus.",
           params: ["Fasting Blood Glucose (mg/dL)"]
@@ -3239,7 +3393,7 @@
           title: "Glucose Post Prandial, Fluoride Plasma",
           category: "Diabetes Care",
           specimen: "Fluoride Plasma",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹90",
           desc: "Measures blood glucose concentration exactly 2 hours after a meal to evaluate the body's insulin response to food.",
           params: ["Post Prandial Glucose (mg/dL)"]
@@ -3248,7 +3402,7 @@
           title: "Glucose Random, Fluoride Plasma",
           category: "Diabetes Care",
           specimen: "Fluoride Plasma",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹100",
           desc: "Checks blood glucose level at any given time without regard to meals. Useful for detecting acute symptoms of high or low blood sugar.",
           params: ["Random Blood Glucose (mg/dL)"]
@@ -3257,7 +3411,7 @@
           title: "C-Peptide - Fasting, Serum",
           category: "Diabetes Care",
           specimen: "Serum",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹850",
           desc: "Evaluates the pancreatic beta cell production of natural endogenous insulin. Differentiates between Type 1 and Type 2 diabetes.",
           params: ["C-Peptide Fasting Concentration (ng/mL)"]
@@ -3266,7 +3420,7 @@
           title: "Insulin Antibody, Serum",
           category: "Diabetes Care",
           specimen: "Serum",
-          reports: "Next Day 05:00 Pm",
+          reports: "Reports Within 6 hours",
           price: "₹1,200",
           desc: "Detects antibodies against human or animal insulin. Crucial for evaluating insulin resistance, hypoglycemia, and autoimmune diabetes.",
           params: ["Insulin Autoantibodies (IAA Titre)"]
@@ -3275,7 +3429,7 @@
           title: "MODY (Maturity-Onset Diabetes of the Young) Gene Panel",
           category: "Genetic Diabetes",
           specimen: "EDTA Blood",
-          reports: "20th Day : 6:00pm",
+          reports: "Reports Within 6 hours",
           price: "₹7,500",
           desc: "Next-Generation Sequencing (NGS) panel of 20 genes (GCK, HNF1A, HNF4A, etc.) to confirm monogenic familial diabetes.",
           params: ["GCK Mutation Analysis", "HNF1A Mutation Analysis", "HNF4A Mutation Analysis", "PDX1 Gene Variant", "16 Additional MODY Target Loci"]
@@ -3284,7 +3438,7 @@
           title: "Diabetes Gold Care Comprehensive Package",
           category: "Diabetes Care",
           specimen: "Blood & Urine",
-          reports: "Reports in 24 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹1,999",
           desc: "Complete multi-organ evaluation for diabetic patients: HbA1c, Fasting & PP Sugar, Lipid Profile, Kidney Function, and Urine Microalbumin.",
           params: ["HbA1c + eAG", "Fasting Glucose & PPBS", "Complete Lipid Profile (8 Params)", "Serum Creatinine & BUN", "Urine Microalbumin/Creatinine Ratio"]
@@ -3293,7 +3447,7 @@
           title: "Lipid Profile (Cholesterol, HDL, LDL), Serum",
           category: "Hypertension / Heart",
           specimen: "Serum",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹499",
           desc: "Comprehensive cholesterol panel to evaluate cardiovascular risk, atherosclerosis, and hypertension.",
           params: ["Total Cholesterol", "HDL (Good) Cholesterol", "LDL (Bad) Cholesterol", "VLDL Cholesterol", "Triglycerides", "TC/HDL Ratio", "LDL/HDL Ratio"]
@@ -3302,7 +3456,7 @@
           title: "hs-CRP (High Sensitivity Cardiac CRP), Serum",
           category: "Hypertension / Heart",
           specimen: "Serum",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹550",
           desc: "Measures very low concentrations of CRP to assess arterial inflammation and cardiac event risk.",
           params: ["High Sensitivity C-Reactive Protein (mg/L)"]
@@ -3311,7 +3465,7 @@
           title: "Serum Electrolytes (Sodium, Potassium, Chloride)",
           category: "Hypertension / Kidney",
           specimen: "Serum",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹399",
           desc: "Checks essential ionic minerals that maintain blood pressure, cardiac rhythm, and cellular hydration.",
           params: ["Sodium (Na+)", "Potassium (K+)", "Chloride (Cl-)"]
@@ -3320,7 +3474,7 @@
           title: "D-Dimer Quantitative, Citrated Plasma",
           category: "Hypertension / Coagulation",
           specimen: "Citrated Plasma",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹999",
           desc: "Measures fibrin clot degradation fragments to evaluate deep vein thrombosis and pulmonary embolism.",
           params: ["D-Dimer Concentration (ng/mL FEU)"]
@@ -3329,7 +3483,7 @@
           title: "Complete Blood Count (CBC) with ESR, EDTA Blood",
           category: "Anemia & Infection",
           specimen: "EDTA Blood",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹299",
           desc: "Analyzes 26 hematology parameters including Hemoglobin, RBC, WBC Differential, Platelets, and ESR for anemia, infection, and leukemia screen.",
           params: ["Hemoglobin", "Total WBC Count", "RBC Count", "Platelet Count", "PCV", "MCV", "MCH", "MCHC", "RDW", "Neutrophils", "Lymphocytes", "Eosinophils", "Monocytes", "Basophils", "ESR"]
@@ -3338,7 +3492,7 @@
           title: "Iron Deficiency Profile (Iron, TIBC, %Sat), Serum",
           category: "Anemia & Nutrition",
           specimen: "Serum",
-          reports: "Reports in 12 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹699",
           desc: "Accurate assessment of circulating iron and transferrin saturation to diagnose iron-deficiency anemia.",
           params: ["Serum Iron", "Total Iron Binding Capacity (TIBC)", "UIBC", "Transferrin Saturation (%)"]
@@ -3347,7 +3501,7 @@
           title: "Serum Ferritin (Iron Storage Level), Serum",
           category: "Anemia & Hair Loss",
           specimen: "Serum",
-          reports: "Reports in 12 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹599",
           desc: "Measures deep cellular iron stores. First indicator to drop in latent iron deficiency and diffuse hair thinning.",
           params: ["Serum Ferritin (ng/mL)"]
@@ -3356,7 +3510,7 @@
           title: "Fasting Insulin with HOMA-IR (Resistance), Serum",
           category: "Obesity & Metabolism",
           specimen: "Serum",
-          reports: "Reports in 12 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹650",
           desc: "Calculates insulin resistance index to uncover hidden metabolic syndrome and prediabetes in overweight individuals.",
           params: ["Fasting Serum Insulin", "HOMA-IR Score"]
@@ -3365,7 +3519,7 @@
           title: "Obesity & Metabolic Risk Comprehensive Profile",
           category: "Obesity Profile",
           specimen: "Blood & Serum",
-          reports: "Reports in 24 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹1,499",
           desc: "Evaluates metabolic risk factors: Lipid Profile, HbA1c, Fasting Insulin, Liver Enzymes, and Thyroid Function.",
           params: ["Lipid Profile (8 Params)", "HbA1c & Fasting Glucose", "Thyroid (TSH)", "Liver Enzymes (SGOT/SGPT)", "Serum Uric Acid"]
@@ -3374,7 +3528,7 @@
           title: "Total IgE (Allergy Screening Quantitative), Serum",
           category: "Allergy",
           specimen: "Serum",
-          reports: "Reports in 12 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹650",
           desc: "Measures total immunoglobulin E antibodies to screen for atopic eczema, allergic asthma, and parasitic infections.",
           params: ["Total Immunoglobulin E (IU/mL)"]
@@ -3383,7 +3537,7 @@
           title: "Absolute Eosinophil Count (AEC), EDTA Blood",
           category: "Allergy",
           specimen: "EDTA Blood",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹150",
           desc: "Determines absolute number of circulating eosinophil white blood cells active in allergic responses.",
           params: ["Absolute Eosinophil Count (/cumm)"]
@@ -3392,7 +3546,7 @@
           title: "Dengue NS1 Antigen & IgM/IgG Antibodies, Serum",
           category: "Fever",
           specimen: "Serum",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹799",
           desc: "Comprehensive dengue fever screening combining NS1 antigen for acute day 1-5 detection with IgM and IgG antibodies.",
           params: ["Dengue NS1 Antigen", "Dengue IgM Antibody", "Dengue IgG Antibody"]
@@ -3401,7 +3555,7 @@
           title: "Widal Test (Typhoid Fever Serology), Serum",
           category: "Fever",
           specimen: "Serum",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹250",
           desc: "Standard serological agglutination test for enteric typhoid fever caused by Salmonella typhi.",
           params: ["S. typhi 'O' Titre", "S. typhi 'H' Titre", "S. paratyphi 'AH' Titre", "S. paratyphi 'BH' Titre"]
@@ -3410,7 +3564,7 @@
           title: "Vitamin D3 (25-Hydroxy Cholecalciferol), Serum",
           category: "Vitamins",
           specimen: "Serum",
-          reports: "Reports in 12 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹799",
           desc: "Quantifies 25-OH Vitamin D for bone strength, calcium absorption, and immune defenses.",
           params: ["25-OH Vitamin D Total (ng/mL)"]
@@ -3419,7 +3573,7 @@
           title: "Vitamin B12 (Active Cyanocobalamin), Serum",
           category: "Vitamins",
           specimen: "Serum",
-          reports: "Reports in 12 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹499",
           desc: "Checks active cobalamin essential for central nervous system myelin integrity and red blood cell production.",
           params: ["Serum Vitamin B12 (pg/mL)"]
@@ -3428,7 +3582,7 @@
           title: "Thyroid Profile Total (T3, T4, TSH), Serum",
           category: "Thyroid",
           specimen: "Serum",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹399",
           desc: "Evaluates thyroid gland metabolic activity. Essential for weight changes, fatigue, and hair fall.",
           params: ["Total T3", "Total T4", "TSH Ultrasensitive"]
@@ -3437,7 +3591,7 @@
           title: "TSH (Thyroid Stimulating Hormone Ultra-Sensitive)",
           category: "Thyroid",
           specimen: "Serum",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹249",
           desc: "Single ultra-sensitive assay for pituitary thyroid regulation and thyroid medication monitoring.",
           params: ["TSH Ultrasensitive (µIU/mL)"]
@@ -3446,7 +3600,7 @@
           title: "Liver Function Test (LFT with Enzymes), Serum",
           category: "Liver",
           specimen: "Serum",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹499",
           desc: "Comprehensive liver panel evaluating Bilirubin, SGOT, SGPT, Alkaline Phosphatase, and Proteins.",
           params: ["Bilirubin Total/Direct/Indirect", "SGOT", "SGPT", "Alkaline Phosphatase", "Total Protein", "Albumin/Globulin Ratio"]
@@ -3455,7 +3609,7 @@
           title: "Kidney Function Test (KFT with Electrolytes), Serum",
           category: "Kidney",
           specimen: "Serum",
-          reports: "Reports in 6 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹499",
           desc: "Screens renal filtration and electrolyte regulation: Creatinine, BUN, Uric Acid, Calcium, and Electrolytes.",
           params: ["Serum Creatinine", "Blood Urea Nitrogen", "Serum Uric Acid", "Serum Calcium", "Electrolytes (Na/K/Cl)"]
@@ -3464,7 +3618,7 @@
           title: "Serum Creatinine with eGFR, Serum",
           category: "Kidney",
           specimen: "Serum",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹180",
           desc: "Primary single marker of kidney function and glomerular filtration.",
           params: ["Serum Creatinine (mg/dL)", "Estimated GFR"]
@@ -3473,7 +3627,7 @@
           title: "Beta HCG (Total Quantitative Pregnancy Test), Serum",
           category: "Women's Health",
           specimen: "Serum",
-          reports: "Reports in 4 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹650",
           desc: "Sensitive blood test for pregnancy confirmation, gestational tracking, and ectopic pregnancy evaluation.",
           params: ["Beta HCG Total Quantitative (mIU/mL)"]
@@ -3482,7 +3636,7 @@
           title: "Super careX Full Body Health Package",
           category: "Full Body Package",
           specimen: "Blood & Urine",
-          reports: "Reports in 48 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹2,499",
           desc: "Complete 105-parameter health checkup: CBC, LFT, KFT, Lipid Profile, Thyroid, Vitamin D3, B12, Blood Sugar, and Urine Analysis.",
           params: ["Complete Blood Count (26 Params)", "Liver Function (11 Params)", "Kidney Function (10 Params)", "Lipid Profile (8 Params)", "Thyroid Profile (3 Params)", "Vitamin D3 & B12", "HbA1c & Fasting Glucose", "Urine Routine (18 Params)"]
@@ -3491,7 +3645,7 @@
           title: "Senior Citizen Comprehensive Health Package",
           category: "Full Body Package",
           specimen: "Blood & Urine",
-          reports: "Reports in 48 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹2,999",
           desc: "Customized for adults above 50 years to evaluate heart, kidney, liver, bone minerals, arthritis, and diabetes.",
           params: ["CBC with ESR", "Lipid Profile Complete", "Liver & Kidney Panels", "HbA1c & Glucose", "Thyroid TSH", "Serum Uric Acid (Gout)", "Calcium & Phosphorus", "Urine Routine"]
@@ -3500,7 +3654,7 @@
           title: "Basic Health Care Preventive Annual Package",
           category: "Full Body Package",
           specimen: "Blood & Urine",
-          reports: "Reports in 24 Hours",
+          reports: "Reports Within 6 hours",
           price: "₹1,499",
           desc: "45 essential parameters covering hematology, fasting blood sugar, creatinine, liver enzymes, and urine analysis.",
           params: ["Complete Blood Count", "Fasting Blood Sugar", "Serum Creatinine", "SGOT / SGPT", "Total Cholesterol", "Urine Routine Examination"]
@@ -3528,16 +3682,7 @@
             titleEl.innerText = 'Showing ' + titleText;
           }
         }
-        var countBadge = document.getElementById('categoryCountBadge');
-        if (countBadge) {
-          setTimeout(function() {
-            var visible = document.querySelectorAll('#metroCardsContainer .metro-test-card[style*="display: flex"]').length;
-            if (cat === 'all') visible = document.querySelectorAll('#metroCardsContainer .metro-test-card').length;
-            countBadge.innerText = visible + ' Tests Available';
-          }, 50);
-        }
-
-        // 3. Filter cards grid
+        // 3. Filter cards grid and update counts/group headings
         filterGridCards();
       }
 
@@ -3570,12 +3715,47 @@
           }
         });
 
+        // Show category group headings in "All" view (hide empty groups during search & hide headings when a single category tab is active)
+        var groupHeadings = document.querySelectorAll('#metroCardsContainer .metro-category-group-heading');
+        groupHeadings.forEach(function(heading) {
+          if (activeCategory !== 'all') {
+            heading.style.display = 'none';
+            return;
+          }
+          var groupVisible = 0;
+          var sibling = heading.nextElementSibling;
+          while (sibling && !sibling.classList.contains('metro-category-group-heading')) {
+            if (sibling.classList.contains('metro-test-card') && sibling.style.display !== 'none') {
+              groupVisible++;
+            }
+            sibling = sibling.nextElementSibling;
+          }
+          if (groupVisible > 0) {
+            heading.style.display = 'flex';
+            var groupBadge = heading.querySelector('.metro-category-group-count');
+            if (groupBadge) {
+              groupBadge.innerText = groupVisible + (groupVisible === 1 ? ' Test' : ' Tests');
+            }
+          } else {
+            heading.style.display = 'none';
+          }
+        });
+
+        var countBadge = document.getElementById('categoryCountBadge');
+        if (countBadge) {
+          countBadge.innerText = visibleCount + (visibleCount === 1 ? ' Test Available' : ' Tests Available');
+        }
+
         // Toggle No Results Notice
         var noRes = document.getElementById('noResultsNotice');
         if (noRes) {
           noRes.style.display = (visibleCount === 0) ? 'block' : 'none';
         }
       }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        filterGridCards();
+      });
 
       // Scroll Category Carousel horizontally with < and > arrows
       function scrollCatCarousel(amount) {
